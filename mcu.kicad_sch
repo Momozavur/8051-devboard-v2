@@ -4245,7 +4245,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 226.06 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4271,7 +4271,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 226.06 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7191,7 +7191,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1066-1-ND"
+			"1276-1029-1-ND"
 			(at 45.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7217,7 +7217,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 45.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7696,7 +7696,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 96.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8051,7 +8051,7 @@
 		)
 		(property
 			"PartDesc"
-			"11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR"
+			"11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR XC1248CT-ND"
 			(at 184.15 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -8064,7 +8064,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=ECS-110.5-20-5PX-TR"
+			"https://www.digikey.com/en/products/result?keywords=XC1248CT-ND"
 			(at 184.15 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -8226,7 +8226,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1158-1-ND"
+			""
 			(at 180.34 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8239,7 +8239,7 @@
 		)
 		(property
 			"PartDesc"
-			"33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal"
+			"33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND"
 			(at 180.34 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8252,7 +8252,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=311-1158-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=311-4175-1-ND"
 			(at 180.34 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8491,7 +8491,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1158-1-ND"
+			""
 			(at 187.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8504,7 +8504,7 @@
 		)
 		(property
 			"PartDesc"
-			"33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal"
+			"33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND"
 			(at 187.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8517,7 +8517,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=311-1158-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=311-4175-1-ND"
 			(at 187.96 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -8778,7 +8778,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 160.02 220.98 0)
 			(hide yes)
 			(show_name no)

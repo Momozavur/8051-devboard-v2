@@ -10,9 +10,44 @@ kicad-cli sch export bom \
 ```
 
 143 line items, 327 placed parts. Every line has an MPN and an order link,
-and every line but the four LCSC-only ones below (Y1, Y2, F12/F13) a DigiKey
-part number; the fields live in the part table at the bottom of
-`gen/common.py`, so a substitution is one edit and a rebuild.
+and every line but the LCSC-only ones below (Y1, Y2, F12/F13, C4/C5/C20/C21,
+C122) a DigiKey part number; those carry a `DigiKey alt <MPN> <DigiKey PN>`
+note in `PartDesc` instead and the DigiKey lists use it. The fields live in
+the part table at the bottom of `gen/common.py`, so a substitution is one
+edit and a rebuild.
+
+## DigiKey part numbers
+
+The first DigiKey upload (2026-12-09) rejected or mis-resolved a batch of
+numbers, so every DigiKey number in the table was re-checked against the
+part's own DigiKey product page (web lookup; no parts database tool was
+available). `gen/dkfix.py` holds the full old-to-new list and is what
+rewrote the schematics. The things to know:
+
+* Resistors: DigiKey writes the value with three significant digits
+  (`311-10.0KCRCT-ND`, `311-1.00KCRCT-ND`, `311-150CRCT-ND`, `311-0.0CRCT-ND`);
+  `_dk_rcode()` in `gen/common.py` now produces that form.
+* C107, C110 (100 uF 50 V, 10 mm can, 5 mm pitch): Rubycon 50YXJ100M10X12.5 is
+  not stocked at DigiKey. Now Vishay MAL214651101E3 (4498PHBK-ND), same can
+  and pitch, 125 C rated.
+* C120, C145 (470 uF 25 V, 8x11.5): 25YXJ470M8X11.5 is not stocked. Now
+  Rubycon 25PX470MEFC8X11.5 (1189-25PX470MEFC8X11.5-ND), same can and pitch.
+* 2x20 headers: DigiKey lists the gold-flash PRPC020DAAN-RC strip
+  (S2011EC-20-ND), not PREC020DAAN-RC. Same part otherwise.
+* C4/C5/C20/C21 33 pF and C122 100 pF: the exact LCSC part codes are not at
+  DigiKey; the lists carry CC0805FRNPO9BN330 (311-4175-1-ND, 1 % instead of
+  5 %) and CL21C101JCANNNC (1276-1261-1-ND, 100 V instead of 50 V).
+* F12, F13 (2 A 33 V 1812 PPTC): Littelfuse 1812L200 is obsolete and nobody
+  stocks a 2 A 33 V 1812 at DigiKey. The DigiKey list carries the 1.1 A
+  1812L110/33MR (F3486CT-ND) as the nearest fit; a DigiKey-only build gets
+  the more conservative trip point on the motor and servo rails. JLCPCB fits
+  the LUTE 2 A part.
+* U11 TPS54340DDAR (296-35072-1-ND) is marked NRND at TI; the drop-in
+  TPS54340BDDAR is 296-TPS54340BDDARCT-ND.
+* L1 XAL6060-103MEC (2457-XAL6060-103MEC-ND) is a DigiKey Marketplace line
+  (ships from Coilcraft, separate shipment).
+* RV1/RV2 3296W-1-103LF (3296W-103LF-ND) showed a 14-week lead time on one
+  regional DigiKey site; check stock before ordering.
 
 `gen/fab.sh` writes the two BOMs a build actually uses into `build/fab/assembly/`:
 the full one above, and a JLCPCB one (Comment, Designator, Footprint, LCSC
@@ -44,14 +79,15 @@ replaced rather than left to be substituted at the factory:
 | L1 | Coilcraft XAL7030-103MEC | **Coilcraft XAL6060-103MEC** | C5329540 | Zero in stock. Smaller, 27 mohm instead of 34, Isat 7.6 A - see docs/BUCK_DESIGN.md. |
 | U5, U30 | Toshiba TBD62083AFG,EL | **TBD62083AFWG,EL** | C165895 | Zero in stock. Same die, same pinout, the 300-mil SOIC body our footprint already was. |
 | F1, F10, F11 | Littelfuse 1812L110/16MR | **1812L110/33MR** | C142747 | The 16 V part is not at LCSC; the 33 V one is, 28 k of it. |
-| F12, F13 | Littelfuse 1812L200/16MR | **LUTE 1812L200/33GR** | C18198343 | LCSC lists no Littelfuse 2 A 1812L in any voltage. Same trip table, same body. DigiKey side: 1812L200/33MR. |
+| F12, F13 | Littelfuse 1812L200/16MR | **LUTE 1812L200/33GR** | C18198343 | LCSC lists no Littelfuse 2 A 1812L in any voltage. Same trip table, same body. DigiKey side: no 2 A 33 V 1812 exists there; see DigiKey part numbers above. |
 | TH1 | NTCS0805E3103FMT | **NTCS0805E3103FHT** | C3195213 | 21 in stock against 7 316. Same 10 k / B25/85 3984 K curve, tighter B tolerance. |
 | Y1 | ECS-110.5-20-5PX-TR | **YXC X49SM110592MSD2SC** | C2245 | No 11.0592 MHz part from ECS, Abracon or CTS is stocked at LCSC above single digits. |
 | Y2 | ECS-160-20-5PX-TR | **YXC X49SM16MSD2SC** | C12676 | Four in stock. Same family as Y1, so one reflow profile. |
 
-Three parts are LCSC-only (no dual source): Y1, Y2 and F12/F13. Their
-`PartDesc` names the DigiKey equivalent and their `Order` link points at it,
-so a DigiKey-only build still works - it just does not use the same MPN.
+Y1, Y2, F12/F13, the 33 pF and 100 pF ceramics are LCSC-only (no dual
+source). Their `PartDesc` names the DigiKey equivalent and its DigiKey number
+and their `Order` link points at it, so a DigiKey-only build still works - it
+just does not use the same MPN.
 
 Two substitutions were brand corrections rather than stock ones. `SMAJ5.0A`
 and `AP2112K-3.3TRG1` both have well-stocked clone listings at LCSC under the

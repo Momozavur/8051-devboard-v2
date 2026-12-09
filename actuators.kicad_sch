@@ -3986,7 +3986,7 @@
 		)
 		(property
 			"DigiKey"
-			"F4916CT-ND"
+			"F3486CT-ND"
 			(at 33.02 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4012,7 +4012,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=F4916CT-ND"
+			"https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 33.02 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5072,7 +5072,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-2K2CRCT-ND"
+			"311-2.20KCRCT-ND"
 			(at 123.19 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5438,7 +5438,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-2K2CRCT-ND"
+			"311-2.20KCRCT-ND"
 			(at 123.19 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7182,7 +7182,7 @@
 		)
 		(property
 			"PartDesc"
-			"PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR"
+			"PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)"
 			(at 218.44 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7195,7 +7195,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR"
+			"https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 218.44 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7535,7 +7535,7 @@
 		)
 		(property
 			"DigiKey"
-			"296-35890-1-ND"
+			"296-29434-1-ND"
 			(at 294.64 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7561,7 +7561,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=296-35890-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=296-29434-1-ND"
 			(at 294.64 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8126,7 +8126,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-2888-1-ND"
+			"1276-3047-1-ND"
 			(at 228.6 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8152,7 +8152,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND"
 			(at 228.6 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8398,7 +8398,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 246.38 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8424,7 +8424,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 246.38 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8792,7 +8792,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1101-1-ND"
+			"1276-1763-1-ND"
 			(at 314.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8818,7 +8818,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1101-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1763-1-ND"
 			(at 314.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9049,7 +9049,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1004-1-ND"
+			"1276-1078-1-ND"
 			(at 271.78 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -9075,7 +9075,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND"
 			(at 271.78 110.49 90)
 			(hide yes)
 			(show_name no)
@@ -9489,7 +9489,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 262.89 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9789,7 +9789,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 325.12 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -10537,7 +10537,7 @@
 		)
 		(property
 			"PartDesc"
-			"PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR"
+			"PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)"
 			(at 33.02 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10550,7 +10550,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR"
+			"https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 33.02 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10851,7 +10851,7 @@
 		)
 		(property
 			"Datasheet"
-			"https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf"
+			"https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf"
 			(at 63.5 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10864,7 +10864,7 @@
 		)
 		(property
 			"MPN"
-			"25YXJ470M8X11.5"
+			"25PX470MEFC8X11.5"
 			(at 63.5 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10890,7 +10890,7 @@
 		)
 		(property
 			"DigiKey"
-			"1189-3637-ND"
+			"1189-25PX470MEFC8X11.5-ND"
 			(at 63.5 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -10916,7 +10916,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1189-3637-ND"
+			"https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND"
 			(at 63.5 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -11149,7 +11149,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-330RCRCT-ND"
+			"311-330CRCT-ND"
 			(at 85.09 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -11608,7 +11608,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-330RCRCT-ND"
+			"311-330CRCT-ND"
 			(at 113.03 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -12067,7 +12067,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-330RCRCT-ND"
+			"311-330CRCT-ND"
 			(at 140.97 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -12526,7 +12526,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-330RCRCT-ND"
+			"311-330CRCT-ND"
 			(at 168.91 207.01 0)
 			(hide yes)
 			(show_name no)

@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "8051_DevBoard_V2.kicad_sch")
-		(date "2026-12-09T16:56:30")
+		(source "8051_DevBoard_V2/8051_DevBoard_V2.kicad_sch")
+		(date "2026-12-09T18:12:43")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -737,11 +737,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-6471-1-ND")
+					(name "DigiKey") "1276-3387-1-ND")
 				(field
 					(name "PartDesc") "10uF 50V X7R 1210 - buck input, rated above the 24V jack")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 				(field
 					(name "LCSC") "C138687")
 				(field
@@ -767,7 +767,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-6471-1-ND")
+				(value "1276-3387-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -775,7 +775,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -827,11 +827,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -857,7 +857,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -865,7 +865,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -917,11 +917,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -947,7 +947,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -955,7 +955,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -1007,11 +1007,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -1037,7 +1037,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -1045,7 +1045,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -1097,11 +1097,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -1127,7 +1127,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -1135,7 +1135,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -1187,11 +1187,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -1217,7 +1217,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -1225,7 +1225,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -1270,22 +1270,22 @@
 			(ref "C107")
 			(value "100uF 50V")
 			(footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm")
-			(datasheet "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+			(datasheet "https://www.vishay.com/en/search/?q=MAL214651101E3")
 			(fields
 				(field
-					(name "MPN") "50YXJ100M10X12.5")
+					(name "MPN") "MAL214651101E3")
 				(field
-					(name "Manufacturer") "Rubycon")
+					(name "Manufacturer") "Vishay")
 				(field
-					(name "DigiKey") "1189-2249-ND")
+					(name "DigiKey") "4498PHBK-ND")
 				(field
-					(name "PartDesc") "100uF 50V radial electrolytic - buck input bulk")
+					(name "PartDesc") "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-2249-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=4498PHBK-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm")
 				(field
-					(name "Datasheet") "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+					(name "Datasheet") "https://www.vishay.com/en/search/?q=MAL214651101E3")
 				(field
 					(name "Description")
 				)
@@ -1297,23 +1297,23 @@
 			)
 			(property
 				(name "MPN")
-				(value "50YXJ100M10X12.5")
+				(value "MAL214651101E3")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Rubycon")
+				(value "Vishay")
 			)
 			(property
 				(name "DigiKey")
-				(value "1189-2249-ND")
+				(value "4498PHBK-ND")
 			)
 			(property
 				(name "PartDesc")
-				(value "100uF 50V radial electrolytic - buck input bulk")
+				(value "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1189-2249-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=4498PHBK-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -2407,7 +2407,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-5K1CRCT-ND")
+					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2437,7 +2437,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-5K1CRCT-ND")
+				(value "311-5.10KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -2497,7 +2497,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2527,7 +2527,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -2587,7 +2587,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-5K1CRCT-ND")
+					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2617,7 +2617,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-5K1CRCT-ND")
+				(value "311-5.10KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -2677,7 +2677,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-5K1CRCT-ND")
+					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2707,7 +2707,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-5K1CRCT-ND")
+				(value "311-5.10KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -2767,7 +2767,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-5K1CRCT-ND")
+					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2797,7 +2797,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-5K1CRCT-ND")
+				(value "311-5.10KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -2857,7 +2857,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-2K4CRCT-ND")
+					(name "DigiKey") "311-2.40KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2887,7 +2887,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-2K4CRCT-ND")
+				(value "311-2.40KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -2947,7 +2947,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-0RCRCT-ND")
+					(name "DigiKey") "311-0.0CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -2977,7 +2977,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-0RCRCT-ND")
+				(value "311-0.0CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3037,7 +3037,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -3067,7 +3067,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3127,7 +3127,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-49K9CRCT-ND")
+					(name "DigiKey") "311-49.9KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -3157,7 +3157,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-49K9CRCT-ND")
+				(value "311-49.9KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3217,7 +3217,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-680RCRCT-ND")
+					(name "DigiKey") "311-680CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -3247,7 +3247,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-680RCRCT-ND")
+				(value "311-680CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3397,7 +3397,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-0RCRCT-ND")
+					(name "DigiKey") "311-0.0CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -3427,7 +3427,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-0RCRCT-ND")
+				(value "311-0.0CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3487,11 +3487,11 @@
 				(field
 					(name "Manufacturer") "Infineon")
 				(field
-					(name "DigiKey") "2156-CYPD3177-24LQXQ-ND")
+					(name "DigiKey") "448-CYPD3177-24LQXQ-ND")
 				(field
 					(name "PartDesc") "EZ-PD BCR standalone USB-C PD sink, resistor-configured, QFN-24 4x4")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=2156-CYPD3177-24LQXQ-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=448-CYPD3177-24LQXQ-ND")
 				(field
 					(name "LCSC") "C2959321")
 				(field
@@ -3517,7 +3517,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "2156-CYPD3177-24LQXQ-ND")
+				(value "448-CYPD3177-24LQXQ-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3525,7 +3525,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=2156-CYPD3177-24LQXQ-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=448-CYPD3177-24LQXQ-ND")
 			)
 			(property
 				(name "LCSC")
@@ -3639,22 +3639,22 @@
 			(ref "C110")
 			(value "100uF 50V")
 			(footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm")
-			(datasheet "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+			(datasheet "https://www.vishay.com/en/search/?q=MAL214651101E3")
 			(fields
 				(field
-					(name "MPN") "50YXJ100M10X12.5")
+					(name "MPN") "MAL214651101E3")
 				(field
-					(name "Manufacturer") "Rubycon")
+					(name "Manufacturer") "Vishay")
 				(field
-					(name "DigiKey") "1189-2249-ND")
+					(name "DigiKey") "4498PHBK-ND")
 				(field
-					(name "PartDesc") "100uF 50V radial electrolytic - buck input bulk")
+					(name "PartDesc") "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-2249-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=4498PHBK-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm")
 				(field
-					(name "Datasheet") "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+					(name "Datasheet") "https://www.vishay.com/en/search/?q=MAL214651101E3")
 				(field
 					(name "Description")
 				)
@@ -3666,23 +3666,23 @@
 			)
 			(property
 				(name "MPN")
-				(value "50YXJ100M10X12.5")
+				(value "MAL214651101E3")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Rubycon")
+				(value "Vishay")
 			)
 			(property
 				(name "DigiKey")
-				(value "1189-2249-ND")
+				(value "4498PHBK-ND")
 			)
 			(property
 				(name "PartDesc")
-				(value "100uF 50V radial electrolytic - buck input bulk")
+				(value "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1189-2249-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=4498PHBK-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -3730,11 +3730,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-6471-1-ND")
+					(name "DigiKey") "1276-3387-1-ND")
 				(field
 					(name "PartDesc") "10uF 50V X7R 1210 - buck input, rated above the 24V jack")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 				(field
 					(name "LCSC") "C138687")
 				(field
@@ -3760,7 +3760,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-6471-1-ND")
+				(value "1276-3387-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3768,7 +3768,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -3820,11 +3820,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-6471-1-ND")
+					(name "DigiKey") "1276-3387-1-ND")
 				(field
 					(name "PartDesc") "10uF 50V X7R 1210 - buck input, rated above the 24V jack")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 				(field
 					(name "LCSC") "C138687")
 				(field
@@ -3850,7 +3850,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-6471-1-ND")
+				(value "1276-3387-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3858,7 +3858,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -3910,11 +3910,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-6471-1-ND")
+					(name "DigiKey") "1276-3387-1-ND")
 				(field
 					(name "PartDesc") "10uF 50V X7R 1210 - buck input, rated above the 24V jack")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 				(field
 					(name "LCSC") "C138687")
 				(field
@@ -3940,7 +3940,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-6471-1-ND")
+				(value "1276-3387-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -3948,7 +3948,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4000,11 +4000,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -4030,7 +4030,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4038,7 +4038,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4090,11 +4090,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -4120,7 +4120,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4128,7 +4128,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4180,11 +4180,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-2888-1-ND")
+					(name "DigiKey") "1276-3047-1-ND")
 				(field
 					(name "PartDesc") "22uF 25V X5R 1206 - buck input/output bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 				(field
 					(name "LCSC") "C12891")
 				(field
@@ -4210,7 +4210,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-2888-1-ND")
+				(value "1276-3047-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4218,7 +4218,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4270,11 +4270,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-2888-1-ND")
+					(name "DigiKey") "1276-3047-1-ND")
 				(field
 					(name "PartDesc") "22uF 25V X5R 1206 - buck input/output bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 				(field
 					(name "LCSC") "C12891")
 				(field
@@ -4300,7 +4300,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-2888-1-ND")
+				(value "1276-3047-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4308,7 +4308,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4360,11 +4360,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-2888-1-ND")
+					(name "DigiKey") "1276-3047-1-ND")
 				(field
 					(name "PartDesc") "22uF 25V X5R 1206 - buck input/output bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 				(field
 					(name "LCSC") "C12891")
 				(field
@@ -4390,7 +4390,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-2888-1-ND")
+				(value "1276-3047-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4398,7 +4398,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4450,11 +4450,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-2888-1-ND")
+					(name "DigiKey") "1276-3047-1-ND")
 				(field
 					(name "PartDesc") "22uF 25V X5R 1206 - buck input/output bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 				(field
 					(name "LCSC") "C12891")
 				(field
@@ -4480,7 +4480,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-2888-1-ND")
+				(value "1276-3047-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4488,7 +4488,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4533,22 +4533,22 @@
 			(ref "C120")
 			(value "470uF 25V")
 			(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
-			(datasheet "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+			(datasheet "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf")
 			(fields
 				(field
-					(name "MPN") "25YXJ470M8X11.5")
+					(name "MPN") "25PX470MEFC8X11.5")
 				(field
 					(name "Manufacturer") "Rubycon")
 				(field
-					(name "DigiKey") "1189-3637-ND")
+					(name "DigiKey") "1189-25PX470MEFC8X11.5-ND")
 				(field
 					(name "PartDesc") "470uF 25V radial electrolytic, 8x11.5mm - servo/motor rail bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-3637-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
 				(field
-					(name "Datasheet") "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+					(name "Datasheet") "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf")
 				(field
 					(name "Description")
 				)
@@ -4560,7 +4560,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "25YXJ470M8X11.5")
+				(value "25PX470MEFC8X11.5")
 			)
 			(property
 				(name "Manufacturer")
@@ -4568,7 +4568,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1189-3637-ND")
+				(value "1189-25PX470MEFC8X11.5-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4576,7 +4576,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1189-3637-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -4624,11 +4624,11 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1860-1-ND")
+					(name "DigiKey") "311-4284-1-ND")
 				(field
 					(name "PartDesc") "8.2nF 50V X7R 0805 - buck compensation zero")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-1860-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-4284-1-ND")
 				(field
 					(name "LCSC") "C309490")
 				(field
@@ -4654,7 +4654,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1860-1-ND")
+				(value "311-4284-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4662,7 +4662,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=311-1860-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=311-4284-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4714,11 +4714,12 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1143-1-ND")
+					(name "DigiKey")
+				)
 				(field
-					(name "PartDesc") "100pF 50V C0G 0805 - buck compensation pole")
+					(name "PartDesc") "100pF 50V C0G 0805 - buck compensation pole - DigiKey alt CL21C101JCANNNC 1276-1261-1-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1143-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1261-1-ND")
 				(field
 					(name "LCSC") "C1790")
 				(field
@@ -4744,15 +4745,15 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1143-1-ND")
+				(value "")
 			)
 			(property
 				(name "PartDesc")
-				(value "100pF 50V C0G 0805 - buck compensation pole")
+				(value "100pF 50V C0G 0805 - buck compensation pole - DigiKey alt CL21C101JCANNNC 1276-1261-1-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1143-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1261-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4804,11 +4805,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -4834,7 +4835,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4842,7 +4843,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -4894,11 +4895,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -4924,7 +4925,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -4932,7 +4933,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -5242,11 +5243,11 @@
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
-					(name "DigiKey") "F4916CT-ND")
+					(name "DigiKey") "F3486CT-ND")
 				(field
 					(name "PartDesc") "PPTC resettable fuse, Ihold 1.1A, 33V, 1812 SMD")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=F4916CT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 				(field
 					(name "LCSC") "C142747")
 				(field
@@ -5272,7 +5273,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "F4916CT-ND")
+				(value "F3486CT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -5280,7 +5281,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=F4916CT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -5779,11 +5780,11 @@
 				(field
 					(name "Manufacturer") "Coilcraft")
 				(field
-					(name "DigiKey") "994-XAL6060-103MECCT-ND")
+					(name "DigiKey") "2457-XAL6060-103MEC-ND")
 				(field
 					(name "PartDesc") "10uH shielded power inductor, Isat 7.6A, Irms 5A, 27mohm, 6.6x6.4x6.1mm")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=994-XAL6060-103MECCT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=2457-XAL6060-103MEC-ND")
 				(field
 					(name "LCSC") "C5329540")
 				(field
@@ -5809,7 +5810,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "994-XAL6060-103MECCT-ND")
+				(value "2457-XAL6060-103MEC-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -5817,7 +5818,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=994-XAL6060-103MECCT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=2457-XAL6060-103MEC-ND")
 			)
 			(property
 				(name "LCSC")
@@ -5959,7 +5960,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-57K6CRCT-ND")
+					(name "DigiKey") "311-57.6KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -5989,7 +5990,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-57K6CRCT-ND")
+				(value "311-57.6KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6139,7 +6140,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-52K3CRCT-ND")
+					(name "DigiKey") "311-52.3KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -6169,7 +6170,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-52K3CRCT-ND")
+				(value "311-52.3KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6229,7 +6230,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -6259,7 +6260,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6319,7 +6320,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-8K2CRCT-ND")
+					(name "DigiKey") "311-8.20KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -6349,7 +6350,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-8K2CRCT-ND")
+				(value "311-8.20KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6409,7 +6410,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-2K2CRCT-ND")
+					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -6439,7 +6440,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-2K2CRCT-ND")
+				(value "311-2.20KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6499,7 +6500,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-2K2CRCT-ND")
+					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -6529,7 +6530,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-2K2CRCT-ND")
+				(value "311-2.20KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6679,7 +6680,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -6709,7 +6710,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -6985,11 +6986,11 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "DigiKey") "296-38623-1-ND")
+					(name "DigiKey") "296-35072-1-ND")
 				(field
 					(name "PartDesc") "4.5-42V 3.5A step-down converter, 200kHz-2.5MHz, SO PowerPAD-8")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=296-38623-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=296-35072-1-ND")
 				(field
 					(name "LCSC") "C45886")
 				(field
@@ -7015,7 +7016,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "296-38623-1-ND")
+				(value "296-35072-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7023,7 +7024,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=296-38623-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=296-35072-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7195,11 +7196,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -7225,7 +7226,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7233,7 +7234,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7285,11 +7286,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -7315,7 +7316,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7323,7 +7324,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7375,11 +7376,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -7405,7 +7406,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7413,7 +7414,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7465,11 +7466,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -7495,7 +7496,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7503,7 +7504,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7639,11 +7640,12 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1158-1-ND")
+					(name "DigiKey")
+				)
 				(field
-					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 				(field
 					(name "LCSC") "C107115")
 				(field
@@ -7669,15 +7671,15 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1158-1-ND")
+				(value "")
 			)
 			(property
 				(name "PartDesc")
-				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7729,11 +7731,12 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1158-1-ND")
+					(name "DigiKey")
+				)
 				(field
-					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 				(field
 					(name "LCSC") "C107115")
 				(field
@@ -7759,15 +7762,15 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1158-1-ND")
+				(value "")
 			)
 			(property
 				(name "PartDesc")
-				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7819,11 +7822,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -7849,7 +7852,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7857,7 +7860,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -7909,11 +7912,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -7939,7 +7942,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -7947,7 +7950,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -8251,11 +8254,11 @@
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
-					(name "DigiKey") "F4916CT-ND")
+					(name "DigiKey") "F3486CT-ND")
 				(field
 					(name "PartDesc") "PPTC resettable fuse, Ihold 1.1A, 33V, 1812 SMD")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=F4916CT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 				(field
 					(name "LCSC") "C142747")
 				(field
@@ -8281,7 +8284,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "F4916CT-ND")
+				(value "F3486CT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -8289,7 +8292,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=F4916CT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -8475,22 +8478,22 @@
 			(ref "J13")
 			(value "AVR ISP 2x3")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 			(fields
 				(field
 					(name "MPN") "PRPC003DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PRPC003DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-03-ND")
 				(field
 					(name "PartDesc") "2x3 0.1in header, AVR-ISP pinout")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 				(field
 					(name "Description")
 				)
@@ -8510,7 +8513,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PRPC003DAAN-RC-ND")
+				(value "S2011EC-03-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -8518,7 +8521,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -8571,22 +8574,22 @@
 			(ref "J14")
 			(value "32U4 ISP")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 			(fields
 				(field
 					(name "MPN") "PRPC003DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PRPC003DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-03-ND")
 				(field
 					(name "PartDesc") "2x3 0.1in header, AVR-ISP pinout")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 				(field
 					(name "Description")
 				)
@@ -8606,7 +8609,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PRPC003DAAN-RC-ND")
+				(value "S2011EC-03-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -8614,7 +8617,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -8667,22 +8670,22 @@
 			(ref "JP3")
 			(value "ISP ENABLE")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -8694,7 +8697,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -8702,7 +8705,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -8710,7 +8713,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -8769,22 +8772,22 @@
 			(ref "JP4")
 			(value "UART ENABLE")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -8796,7 +8799,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -8804,7 +8807,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -8812,7 +8815,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -8866,11 +8869,11 @@
 				(field
 					(name "Manufacturer") "Nexperia")
 				(field
-					(name "DigiKey") "1727-3022-1-ND")
+					(name "DigiKey") "1727-2917-1-ND")
 				(field
 					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
 					(name "LCSC") "C57316")
 				(field
@@ -8896,7 +8899,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1727-3022-1-ND")
+				(value "1727-2917-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -8904,7 +8907,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -8959,7 +8962,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-5K1CRCT-ND")
+					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -8989,7 +8992,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-5K1CRCT-ND")
+				(value "311-5.10KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9049,7 +9052,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-5K1CRCT-ND")
+					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9079,7 +9082,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-5K1CRCT-ND")
+				(value "311-5.10KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9139,7 +9142,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9169,7 +9172,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9229,7 +9232,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9259,7 +9262,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9319,7 +9322,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9349,7 +9352,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9409,7 +9412,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9439,7 +9442,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9499,7 +9502,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9529,7 +9532,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9589,7 +9592,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9619,7 +9622,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9679,7 +9682,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9709,7 +9712,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9769,7 +9772,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9799,7 +9802,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9859,7 +9862,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9889,7 +9892,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -9949,7 +9952,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -9979,7 +9982,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10039,7 +10042,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -10069,7 +10072,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10129,7 +10132,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -10159,7 +10162,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10219,7 +10222,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -10249,7 +10252,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10309,7 +10312,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -10339,7 +10342,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10399,7 +10402,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -10429,7 +10432,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10788,9 +10791,9 @@
 					(name "DigiKey")
 				)
 				(field
-					(name "PartDesc") "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR")
+					(name "PartDesc") "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR XC1282CT-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=ECS-160-20-5PX-TR")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=XC1282CT-ND")
 				(field
 					(name "LCSC") "C12676")
 				(field
@@ -10820,11 +10823,11 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR")
+				(value "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR XC1282CT-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=ECS-160-20-5PX-TR")
+				(value "https://www.digikey.com/en/products/result?keywords=XC1282CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -10876,11 +10879,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -10906,7 +10909,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -10914,7 +10917,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -11050,11 +11053,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -11080,7 +11083,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -11088,7 +11091,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -11140,11 +11143,12 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1158-1-ND")
+					(name "DigiKey")
+				)
 				(field
-					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 				(field
 					(name "LCSC") "C107115")
 				(field
@@ -11170,15 +11174,15 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1158-1-ND")
+				(value "")
 			)
 			(property
 				(name "PartDesc")
-				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -11230,11 +11234,12 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1158-1-ND")
+					(name "DigiKey")
+				)
 				(field
-					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+					(name "PartDesc") "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 				(field
 					(name "LCSC") "C107115")
 				(field
@@ -11260,15 +11265,15 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1158-1-ND")
+				(value "")
 			)
 			(property
 				(name "PartDesc")
-				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal")
+				(value "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -11896,7 +11901,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -11926,7 +11931,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -11986,7 +11991,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -12016,7 +12021,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -12579,9 +12584,9 @@
 					(name "DigiKey")
 				)
 				(field
-					(name "PartDesc") "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR")
+					(name "PartDesc") "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR XC1248CT-ND")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=ECS-110.5-20-5PX-TR")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=XC1248CT-ND")
 				(field
 					(name "LCSC") "C2245")
 				(field
@@ -12611,11 +12616,11 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR")
+				(value "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR XC1248CT-ND")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=ECS-110.5-20-5PX-TR")
+				(value "https://www.digikey.com/en/products/result?keywords=XC1248CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -12660,22 +12665,22 @@
 			(ref "JP40")
 			(value "P0 / BLOCK")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -12687,7 +12692,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -12695,7 +12700,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -12703,7 +12708,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -12888,22 +12893,22 @@
 			(ref "JP42")
 			(value "P0 / BLOCK")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -12915,7 +12920,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -12923,7 +12928,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -12931,7 +12936,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -13116,22 +13121,22 @@
 			(ref "JP44")
 			(value "P0 / BLOCK")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -13143,7 +13148,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -13151,7 +13156,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -13159,7 +13164,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -13344,22 +13349,22 @@
 			(ref "JP46")
 			(value "P0 / BLOCK")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -13371,7 +13376,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -13379,7 +13384,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -13387,7 +13392,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -13572,22 +13577,22 @@
 			(ref "JP48")
 			(value "P0 / BLOCK")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -13599,7 +13604,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -13607,7 +13612,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -13615,7 +13620,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -13800,22 +13805,22 @@
 			(ref "JP50")
 			(value "PATCH")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -13827,7 +13832,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -13835,7 +13840,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -13843,7 +13848,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -13926,22 +13931,22 @@
 			(ref "JP51")
 			(value "PATCH")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -13953,7 +13958,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -13961,7 +13966,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -13969,7 +13974,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -14052,22 +14057,22 @@
 			(ref "JP52")
 			(value "PATCH")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -14079,7 +14084,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -14087,7 +14092,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -14095,7 +14100,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -14178,22 +14183,22 @@
 			(ref "JP53")
 			(value "PATCH")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -14205,7 +14210,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -14213,7 +14218,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -14221,7 +14226,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -14316,22 +14321,22 @@
 			(ref "JP54")
 			(value "SELECT")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x16_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x16_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -14343,7 +14348,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -14351,7 +14356,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -14359,7 +14364,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -14490,22 +14495,22 @@
 			(ref "JP55")
 			(value "SELECT")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -14517,7 +14522,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -14525,7 +14530,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -14533,7 +14538,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -14616,22 +14621,22 @@
 			(ref "JP56")
 			(value "PATCH")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical")
-			(datasheet "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+			(datasheet "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			(fields
 				(field
-					(name "MPN") "PREC020DAAN-RC")
+					(name "MPN") "PRPC020DAAN-RC")
 				(field
 					(name "Manufacturer") "Sullins")
 				(field
-					(name "DigiKey") "35-PREC020DAAN-RC-ND")
+					(name "DigiKey") "S2011EC-20-ND")
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical")
 				(field
-					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+					(name "Datasheet") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Description")
 				)
@@ -14643,7 +14648,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "PREC020DAAN-RC")
+				(value "PRPC020DAAN-RC")
 			)
 			(property
 				(name "Manufacturer")
@@ -14651,7 +14656,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "35-PREC020DAAN-RC-ND")
+				(value "S2011EC-20-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -14659,7 +14664,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -14743,11 +14748,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -14773,7 +14778,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -14781,7 +14786,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -15718,11 +15723,11 @@
 				(field
 					(name "Manufacturer") "Nexperia")
 				(field
-					(name "DigiKey") "1727-3022-1-ND")
+					(name "DigiKey") "1727-2917-1-ND")
 				(field
 					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
 					(name "LCSC") "C57316")
 				(field
@@ -15748,7 +15753,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1727-3022-1-ND")
+				(value "1727-2917-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -15756,7 +15761,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -15811,11 +15816,11 @@
 				(field
 					(name "Manufacturer") "Nexperia")
 				(field
-					(name "DigiKey") "1727-3022-1-ND")
+					(name "DigiKey") "1727-2917-1-ND")
 				(field
 					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
 					(name "LCSC") "C57316")
 				(field
@@ -15841,7 +15846,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1727-3022-1-ND")
+				(value "1727-2917-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -15849,7 +15854,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -15904,11 +15909,11 @@
 				(field
 					(name "Manufacturer") "Nexperia")
 				(field
-					(name "DigiKey") "1727-3022-1-ND")
+					(name "DigiKey") "1727-2917-1-ND")
 				(field
 					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
 					(name "LCSC") "C57316")
 				(field
@@ -15934,7 +15939,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1727-3022-1-ND")
+				(value "1727-2917-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -15942,7 +15947,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -15997,11 +16002,11 @@
 				(field
 					(name "Manufacturer") "Nexperia")
 				(field
-					(name "DigiKey") "1727-3022-1-ND")
+					(name "DigiKey") "1727-2917-1-ND")
 				(field
 					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
 					(name "LCSC") "C57316")
 				(field
@@ -16027,7 +16032,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1727-3022-1-ND")
+				(value "1727-2917-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16035,7 +16040,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -16090,7 +16095,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16120,7 +16125,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16180,7 +16185,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16210,7 +16215,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16270,7 +16275,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16300,7 +16305,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16360,7 +16365,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16390,7 +16395,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16450,7 +16455,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16480,7 +16485,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16540,7 +16545,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16570,7 +16575,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16630,7 +16635,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16660,7 +16665,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16720,7 +16725,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16750,7 +16755,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16810,7 +16815,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-150RCRCT-ND")
+					(name "DigiKey") "311-150CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16840,7 +16845,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-150RCRCT-ND")
+				(value "311-150CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16900,7 +16905,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-680RCRCT-ND")
+					(name "DigiKey") "311-680CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -16930,7 +16935,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-680RCRCT-ND")
+				(value "311-680CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -16990,7 +16995,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-680RCRCT-ND")
+					(name "DigiKey") "311-680CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -17020,7 +17025,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-680RCRCT-ND")
+				(value "311-680CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -17080,7 +17085,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-680RCRCT-ND")
+					(name "DigiKey") "311-680CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -17110,7 +17115,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-680RCRCT-ND")
+				(value "311-680CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -17170,7 +17175,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-680RCRCT-ND")
+					(name "DigiKey") "311-680CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -17200,7 +17205,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-680RCRCT-ND")
+				(value "311-680CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -17260,11 +17265,11 @@
 				(field
 					(name "Manufacturer") "Bourns")
 				(field
-					(name "DigiKey") "3296W-103LFCT-ND")
+					(name "DigiKey") "3296W-103LF-ND")
 				(field
 					(name "PartDesc") "10k cermet trimmer, 25-turn, 3/8in square vertical, THT")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND")
 				(field
 					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
 				(field
@@ -17288,7 +17293,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "3296W-103LFCT-ND")
+				(value "3296W-103LF-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -17296,7 +17301,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -17569,11 +17574,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -17599,7 +17604,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -17607,7 +17612,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -17659,11 +17664,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -17689,7 +17694,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -17697,7 +17702,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -18961,11 +18966,11 @@
 				(field
 					(name "Manufacturer") "Nexperia")
 				(field
-					(name "DigiKey") "1727-2965-1-ND")
+					(name "DigiKey") "1727-2919-1-ND")
 				(field
 					(name "PartDesc") "NPN 45V 500mA, SOT-23 - buzzer driver")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2965-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2919-1-ND")
 				(field
 					(name "LCSC") "C52801")
 				(field
@@ -18991,7 +18996,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1727-2965-1-ND")
+				(value "1727-2919-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -18999,7 +19004,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1727-2965-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1727-2919-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -19054,7 +19059,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19084,7 +19089,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19144,7 +19149,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19174,7 +19179,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19234,7 +19239,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19264,7 +19269,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19324,7 +19329,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19354,7 +19359,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19414,7 +19419,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19444,7 +19449,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19504,7 +19509,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19534,7 +19539,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19594,7 +19599,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19624,7 +19629,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19684,7 +19689,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19714,7 +19719,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19774,7 +19779,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19804,7 +19809,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19864,7 +19869,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19894,7 +19899,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -19954,7 +19959,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-100RCRCT-ND")
+					(name "DigiKey") "311-100CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -19984,7 +19989,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-100RCRCT-ND")
+				(value "311-100CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -20044,7 +20049,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -20074,7 +20079,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -20134,7 +20139,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-100RCRCT-ND")
+					(name "DigiKey") "311-100CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -20164,7 +20169,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-100RCRCT-ND")
+				(value "311-100CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -20828,7 +20833,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -20858,7 +20863,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -20918,7 +20923,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -20948,7 +20953,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -21008,7 +21013,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -21038,7 +21043,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -21098,7 +21103,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -21128,7 +21133,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -21188,7 +21193,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -21218,7 +21223,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -21278,7 +21283,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -21308,7 +21313,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -21368,7 +21373,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -21398,7 +21403,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -21458,7 +21463,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -21488,7 +21493,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -22828,11 +22833,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -22858,7 +22863,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -22866,7 +22871,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -22918,11 +22923,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1066-1-ND")
+					(name "DigiKey") "1276-1029-1-ND")
 				(field
 					(name "PartDesc") "1uF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 				(field
 					(name "LCSC") "C28323")
 				(field
@@ -22948,7 +22953,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1066-1-ND")
+				(value "1276-1029-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -22956,7 +22961,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -23008,11 +23013,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -23038,7 +23043,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -23046,7 +23051,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -23458,7 +23463,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -23488,7 +23493,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -23548,11 +23553,11 @@
 				(field
 					(name "Manufacturer") "Bourns")
 				(field
-					(name "DigiKey") "3296W-103LFCT-ND")
+					(name "DigiKey") "3296W-103LF-ND")
 				(field
 					(name "PartDesc") "10k cermet trimmer, 25-turn, 3/8in square vertical, THT")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND")
 				(field
 					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
 				(field
@@ -23576,7 +23581,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "3296W-103LFCT-ND")
+				(value "3296W-103LF-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -23584,7 +23589,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -23767,11 +23772,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -23797,7 +23802,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -23805,7 +23810,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -23857,11 +23862,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -23887,7 +23892,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -23895,7 +23900,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -23947,11 +23952,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -23977,7 +23982,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -23985,7 +23990,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -24037,11 +24042,11 @@
 				(field
 					(name "Manufacturer") "Everlight")
 				(field
-					(name "DigiKey") "1080-1381-ND")
+					(name "DigiKey") "1080-1159-ND")
 				(field
 					(name "PartDesc") "NPN phototransistor, 3mm clear THT, peak 940nm but broad visible response")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1080-1381-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1080-1159-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D3.0mm")
 				(field
@@ -24065,7 +24070,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1080-1381-ND")
+				(value "1080-1159-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24073,7 +24078,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1080-1381-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1080-1159-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -24117,7 +24122,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-100RCRCT-ND")
+					(name "DigiKey") "311-100CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -24147,7 +24152,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-100RCRCT-ND")
+				(value "311-100CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24207,7 +24212,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-100RCRCT-ND")
+					(name "DigiKey") "311-100CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -24237,7 +24242,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-100RCRCT-ND")
+				(value "311-100CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24297,7 +24302,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -24327,7 +24332,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24387,7 +24392,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -24417,7 +24422,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24477,7 +24482,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -24507,7 +24512,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24567,7 +24572,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -24597,7 +24602,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24657,11 +24662,11 @@
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
-					(name "DigiKey") "BC2669CT-ND")
+					(name "DigiKey") "BC3395CT-ND")
 				(field
 					(name "PartDesc") "10k NTC thermistor, B25/85 = 3984K, 1%, 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=BC2669CT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=BC3395CT-ND")
 				(field
 					(name "LCSC") "C3195213")
 				(field
@@ -24687,7 +24692,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "BC2669CT-ND")
+				(value "BC3395CT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -24695,7 +24700,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=BC2669CT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=BC3395CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -25073,11 +25078,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -25103,7 +25108,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25111,7 +25116,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -25163,11 +25168,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -25193,7 +25198,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25201,7 +25206,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -25253,11 +25258,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -25283,7 +25288,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25291,7 +25296,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -25343,11 +25348,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -25373,7 +25378,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25381,7 +25386,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -25709,7 +25714,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-4K7CRCT-ND")
+					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -25739,7 +25744,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-4K7CRCT-ND")
+				(value "311-4.70KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25799,7 +25804,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-4K7CRCT-ND")
+					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -25829,7 +25834,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-4K7CRCT-ND")
+				(value "311-4.70KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25889,7 +25894,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-4K7CRCT-ND")
+					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -25919,7 +25924,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-4K7CRCT-ND")
+				(value "311-4.70KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -25979,7 +25984,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-4K7CRCT-ND")
+					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -26009,7 +26014,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-4K7CRCT-ND")
+				(value "311-4.70KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26069,7 +26074,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -26099,7 +26104,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26159,7 +26164,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -26189,7 +26194,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26249,7 +26254,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -26279,7 +26284,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26339,11 +26344,11 @@
 				(field
 					(name "Manufacturer") "NXP")
 				(field
-					(name "DigiKey") "568-4195-1-ND")
+					(name "DigiKey") "568-4688-1-ND")
 				(field
 					(name "PartDesc") "Digital temperature sensor + thermal watchdog, I2C, SO-8, 2.8-5.5V")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=568-4195-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=568-4688-1-ND")
 				(field
 					(name "LCSC") "C34565")
 				(field
@@ -26369,7 +26374,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "568-4195-1-ND")
+				(value "568-4688-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26377,7 +26382,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=568-4195-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=568-4688-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -26447,11 +26452,11 @@
 				(field
 					(name "Manufacturer") "Analog Devices")
 				(field
-					(name "DigiKey") "DS3231MZ+TRLCT-ND")
+					(name "DigiKey") "175-DS3231MZ+TRLCT-ND")
 				(field
 					(name "PartDesc") "I2C RTC with integrated MEMS resonator, +/-5ppm, SOIC-8, battery backup")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=DS3231MZ%2BTRLCT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=175-DS3231MZ%2BTRLCT-ND")
 				(field
 					(name "LCSC") "C107410")
 				(field
@@ -26477,7 +26482,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "DS3231MZ+TRLCT-ND")
+				(value "175-DS3231MZ+TRLCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26485,7 +26490,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=DS3231MZ%2BTRLCT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=175-DS3231MZ%2BTRLCT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -26555,11 +26560,11 @@
 				(field
 					(name "Manufacturer") "STMicroelectronics")
 				(field
-					(name "DigiKey") "497-LSM6DSOTRCT-ND")
+					(name "DigiKey") "497-18181-1-ND")
 				(field
 					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=497-LSM6DSOTRCT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND")
 				(field
 					(name "LCSC") "C2655100")
 				(field
@@ -26585,7 +26590,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "497-LSM6DSOTRCT-ND")
+				(value "497-18181-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26593,7 +26598,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=497-LSM6DSOTRCT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -26765,11 +26770,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-2888-1-ND")
+					(name "DigiKey") "1276-3047-1-ND")
 				(field
 					(name "PartDesc") "22uF 25V X5R 1206 - buck input/output bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 				(field
 					(name "LCSC") "C12891")
 				(field
@@ -26795,7 +26800,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-2888-1-ND")
+				(value "1276-3047-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26803,7 +26808,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -26855,11 +26860,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1006-1-ND")
+					(name "DigiKey") "1276-1003-1-ND")
 				(field
 					(name "PartDesc") "100nF 50V X7R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
 					(name "LCSC") "C1711")
 				(field
@@ -26885,7 +26890,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1006-1-ND")
+				(value "1276-1003-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26893,7 +26898,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -26945,11 +26950,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1101-1-ND")
+					(name "DigiKey") "1276-1763-1-ND")
 				(field
 					(name "PartDesc") "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1101-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1763-1-ND")
 				(field
 					(name "LCSC") "C87994")
 				(field
@@ -26975,7 +26980,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1101-1-ND")
+				(value "1276-1763-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -26983,7 +26988,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1101-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1763-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -27035,11 +27040,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1004-1-ND")
+					(name "DigiKey") "1276-1078-1-ND")
 				(field
 					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
 					(name "LCSC") "C84715")
 				(field
@@ -27065,7 +27070,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1004-1-ND")
+				(value "1276-1078-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -27073,7 +27078,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -27118,22 +27123,22 @@
 			(ref "C145")
 			(value "470uF 25V")
 			(footprint "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
-			(datasheet "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+			(datasheet "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf")
 			(fields
 				(field
-					(name "MPN") "25YXJ470M8X11.5")
+					(name "MPN") "25PX470MEFC8X11.5")
 				(field
 					(name "Manufacturer") "Rubycon")
 				(field
-					(name "DigiKey") "1189-3637-ND")
+					(name "DigiKey") "1189-25PX470MEFC8X11.5-ND")
 				(field
 					(name "PartDesc") "470uF 25V radial electrolytic, 8x11.5mm - servo/motor rail bulk")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-3637-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm")
 				(field
-					(name "Datasheet") "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+					(name "Datasheet") "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf")
 				(field
 					(name "Description")
 				)
@@ -27145,7 +27150,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "25YXJ470M8X11.5")
+				(value "25PX470MEFC8X11.5")
 			)
 			(property
 				(name "Manufacturer")
@@ -27153,7 +27158,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1189-3637-ND")
+				(value "1189-25PX470MEFC8X11.5-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -27161,7 +27166,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1189-3637-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND")
 			)
 			(property
 				(name "Sheetname")
@@ -27377,11 +27382,11 @@
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
-					(name "DigiKey") "F4916CT-ND")
+					(name "DigiKey") "F3486CT-ND")
 				(field
 					(name "PartDesc") "PPTC resettable fuse, Ihold 1.1A, 33V, 1812 SMD")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=F4916CT-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 				(field
 					(name "LCSC") "C142747")
 				(field
@@ -27407,7 +27412,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "F4916CT-ND")
+				(value "F3486CT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -27415,7 +27420,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=F4916CT-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -27470,9 +27475,9 @@
 					(name "DigiKey")
 				)
 				(field
-					(name "PartDesc") "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR")
+					(name "PartDesc") "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 				(field
 					(name "LCSC") "C18198343")
 				(field
@@ -27502,11 +27507,11 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR")
+				(value "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR")
+				(value "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -27561,9 +27566,9 @@
 					(name "DigiKey")
 				)
 				(field
-					(name "PartDesc") "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR")
+					(name "PartDesc") "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 				(field
 					(name "LCSC") "C18198343")
 				(field
@@ -27593,11 +27598,11 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR")
+				(value "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR")
+				(value "https://www.digikey.com/en/products/result?keywords=F3486CT-ND")
 			)
 			(property
 				(name "LCSC")
@@ -28627,7 +28632,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-2K2CRCT-ND")
+					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -28657,7 +28662,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-2K2CRCT-ND")
+				(value "311-2.20KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -28717,7 +28722,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-2K2CRCT-ND")
+					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -28747,7 +28752,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-2K2CRCT-ND")
+				(value "311-2.20KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -28807,7 +28812,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -28837,7 +28842,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -28897,7 +28902,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -28927,7 +28932,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -28987,7 +28992,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -29017,7 +29022,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29077,7 +29082,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -29107,7 +29112,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29167,7 +29172,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -29197,7 +29202,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29257,7 +29262,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -29287,7 +29292,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29485,11 +29490,11 @@
 				(field
 					(name "Manufacturer") "Texas Instruments")
 				(field
-					(name "DigiKey") "296-35890-1-ND")
+					(name "DigiKey") "296-29434-1-ND")
 				(field
 					(name "PartDesc") "Dual H-bridge motor driver, 2.7-10.8V, 1.5A rms/ch, HTSSOP-16 PowerPAD")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=296-35890-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=296-29434-1-ND")
 				(field
 					(name "LCSC") "C50506")
 				(field
@@ -29515,7 +29520,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "296-35890-1-ND")
+				(value "296-29434-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29523,7 +29528,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=296-35890-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=296-29434-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -29620,11 +29625,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-2872-1-ND")
+					(name "DigiKey") "1276-2891-1-ND")
 				(field
 					(name "PartDesc") "10uF 25V X5R 0805")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2872-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-2891-1-ND")
 				(field
 					(name "LCSC") "C15850")
 				(field
@@ -29650,7 +29655,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-2872-1-ND")
+				(value "1276-2891-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29658,7 +29663,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-2872-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-2891-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -29710,11 +29715,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1004-1-ND")
+					(name "DigiKey") "1276-1078-1-ND")
 				(field
 					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
 					(name "LCSC") "C84715")
 				(field
@@ -29740,7 +29745,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1004-1-ND")
+				(value "1276-1078-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29748,7 +29753,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -29800,11 +29805,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1004-1-ND")
+					(name "DigiKey") "1276-1078-1-ND")
 				(field
 					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
 					(name "LCSC") "C84715")
 				(field
@@ -29830,7 +29835,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1004-1-ND")
+				(value "1276-1078-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29838,7 +29843,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -29890,11 +29895,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1004-1-ND")
+					(name "DigiKey") "1276-1078-1-ND")
 				(field
 					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
 					(name "LCSC") "C84715")
 				(field
@@ -29920,7 +29925,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1004-1-ND")
+				(value "1276-1078-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -29928,7 +29933,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -29980,11 +29985,11 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "DigiKey") "1276-1004-1-ND")
+					(name "DigiKey") "1276-1078-1-ND")
 				(field
 					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
 					(name "LCSC") "C84715")
 				(field
@@ -30010,7 +30015,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "1276-1004-1-ND")
+				(value "1276-1078-1-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30018,7 +30023,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 			)
 			(property
 				(name "LCSC")
@@ -30436,7 +30441,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-100RCRCT-ND")
+					(name "DigiKey") "311-100CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -30466,7 +30471,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-100RCRCT-ND")
+				(value "311-100CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30526,7 +30531,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -30556,7 +30561,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30616,7 +30621,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -30646,7 +30651,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30706,7 +30711,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -30736,7 +30741,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30796,7 +30801,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -30826,7 +30831,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30886,7 +30891,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -30916,7 +30921,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -30976,7 +30981,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31006,7 +31011,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31066,7 +31071,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31096,7 +31101,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31156,7 +31161,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-10KCRCT-ND")
+					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31186,7 +31191,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-10KCRCT-ND")
+				(value "311-10.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31246,7 +31251,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-1KCRCT-ND")
+					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31276,7 +31281,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-1KCRCT-ND")
+				(value "311-1.00KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31336,7 +31341,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31366,7 +31371,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31426,7 +31431,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31456,7 +31461,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31516,7 +31521,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31546,7 +31551,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31606,7 +31611,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31636,7 +31641,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31696,7 +31701,7 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-330RCRCT-ND")
+					(name "DigiKey") "311-330CRCT-ND")
 				(field
 					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
 				(field
@@ -31726,7 +31731,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-330RCRCT-ND")
+				(value "311-330CRCT-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31786,11 +31791,11 @@
 				(field
 					(name "Manufacturer") "Vishay")
 				(field
-					(name "DigiKey") "751-1795-5-ND")
+					(name "DigiKey") "751-1227-ND")
 				(field
 					(name "PartDesc") "38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=751-1795-5-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=751-1227-ND")
 				(field
 					(name "Footprint") "OptoDevice:Vishay_MINICAST-3Pin")
 				(field
@@ -31814,7 +31819,7 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "751-1795-5-ND")
+				(value "751-1227-ND")
 			)
 			(property
 				(name "PartDesc")
@@ -31822,7 +31827,7 @@
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=751-1795-5-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=751-1227-ND")
 			)
 			(property
 				(name "Sheetname")

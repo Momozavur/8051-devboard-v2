@@ -48,9 +48,10 @@ def group(parts, key):
 
 
 def alt_mpn(p):
-    """DigiKey alternate for an LCSC-only part, from the description."""
-    m = re.search(r"DigiKey alt\s+(\S+)", p.get("Description", ""))
-    return m.group(1) if m else ""
+    """(MPN, DigiKey number) of the DigiKey alternate for an LCSC-only part,
+    from a "DigiKey alt <MPN> [<DigiKey PN>]" note in the description."""
+    m = re.search(r"DigiKey alt\s+(\S+)(?:\s+(\S+-ND))?", p.get("Description", ""))
+    return (m.group(1), m.group(2) or "") if m else ("", "")
 
 
 def strip_length(mpn):
@@ -102,8 +103,9 @@ def main(bom_csv, pos_csv, out):
             p = g[0]
             desc = p["Description"]
             qty = len(g)
-            if not dkpn.strip():
-                alt = alt_mpn(p)
+            alt_used = not dkpn.strip()
+            if alt_used:
+                alt, dkpn = alt_mpn(p)
                 mpn = alt or mpn
                 desc = "(LCSC-only part; DigiKey equivalent %s) %s" % (alt or "see MPN", desc)
             strip = strip_length(mpn)
@@ -116,7 +118,7 @@ def main(bom_csv, pos_csv, out):
                 qty = -(-need // strip) + 1
                 desc = "%s - %d positions needed across %d headers, cut from %d-position strips" % (
                     desc, need, len(g), strip)
-            rows.append([qty, dkpn, mpn, p["Manufacturer"],
+            rows.append([qty, dkpn, mpn, "" if alt_used else p["Manufacturer"],
                          ",".join(q["Reference"] for q in g), desc])
         return rows
 

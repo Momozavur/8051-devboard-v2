@@ -71,13 +71,13 @@ part("SOCKET40", "110-99-640-41-001000", "Mill-Max", "ED3740-ND",
 # that is actually stocked deep.  ECS-110.5-20-5PX-TR is the DigiKey-side
 # equivalent: same HC-49/US-SMD land, same 20 pF load.
 part("XTAL11M", "X49SM110592MSD2SC", "YXC", "",
-     "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR",
+     "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR XC1248CT-ND",
      "https://www.yxc-crystal.com/upload/file/X49SM.pdf",
-     order="ECS-110.5-20-5PX-TR", lcsc="C2245")
-part("C33P", "CC0805JRNPO9BN330", "Yageo", "311-1158-1-ND",
-     "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal",
+     order="XC1248CT-ND", lcsc="C2245")
+part("C33P", "CC0805JRNPO9BN330", "Yageo", "",
+     "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND",
      "https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-50V_19.pdf",
-     lcsc="C107115")
+     order="311-4175-1-ND", lcsc="C107115")
 part("BRIDGE", "ATMEGA32U4-AU", "Microchip", "ATMEGA32U4-AU-ND",
      "USB AVR, 32K Flash, TQFP-44 - onboard ISP programmer + USB CDC console",
      "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
@@ -106,11 +106,11 @@ part("SEGDRV", "TBD62083AFWG,EL", "Toshiba", "TBD62083AFWGELCT-ND",
      "8-ch DMOS sink driver, SOIC-18 300mil (ULN2803A pinout, lower Vdrop)",
      "https://toshiba.semicon-storage.com/info/docget.jsp?did=29893",
      lcsc="C165895")
-part("PNP", "BC807-40,215", "Nexperia", "1727-3022-1-ND",
+part("PNP", "BC807-40,215", "Nexperia", "1727-2917-1-ND",
      "PNP 45V 500mA, SOT-23 - digit driver / reset inverter",
      "https://assets.nexperia.com/documents/data-sheet/BC807_BC807W_BC327.pdf",
      lcsc="C57316")
-part("NPN", "BC817-40,215", "Nexperia", "1727-2965-1-ND",
+part("NPN", "BC817-40,215", "Nexperia", "1727-2919-1-ND",
      "NPN 45V 500mA, SOT-23 - buzzer driver",
      "https://assets.nexperia.com/documents/data-sheet/BC817_BC817W_BC337.pdf",
      lcsc="C52801")
@@ -123,7 +123,7 @@ part("ADC", "MCP3208-CI/SL", "Microchip", "MCP3208-CI/SL-ND",
 # at RV2, but one part number, one footprint and one screwdriver for both is
 # worth more than the knob - and a 25-turn trimmer is far easier to park on a
 # precise voltage when the point of the exercise is reading a precise count.
-part("TRIM10K", "3296W-1-103LF", "Bourns", "3296W-103LFCT-ND",
+part("TRIM10K", "3296W-1-103LF", "Bourns", "3296W-103LF-ND",
      "10k cermet trimmer, 25-turn, 3/8in square vertical, THT",
      "https://www.bourns.com/docs/Product-Datasheets/3296.pdf")
 part("TACT", "TL1105F160Q", "E-Switch", "EG1827-ND",
@@ -309,12 +309,27 @@ _RES_LCSC = {
 }
 
 
+def _dk_rcode(code):
+    """The value as DigiKey writes it inside a Yageo RC number: three
+    significant digits, so 10K -> 10.0K, 2K2 -> 2.20K, 150R -> 150,
+    0R -> 0.0 (311-10.0KCRCT-ND, 311-0.0CRCT-ND)."""
+    i = 0
+    while i < len(code) and code[i].isdigit():
+        i += 1
+    whole, suf, frac = code[:i], code[i:i + 1], code[i + 1:]
+    if suf == "R" and whole == "0":
+        return "0.0"
+    v = float(whole + "." + frac) if frac else float(whole)
+    s = "%d" % v if v >= 100 else ("%.1f" % v if v >= 10 else "%.2f" % v)
+    return s + ("" if suf == "R" else suf)
+
+
 def res_fields(value):
     """Fields for the board's default resistor: Yageo RC0805 1%."""
     f = dict(P["RES0805"])
     code = _rcode(value)
     f["MPN"] = "RC0805FR-07%sL" % code
-    f["DigiKey"] = "311-%sCRCT-ND" % code
+    f["DigiKey"] = "311-%sCRCT-ND" % _dk_rcode(code)
     f["Order"] = dk_url(f["MPN"])
     lcsc = _RES_LCSC.get(code)
     if lcsc:
@@ -386,9 +401,9 @@ def res(sh, ref, value, at, rot=0, footprint=None, fields=None, side="R"):
 # Same story at 16 MHz: ECS-160-20-5PX-TR had four pieces at LCSC.  Keeping
 # both crystals in one YXC family also means one reflow profile.
 part("XTAL16M", "X49SM16MSD2SC", "YXC", "",
-     "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR",
+     "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR XC1282CT-ND",
      "https://www.yxc-crystal.com/upload/file/X49SM.pdf",
-     order="ECS-160-20-5PX-TR", lcsc="C12676")
+     order="XC1282CT-ND", lcsc="C12676")
 part("PTC", "60R110XU", "Littelfuse", "F2010-ND",
      "PPTC resettable fuse, Ihold 1.1A, radial THT",
      "https://www.farnell.com/datasheets/578265.pdf")
@@ -399,19 +414,19 @@ part("RNET", "CAY16-103J4LF", "Bourns", "CAY16-103J4LFCT-ND",
 part("HDR1X40", "PRPC040SAAN-RC", "Sullins", "S1011EC-40-ND",
      "1x40 0.1in breakaway pin header",
      "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
-part("HDR2X20", "PREC020DAAN-RC", "Sullins", "35-PREC020DAAN-RC-ND",
+part("HDR2X20", "PRPC020DAAN-RC", "Sullins", "S2011EC-20-ND",
      "2x20 0.1in breakaway pin header",
-     "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND")
+     "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 part("SHUNT", "QPC02SXGN-RC", "Sullins", "S9337-ND", "0.1in jumper shunt, gold",
      "https://www.digikey.com/en/products/result?keywords=S9337-ND")
-part("ISPHDR", "PRPC003DAAN-RC", "Sullins", "35-PRPC003DAAN-RC-ND",
+part("ISPHDR", "PRPC003DAAN-RC", "Sullins", "S2011EC-03-ND",
      "2x3 0.1in header, AVR-ISP pinout",
-     "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND")
+     "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 part("C100U", "25YXJ100M5X11", "Rubycon", "1189-2237-ND",
      "100uF 25V radial electrolytic, 5x11mm",
      "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
-part("C100N", "C315C104K5R5TA", "KEMET",  "399-4264-ND",
-     "100nF 50V X7R radial, 5.08mm lead spacing",
+part("C100N", "C320C104K5R5TA", "KEMET", "399-4264-ND",
+     "100nF 50V X7R radial, 2.54mm lead spacing",
      "https://search.kemet.com/component-edge/download/datasheet/C315C104K5R5TA.pdf")
 part("RES", "MFR-25FBF52-<value>", "Yageo", "see value",
      "1/4W 1% metal film axial resistor series",
@@ -458,11 +473,11 @@ def header(sh, ref, n, pin1, face="L", value=None, rot=0, ref_at=None,
 # order time.
 
 # --- power train ---------------------------------------------------------
-part("PDSINK", "CYPD3177-24LQXQ", "Infineon", "2156-CYPD3177-24LQXQ-ND",
+part("PDSINK", "CYPD3177-24LQXQ", "Infineon", "448-CYPD3177-24LQXQ-ND",
      "EZ-PD BCR standalone USB-C PD sink, resistor-configured, QFN-24 4x4",
      "https://www.infineon.com/dgdl/Infineon-EZ-PD_BCR_Barrel_Connector_Replacement-DataSheet-v12_00-EN.pdf",
      lcsc="C2959321")
-part("BUCK", "TPS54340DDAR", "Texas Instruments", "296-38623-1-ND",
+part("BUCK", "TPS54340DDAR", "Texas Instruments", "296-35072-1-ND",
      "4.5-42V 3.5A step-down converter, 200kHz-2.5MHz, SO PowerPAD-8",
      "https://www.ti.com/lit/ds/symlink/tps54340.pdf",
      lcsc="C45886")
@@ -472,7 +487,7 @@ part("BUCK", "TPS54340DDAR", "Texas Instruments", "296-38623-1-ND",
 # XAL7030-103MEC is out of stock at LCSC; XAL6060-103MEC is the same family,
 # same 10 uH, lower DCR (27 vs 34 mohm) in a smaller 6.6 x 6.4 mm body, and
 # still clears the 5.5 A switch current limit with Isat 7.6 A.
-part("IND10", "XAL6060-103MEC", "Coilcraft", "994-XAL6060-103MECCT-ND",
+part("IND10", "XAL6060-103MEC", "Coilcraft", "2457-XAL6060-103MEC-ND",
      "10uH shielded power inductor, Isat 7.6A, Irms 5A, 27mohm, 6.6x6.4x6.1mm",
      "https://www.coilcraft.com/getmedia/68d1c67c-3d0c-4b3a-94ab-15e9d0d02b5a/xal60xx.pdf",
      lcsc="C5329540")
@@ -486,7 +501,7 @@ part("SCHOTTKY3A", "B340A-13-F", "Diodes Inc", "B340A-FDICT-ND",
      "Schottky 40V 3A, SMA - rail ORing",
      "https://www.diodes.com/datasheet/download/B320A.pdf",
      lcsc="C85098")
-part("SCHOTTKY1A", "B5819WS-7-F", "Diodes Inc", "B5819WS-FDICT-ND",
+part("SCHOTTKY1A", "B5819WS", "SMC Diode Solutions", "1655-B5819WSTR-ND",
      "Schottky 40V 1A, SOD-323 - USB VBUS ORing (LCSC stocks the generic B5819WS)",
      "https://www.diodes.com/datasheet/download/B5819WS.pdf",
      lcsc="C22624")
@@ -494,17 +509,18 @@ part("LDO33", "AP2112K-3.3TRG1", "Diodes Inc", "AP2112K-3.3TRG1DICT-ND",
      "3.3V 600mA LDO, 2.5-6V in, SOT-23-5",
      "https://www.diodes.com/datasheet/download/AP2112.pdf",
      lcsc="C51118")
-part("PTC110", "1812L110/33MR", "Littelfuse", "F4916CT-ND",
+part("PTC110", "1812L110/33MR", "Littelfuse", "F3486CT-ND",
      "PPTC resettable fuse, Ihold 1.1A, 33V, 1812 SMD",
      "https://www.littelfuse.com/assetdocs/littelfuse-ptc-1812l-datasheet",
      lcsc="C142747")
 # Littelfuse does not list a 2 A 1812L at LCSC in any voltage.  LUTE second-
 # sources the series pin-for-pin and to the same trip table; the Littelfuse
-# 1812L200/33MR is the DigiKey-side equivalent.
+# 1812L200 is obsolete at Littelfuse; the 1.1 A 1812L110/33MR is the
+# nearest DigiKey-stocked part (JLC fits the LUTE 2 A part).
 part("PTC200", "1812L200/33GR", "LUTE", "",
-     "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR",
+     "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)",
      "https://www.littelfuse.com/assetdocs/littelfuse-ptc-1812l-datasheet",
-     order="1812L200/33MR", lcsc="C18198343")
+     order="F3486CT-ND", lcsc="C18198343")
 part("TVS5", "SMAJ5.0A", "Littelfuse", "SMAJ5.0ALFCT-ND",
      "TVS diode 5V standoff, 400W, SMA - input clamp",
      "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-smaj-datasheet?assetguid=6e8a0cdd-d2b7-4e25-a6f4-7a4d1dd2a5b3",
@@ -514,52 +530,52 @@ part("TVS5", "SMAJ5.0A", "Littelfuse", "SMAJ5.0ALFCT-ND",
 part("RES0805", "RC0805FR-07<value>L", "Yageo", "see value",
      "1/8W 1% thick film 0805 resistor series",
      "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf")
-part("C100N_S", "CL21B104KBCNNNC", "Samsung", "1276-1006-1-ND",
+part("C100N_S", "CL21B104KBCNNNC", "Samsung", "1276-1003-1-ND",
      "100nF 50V X7R 0805",
      "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do",
      lcsc="C1711")
-part("C1U_S", "CL21B105KBFNNNE", "Samsung", "1276-1066-1-ND",
+part("C1U_S", "CL21B105KBFNNNE", "Samsung", "1276-1029-1-ND",
      "1uF 50V X7R 0805",
      "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do",
      lcsc="C28323")
-part("C10U_S", "CL21A106KAYNNNE", "Samsung", "1276-2872-1-ND",
+part("C10U_S", "CL21A106KAYNNNE", "Samsung", "1276-2891-1-ND",
      "10uF 25V X5R 0805",
      "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
      lcsc="C15850")
-part("C22U_S", "CL31A226KAHNNNE", "Samsung", "1276-2888-1-ND",
+part("C22U_S", "CL31A226KAHNNNE", "Samsung", "1276-3047-1-ND",
      "22uF 25V X5R 1206 - buck input/output bulk",
      "https://product.samsungsem.com/mlcc/CL31A226KAHNNN.do",
      lcsc="C12891")
-part("C22P_S", "CL21C220JBANNNC", "Samsung", "1276-1140-1-ND",
+part("C22P_S", "CL21C220JBANNNC", "Samsung", "1276-1047-1-ND",
      "22pF 50V C0G 0805 - crystal load",
      "https://product.samsungsem.com/mlcc/CL21C220JBANNN.do",
      lcsc="C1804")
-part("C10U50", "CL32B106KBJNNNE", "Samsung", "1276-6471-1-ND",
+part("C10U50", "CL32B106KBJNNNE", "Samsung", "1276-3387-1-ND",
      "10uF 50V X7R 1210 - buck input, rated above the 24V jack",
      "https://product.samsungsem.com/mlcc/CL32B106KBJNNN.do",
      lcsc="C138687")
-part("C8N2", "CC0805JRX7R9BB822", "Yageo", "311-1860-1-ND",
+part("C8N2", "CC0805JRX7R9BB822", "Yageo", "311-4284-1-ND",
      "8.2nF 50V X7R 0805 - buck compensation zero",
      "https://www.yageo.com/upload/media/product/products/datasheet/mlcc/UPY-GPHC_X7R_6.3V-to-50V_19.pdf",
      lcsc="C309490")
-part("C100P", "CL21C101JBANNNC", "Samsung", "1276-1143-1-ND",
-     "100pF 50V C0G 0805 - buck compensation pole",
+part("C100P", "CL21C101JBANNNC", "Samsung", "",
+     "100pF 50V C0G 0805 - buck compensation pole - DigiKey alt CL21C101JCANNNC 1276-1261-1-ND",
      "https://product.samsungsem.com/mlcc/CL21C101JBANNN.do",
-     lcsc="C1790")
-part("C100U50", "50YXJ100M10X12.5", "Rubycon", "1189-2249-ND",
-     "100uF 50V radial electrolytic - buck input bulk",
-     "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
-part("C2U2", "CL21A225KAFNNNE", "Samsung", "1276-1101-1-ND",
+     order="1276-1261-1-ND", lcsc="C1790")
+part("C100U50", "MAL214651101E3", "Vishay", "4498PHBK-ND",
+     "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk",
+     "https://www.vishay.com/en/search/?q=MAL214651101E3")
+part("C2U2", "CL21A225KAFNNNE", "Samsung", "1276-1763-1-ND",
      "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified",
      "https://product.samsungsem.com/mlcc/CL21A225KAFNNN.do",
      lcsc="C87994")
-part("C10N", "CL21B103KBCNNNC", "Samsung", "1276-1004-1-ND",
+part("C10N", "CL21B103KBCNNNC", "Samsung", "1276-1078-1-ND",
      "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor",
      "https://product.samsungsem.com/mlcc/CL21B103KBCNNN.do",
      lcsc="C84715")
-part("C470U", "25YXJ470M8X11.5", "Rubycon", "1189-3637-ND",
+part("C470U", "25PX470MEFC8X11.5", "Rubycon", "1189-25PX470MEFC8X11.5-ND",
      "470uF 25V radial electrolytic, 8x11.5mm - servo/motor rail bulk",
-     "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+     "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf")
 
 # --- analogue out --------------------------------------------------------
 part("DAC", "MCP4922-E/SL", "Microchip", "MCP4922-E/SL-ND",
@@ -572,20 +588,20 @@ part("OPAMP", "MCP6002T-I/SN", "Microchip", "MCP6002T-I/SNCT-ND",
      lcsc="C7377")
 
 # --- sensing -------------------------------------------------------------
-part("TEMPD", "LM75BD,118", "NXP", "568-4195-1-ND",
+part("TEMPD", "LM75BD,118", "NXP", "568-4688-1-ND",
      "Digital temperature sensor + thermal watchdog, I2C, SO-8, 2.8-5.5V",
      "https://www.nxp.com/docs/en/data-sheet/LM75B.pdf",
      lcsc="C34565")
 # FHT, not FMT: same 10 k / B25/85 = 3984 K curve, tighter B tolerance, and
 # LCSC stocks thousands of it against twenty of the FMT.
-part("NTC10K", "NTCS0805E3103FHT", "Vishay", "BC2669CT-ND",
+part("NTC10K", "NTCS0805E3103FHT", "Vishay", "BC3395CT-ND",
      "10k NTC thermistor, B25/85 = 3984K, 1%, 0805",
      "https://www.vishay.com/docs/29049/ntcs0805e3.pdf",
      lcsc="C3195213")
-part("PHOTO", "PT334-6C", "Everlight", "1080-1381-ND",
+part("PHOTO", "PT334-6C", "Everlight", "1080-1159-ND",
      "NPN phototransistor, 3mm clear THT, peak 940nm but broad visible response",
      "https://everlighteurope.com/custom/files/datasheets/DMO-0000079.pdf")
-part("RTC", "DS3231MZ+TRL", "Analog Devices", "DS3231MZ+TRLCT-ND",
+part("RTC", "DS3231MZ+TRL", "Analog Devices", "175-DS3231MZ+TRLCT-ND",
      "I2C RTC with integrated MEMS resonator, +/-5ppm, SOIC-8, battery backup",
      "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231M.pdf",
      lcsc="C107410")
@@ -596,7 +612,7 @@ part("CR2032", "CR2032", "Panasonic", "P189-ND", "CR2032 3V lithium coin cell",
      "https://industrial.panasonic.com/cdbs/www-data/pdf2/AAA4000/AAA4000C321.pdf")
 # LSM6DSO is pin-for-pin compatible with the LSM6DSL/LSM6DSM it replaces
 # (ST AN5192), so the stock LSM6DSL symbol is the right one to draw it with.
-part("IMU", "LSM6DSOTR", "STMicroelectronics", "497-LSM6DSOTRCT-ND",
+part("IMU", "LSM6DSOTR", "STMicroelectronics", "497-18181-1-ND",
      "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V",
      "https://www.st.com/resource/en/datasheet/lsm6dso.pdf",
      lcsc="C2655100")
@@ -613,7 +629,7 @@ part("SEGDRV_SMD", "TBD62083AFWG,EL", "Toshiba", "TBD62083AFWGELCT-ND",
      "8-ch DMOS sink driver, 500mA/ch, clamp diodes, SOIC-18 300mil",
      "https://toshiba.semicon-storage.com/info/docget.jsp?did=29893",
      lcsc="C165895")
-part("HBRIDGE", "DRV8833PWPR", "Texas Instruments", "296-35890-1-ND",
+part("HBRIDGE", "DRV8833PWPR", "Texas Instruments", "296-29434-1-ND",
      "Dual H-bridge motor driver, 2.7-10.8V, 1.5A rms/ch, HTSSOP-16 PowerPAD",
      "https://www.ti.com/lit/ds/symlink/drv8833.pdf",
      lcsc="C50506")
@@ -625,7 +641,7 @@ part("TERM3", "OSTTC032162", "On Shore Technology", "ED2610-ND",
      "https://www.on-shore.com/wp-content/uploads/2019/01/osttc.pdf")
 
 # --- external I/O --------------------------------------------------------
-part("IRRX", "TSOP38238", "Vishay", "751-1795-5-ND",
+part("IRRX", "TSOP38238", "Vishay", "751-1227-ND",
      "38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT",
      "https://www.vishay.com/docs/82491/tsop382.pdf")
 part("HDR1X3", "PRPC003SAAN-RC", "Sullins", "S1011EC-03-ND",

@@ -3211,7 +3211,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 135.89 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3237,7 +3237,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 135.89 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4209,7 +4209,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 256.54 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4235,7 +4235,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 256.54 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4637,7 +4637,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-100RCRCT-ND"
+			"311-100CRCT-ND"
 			(at 215.9 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -4924,7 +4924,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-100RCRCT-ND"
+			"311-100CRCT-ND"
 			(at 215.9 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -5132,7 +5132,7 @@
 		)
 		(property
 			"DigiKey"
-			"BC2669CT-ND"
+			"BC3395CT-ND"
 			(at 55.88 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -5158,7 +5158,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=BC2669CT-ND"
+			"https://www.digikey.com/en/products/result?keywords=BC3395CT-ND"
 			(at 55.88 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -5380,7 +5380,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 55.88 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -5643,7 +5643,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 71.12 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -5831,7 +5831,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 86.36 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -5857,7 +5857,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 86.36 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -6116,7 +6116,7 @@
 		)
 		(property
 			"DigiKey"
-			"1080-1381-ND"
+			"1080-1159-ND"
 			(at 187.96 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6142,7 +6142,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1080-1381-ND"
+			"https://www.digikey.com/en/products/result?keywords=1080-1159-ND"
 			(at 187.96 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6351,7 +6351,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 190.5 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -6625,7 +6625,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 205.74 218.44 90)
 			(hide yes)
 			(show_name no)

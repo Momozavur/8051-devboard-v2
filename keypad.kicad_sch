@@ -1100,7 +1100,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 55.88 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -1310,7 +1310,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 55.88 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -1520,7 +1520,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 55.88 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -1730,7 +1730,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 55.88 151.13 90)
 			(hide yes)
 			(show_name no)
@@ -4763,7 +4763,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 101.6 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -4969,7 +4969,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 137.16 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -5175,7 +5175,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 172.72 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -5381,7 +5381,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 208.28 163.83 0)
 			(hide yes)
 			(show_name no)

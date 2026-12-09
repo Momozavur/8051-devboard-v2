@@ -842,7 +842,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -878,7 +878,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1062,7 +1062,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1098,7 +1098,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2191,7 +2191,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3229,7 +3229,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-2K4CRCT-ND"
+		(property "DigiKey" "311-2.40KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3449,7 +3449,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3485,7 +3485,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3669,7 +3669,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "568-4195-1-ND"
+		(property "DigiKey" "568-4688-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3705,7 +3705,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=568-4195-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=568-4688-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4521,7 +4521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -4555,7 +4555,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4579,7 +4579,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4603,7 +4603,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5014,7 +5014,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-6471-1-ND"
+		(property "DigiKey" "1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5050,7 +5050,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5234,7 +5234,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-100RCRCT-ND"
+		(property "DigiKey" "311-100CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6164,7 +6164,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR"
+		(property "PartDesc" "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6176,7 +6176,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7670,7 +7670,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-3022-1-ND"
+		(property "DigiKey" "1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7706,7 +7706,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8110,7 +8110,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8146,7 +8146,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8330,7 +8330,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-2888-1-ND"
+		(property "DigiKey" "1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8366,7 +8366,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8550,7 +8550,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-52K3CRCT-ND"
+		(property "DigiKey" "311-52.3KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10589,7 +10589,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11152,7 +11152,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1004-1-ND"
+		(property "DigiKey" "1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11188,7 +11188,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11771,7 +11771,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11991,7 +11991,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12027,7 +12027,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12610,7 +12610,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12830,7 +12830,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "BC2669CT-ND"
+		(property "DigiKey" "BC3395CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12866,7 +12866,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=BC2669CT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=BC3395CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13790,7 +13790,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-680RCRCT-ND"
+		(property "DigiKey" "311-680CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14270,7 +14270,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14306,7 +14306,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14432,7 +14432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14466,7 +14466,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14490,7 +14490,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14514,7 +14514,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14961,7 +14961,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-8K2CRCT-ND"
+		(property "DigiKey" "311-8.20KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15632,7 +15632,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15852,7 +15852,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16946,7 +16946,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -16980,7 +16980,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17004,7 +17004,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17028,7 +17028,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17439,7 +17439,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "F4916CT-ND"
+		(property "DigiKey" "F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17475,7 +17475,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=F4916CT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18805,7 +18805,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20002,7 +20002,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20943,7 +20943,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-100RCRCT-ND"
+		(property "DigiKey" "311-100CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21163,7 +21163,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-0RCRCT-ND"
+		(property "DigiKey" "311-0.0CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21326,7 +21326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -21360,7 +21360,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21384,7 +21384,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21408,7 +21408,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22816,7 +22816,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-2K2CRCT-ND"
+		(property "DigiKey" "311-2.20KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23334,7 +23334,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1158-1-ND"
+		(property "DigiKey" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23358,7 +23358,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal"
+		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23370,7 +23370,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23496,7 +23496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf"
+		(property "Datasheet" "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23530,7 +23530,7 @@
 				)
 			)
 		)
-		(property "MPN" "25YXJ470M8X11.5"
+		(property "MPN" "25PX470MEFC8X11.5"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23554,7 +23554,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1189-3637-ND"
+		(property "DigiKey" "1189-25PX470MEFC8X11.5-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23578,7 +23578,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1189-3637-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25346,7 +25346,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25382,7 +25382,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25566,7 +25566,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26096,7 +26096,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26316,7 +26316,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26536,7 +26536,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1080-1381-ND"
+		(property "DigiKey" "1080-1159-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26560,7 +26560,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1080-1381-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1080-1159-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27106,7 +27106,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27326,7 +27326,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27973,7 +27973,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28193,7 +28193,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28413,7 +28413,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-6471-1-ND"
+		(property "DigiKey" "1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28449,7 +28449,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28576,7 +28576,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -28610,7 +28610,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28634,7 +28634,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28658,7 +28658,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28989,7 +28989,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "296-35890-1-ND"
+		(property "DigiKey" "296-29434-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29025,7 +29025,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=296-35890-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=296-29434-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29621,7 +29621,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-2888-1-ND"
+		(property "DigiKey" "1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29657,7 +29657,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29841,7 +29841,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-4K7CRCT-ND"
+		(property "DigiKey" "311-4.70KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30061,7 +30061,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30097,7 +30097,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30281,7 +30281,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -30501,7 +30501,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-57K6CRCT-ND"
+		(property "DigiKey" "311-57.6KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31353,7 +31353,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-5K1CRCT-ND"
+		(property "DigiKey" "311-5.10KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31573,7 +31573,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-3022-1-ND"
+		(property "DigiKey" "1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31609,7 +31609,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32262,7 +32262,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -32296,7 +32296,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32320,7 +32320,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32344,7 +32344,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32899,7 +32899,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33119,7 +33119,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33339,7 +33339,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-5K1CRCT-ND"
+		(property "DigiKey" "311-5.10KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33559,7 +33559,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-4K7CRCT-ND"
+		(property "DigiKey" "311-4.70KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33779,7 +33779,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33999,7 +33999,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34219,7 +34219,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34255,7 +34255,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34728,7 +34728,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34948,7 +34948,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -35567,7 +35567,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36732,7 +36732,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36952,7 +36952,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36988,7 +36988,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37115,7 +37115,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -37149,7 +37149,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37173,7 +37173,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37197,7 +37197,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37528,7 +37528,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "F4916CT-ND"
+		(property "DigiKey" "F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37564,7 +37564,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=F4916CT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37748,7 +37748,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37784,7 +37784,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37968,7 +37968,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38004,7 +38004,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38758,7 +38758,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38978,7 +38978,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39014,7 +39014,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39523,7 +39523,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40459,7 +40459,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-6471-1-ND"
+		(property "DigiKey" "1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40495,7 +40495,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40690,7 +40690,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR"
+		(property "PartDesc" "11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR XC1248CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40702,7 +40702,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=ECS-110.5-20-5PX-TR"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=XC1248CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40892,7 +40892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -40926,7 +40926,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40950,7 +40950,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40974,7 +40974,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41385,7 +41385,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41421,7 +41421,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44031,7 +44031,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf"
+		(property "Datasheet" "https://www.vishay.com/en/search/?q=MAL214651101E3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44065,7 +44065,7 @@
 				)
 			)
 		)
-		(property "MPN" "50YXJ100M10X12.5"
+		(property "MPN" "MAL214651101E3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44077,7 +44077,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Rubycon"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44089,7 +44089,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1189-2249-ND"
+		(property "DigiKey" "4498PHBK-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44101,7 +44101,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "100uF 50V radial electrolytic - buck input bulk"
+		(property "PartDesc" "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44113,7 +44113,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1189-2249-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=4498PHBK-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46231,7 +46231,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-2965-1-ND"
+		(property "DigiKey" "1727-2919-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46267,7 +46267,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2965-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2919-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46671,7 +46671,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1004-1-ND"
+		(property "DigiKey" "1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46707,7 +46707,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -46891,7 +46891,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47986,7 +47986,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48206,7 +48206,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48242,7 +48242,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48710,7 +48710,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48930,7 +48930,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-0RCRCT-ND"
+		(property "DigiKey" "311-0.0CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49150,7 +49150,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-100RCRCT-ND"
+		(property "DigiKey" "311-100CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -50782,7 +50782,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52012,7 +52012,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52174,7 +52174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf"
+		(property "Datasheet" "https://www.vishay.com/en/search/?q=MAL214651101E3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52208,7 +52208,7 @@
 				)
 			)
 		)
-		(property "MPN" "50YXJ100M10X12.5"
+		(property "MPN" "MAL214651101E3"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52220,7 +52220,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Rubycon"
+		(property "Manufacturer" "Vishay"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52232,7 +52232,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1189-2249-ND"
+		(property "DigiKey" "4498PHBK-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52244,7 +52244,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "100uF 50V radial electrolytic - buck input bulk"
+		(property "PartDesc" "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52256,7 +52256,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1189-2249-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=4498PHBK-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -54374,7 +54374,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -57617,7 +57617,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "751-1795-5-ND"
+		(property "DigiKey" "751-1227-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -57641,7 +57641,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=751-1795-5-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=751-1227-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -58245,7 +58245,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -59429,7 +59429,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -59465,7 +59465,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -59649,7 +59649,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "F4916CT-ND"
+		(property "DigiKey" "F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -59685,7 +59685,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=F4916CT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -60867,7 +60867,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61029,7 +61029,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61063,7 +61063,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61087,7 +61087,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61111,7 +61111,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61712,7 +61712,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61874,7 +61874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -61908,7 +61908,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61932,7 +61932,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61956,7 +61956,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -63224,7 +63224,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -63843,7 +63843,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "2156-CYPD3177-24LQXQ-ND"
+		(property "DigiKey" "448-CYPD3177-24LQXQ-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -63879,7 +63879,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=2156-CYPD3177-24LQXQ-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=448-CYPD3177-24LQXQ-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -65185,7 +65185,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-5K1CRCT-ND"
+		(property "DigiKey" "311-5.10KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -65347,7 +65347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -65405,7 +65405,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PRPC003DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-03-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -65429,7 +65429,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -66010,7 +66010,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-3022-1-ND"
+		(property "DigiKey" "1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -66046,7 +66046,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -66450,7 +66450,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-2888-1-ND"
+		(property "DigiKey" "1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -66486,7 +66486,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67273,7 +67273,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67309,7 +67309,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67601,7 +67601,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67821,7 +67821,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "994-XAL6060-103MECCT-ND"
+		(property "DigiKey" "2457-XAL6060-103MEC-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67857,7 +67857,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=994-XAL6060-103MECCT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=2457-XAL6060-103MEC-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -68664,7 +68664,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1004-1-ND"
+		(property "DigiKey" "1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -68700,7 +68700,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -68884,7 +68884,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69104,7 +69104,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-2872-1-ND"
+		(property "DigiKey" "1276-2891-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69140,7 +69140,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2872-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2891-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69324,7 +69324,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1860-1-ND"
+		(property "DigiKey" "311-4284-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69360,7 +69360,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-1860-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-4284-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69544,7 +69544,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-680RCRCT-ND"
+		(property "DigiKey" "311-680CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69764,7 +69764,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1143-1-ND"
+		(property "DigiKey" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69788,7 +69788,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "100pF 50V C0G 0805 - buck compensation pole"
+		(property "PartDesc" "100pF 50V C0G 0805 - buck compensation pole - DigiKey alt CL21C101JCANNNC 1276-1261-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69800,7 +69800,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1143-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1261-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -69984,7 +69984,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70204,7 +70204,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70424,7 +70424,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1004-1-ND"
+		(property "DigiKey" "1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70460,7 +70460,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70586,7 +70586,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70620,7 +70620,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70644,7 +70644,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -70668,7 +70668,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71007,7 +71007,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71227,7 +71227,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71447,7 +71447,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "497-LSM6DSOTRCT-ND"
+		(property "DigiKey" "497-18181-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71483,7 +71483,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=497-LSM6DSOTRCT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71836,7 +71836,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -72056,7 +72056,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -72376,7 +72376,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-49K9CRCT-ND"
+		(property "DigiKey" "311-49.9KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -72995,7 +72995,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -73215,7 +73215,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -73778,7 +73778,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -73998,7 +73998,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74229,7 +74229,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR"
+		(property "PartDesc" "16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR XC1282CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74241,7 +74241,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=ECS-160-20-5PX-TR"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=XC1282CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74489,7 +74489,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-2888-1-ND"
+		(property "DigiKey" "1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74525,7 +74525,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74709,7 +74709,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74929,7 +74929,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-680RCRCT-ND"
+		(property "DigiKey" "311-680CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -75548,7 +75548,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -75768,7 +75768,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76596,7 +76596,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "3296W-103LFCT-ND"
+		(property "DigiKey" "3296W-103LF-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76620,7 +76620,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76866,7 +76866,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -76902,7 +76902,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -77086,7 +77086,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -77306,7 +77306,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -77526,7 +77526,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78030,7 +78030,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78066,7 +78066,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78593,7 +78593,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78813,7 +78813,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79033,7 +79033,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1101-1-ND"
+		(property "DigiKey" "1276-1763-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79069,7 +79069,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1101-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1763-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79253,7 +79253,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79473,7 +79473,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79509,7 +79509,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80000,7 +80000,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1158-1-ND"
+		(property "DigiKey" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80024,7 +80024,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal"
+		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80036,7 +80036,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80220,7 +80220,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80440,7 +80440,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-6471-1-ND"
+		(property "DigiKey" "1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80476,7 +80476,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80660,7 +80660,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80880,7 +80880,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -81100,7 +81100,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-5K1CRCT-ND"
+		(property "DigiKey" "311-5.10KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -81663,7 +81663,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -81883,7 +81883,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-2K2CRCT-ND"
+		(property "DigiKey" "311-2.20KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -82103,7 +82103,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -82323,7 +82323,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "3296W-103LFCT-ND"
+		(property "DigiKey" "3296W-103LF-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -82347,7 +82347,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -83140,7 +83140,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf"
+		(property "Datasheet" "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -83174,7 +83174,7 @@
 				)
 			)
 		)
-		(property "MPN" "25YXJ470M8X11.5"
+		(property "MPN" "25PX470MEFC8X11.5"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -83198,7 +83198,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1189-3637-ND"
+		(property "DigiKey" "1189-25PX470MEFC8X11.5-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -83222,7 +83222,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1189-3637-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1189-25PX470MEFC8X11.5-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -84990,7 +84990,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -85026,7 +85026,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -85210,7 +85210,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -85690,7 +85690,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86199,7 +86199,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-680RCRCT-ND"
+		(property "DigiKey" "311-680CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86362,7 +86362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -86396,7 +86396,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86420,7 +86420,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86444,7 +86444,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -87663,7 +87663,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -87697,7 +87697,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -87721,7 +87721,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -87745,7 +87745,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88088,7 +88088,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L200/33MR"
+		(property "PartDesc" "PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88100,7 +88100,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1812L200%2F33MR"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=F3486CT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -89926,7 +89926,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -90146,7 +90146,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-2K2CRCT-ND"
+		(property "DigiKey" "311-2.20KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -90366,7 +90366,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -90402,7 +90402,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -90586,7 +90586,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-4K7CRCT-ND"
+		(property "DigiKey" "311-4.70KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -90806,7 +90806,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91026,7 +91026,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91062,7 +91062,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91246,7 +91246,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-3022-1-ND"
+		(property "DigiKey" "1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91282,7 +91282,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91686,7 +91686,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91906,7 +91906,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "DS3231MZ+TRLCT-ND"
+		(property "DigiKey" "175-DS3231MZ+TRLCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -91942,7 +91942,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=DS3231MZ%2BTRLCT-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=175-DS3231MZ%2BTRLCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -92735,7 +92735,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -92955,7 +92955,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93175,7 +93175,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93395,7 +93395,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-330RCRCT-ND"
+		(property "DigiKey" "311-330CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93615,7 +93615,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1158-1-ND"
+		(property "DigiKey" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93639,7 +93639,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal"
+		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93651,7 +93651,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -93835,7 +93835,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -94055,7 +94055,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -94091,7 +94091,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -94685,7 +94685,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -95212,7 +95212,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -95248,7 +95248,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -95692,7 +95692,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -95728,7 +95728,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -96879,7 +96879,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1158-1-ND"
+		(property "DigiKey" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -96903,7 +96903,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal"
+		(property "PartDesc" "33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -96915,7 +96915,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-1158-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=311-4175-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -97099,7 +97099,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-4K7CRCT-ND"
+		(property "DigiKey" "311-4.70KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -98262,7 +98262,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-5K1CRCT-ND"
+		(property "DigiKey" "311-5.10KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -98482,7 +98482,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-680RCRCT-ND"
+		(property "DigiKey" "311-680CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -98702,7 +98702,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -98738,7 +98738,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -99033,7 +99033,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-2K2CRCT-ND"
+		(property "DigiKey" "311-2.20KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -99596,7 +99596,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-5K1CRCT-ND"
+		(property "DigiKey" "311-5.10KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100326,7 +100326,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100546,7 +100546,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-1KCRCT-ND"
+		(property "DigiKey" "311-1.00KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100766,7 +100766,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-2888-1-ND"
+		(property "DigiKey" "1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100802,7 +100802,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-2888-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-3047-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100986,7 +100986,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -101022,7 +101022,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -101646,7 +101646,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "296-38623-1-ND"
+		(property "DigiKey" "296-35072-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -101682,7 +101682,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=296-38623-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=296-35072-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -102232,7 +102232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -102290,7 +102290,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PRPC003DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-03-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -102314,7 +102314,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PRPC003DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -102978,7 +102978,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-10KCRCT-ND"
+		(property "DigiKey" "311-10.0KCRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103198,7 +103198,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1066-1-ND"
+		(property "DigiKey" "1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103234,7 +103234,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103418,7 +103418,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103454,7 +103454,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103898,7 +103898,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1006-1-ND"
+		(property "DigiKey" "1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103934,7 +103934,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -104402,7 +104402,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-1004-1-ND"
+		(property "DigiKey" "1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -104438,7 +104438,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1004-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -104622,7 +104622,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1727-3022-1-ND"
+		(property "DigiKey" "1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -104658,7 +104658,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105004,7 +105004,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Datasheet" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -105038,7 +105038,7 @@
 				)
 			)
 		)
-		(property "MPN" "PREC020DAAN-RC"
+		(property "MPN" "PRPC020DAAN-RC"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105062,7 +105062,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "35-PREC020DAAN-RC-ND"
+		(property "DigiKey" "S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105086,7 +105086,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=35-PREC020DAAN-RC-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105497,7 +105497,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-100RCRCT-ND"
+		(property "DigiKey" "311-100CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105717,7 +105717,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-150RCRCT-ND"
+		(property "DigiKey" "311-150CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105937,7 +105937,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-100RCRCT-ND"
+		(property "DigiKey" "311-100CRCT-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

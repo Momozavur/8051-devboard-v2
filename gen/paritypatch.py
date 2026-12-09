@@ -2,8 +2,8 @@
 
 Two things DRC's schematic-parity check wants that the board did not have:
 the full "lib:name" footprint id (FootprintLoad() hands back a bare name),
-and every custom field the symbol carries, including the empty ones.  Both
-are metadata.  No pad, track, position or net is touched, so this is safe on
+and every custom field the symbol carries, including the empty ones; a field
+whose value changed in the schematic is updated too.  All of it is metadata.  No pad, track, position or net is touched, so this is safe on
 a routed board; gen/mkpcb.py now does the same from scratch.
 
     <kicad-python> gen/paritypatch.py [netlist]
@@ -28,7 +28,7 @@ def main():
     net = sys.argv[1] if len(sys.argv) > 1 else os.path.join(PROJ, "build", "fresh.net")
     comps = netparse.components(net)
     b = pcbnew.LoadBoard(PCB)
-    ids = fields = missing = 0
+    ids = fields = updated = missing = 0
     for fp in b.GetFootprints():
         ref = fp.GetReference()
         c = comps.get(ref)
@@ -40,9 +40,14 @@ def main():
             lib, name = want.split(":", 1)
             fp.SetFPID(pcbnew.LIB_ID(lib, name))
             ids += 1
-        have = set(fp.GetFieldsText().keys())
+        have = fp.GetFieldsText()
         for name, val in sorted((c.get("fields") or {}).items()):
-            if name in SKIP_FIELDS or name in have:
+            if name in SKIP_FIELDS:
+                continue
+            if name in have:
+                if have[name] != (val or ""):
+                    fp.SetField(name, val or "")   # value changed in the schematic
+                    updated += 1
                 continue
             fp.SetField(name, val or "")
             fld = fp.GetField(name)
@@ -51,8 +56,8 @@ def main():
                 fld.SetLayer(pcbnew.F_Fab)
                 fld.SetPosition(fp.GetPosition())
             fields += 1
-    print("footprint ids completed: %d   fields added: %d   not in netlist: %d"
-          % (ids, fields, missing))
+    print("footprint ids completed: %d   fields added: %d   fields updated: %d   not in netlist: %d"
+          % (ids, fields, updated, missing))
     pcbnew.SaveBoard(PCB, b)
     print("zones refilled:", fill_zones(PCB, PRO))
     print("saved", PCB)

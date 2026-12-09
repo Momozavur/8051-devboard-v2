@@ -4992,7 +4992,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-6471-1-ND"
+			"1276-3387-1-ND"
 			(at 109.22 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5018,7 +5018,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-6471-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-3387-1-ND"
 			(at 109.22 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5257,7 +5257,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 124.46 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5283,7 +5283,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 124.46 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5516,7 +5516,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-10KCRCT-ND"
+			"311-10.0KCRCT-ND"
 			(at 97.79 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5794,7 +5794,7 @@
 		)
 		(property
 			"DigiKey"
-			"2156-CYPD3177-24LQXQ-ND"
+			"448-CYPD3177-24LQXQ-ND"
 			(at 213.36 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5820,7 +5820,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=2156-CYPD3177-24LQXQ-ND"
+			"https://www.digikey.com/en/products/result?keywords=448-CYPD3177-24LQXQ-ND"
 			(at 213.36 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6274,7 +6274,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1066-1-ND"
+			"1276-1029-1-ND"
 			(at 231.14 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6300,7 +6300,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 231.14 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6539,7 +6539,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 243.84 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6565,7 +6565,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 243.84 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6804,7 +6804,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6830,7 +6830,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7085,7 +7085,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1066-1-ND"
+			"1276-1029-1-ND"
 			(at 182.88 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7111,7 +7111,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1066-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1029-1-ND"
 			(at 182.88 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7403,7 +7403,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-49K9CRCT-ND"
+			"311-49.9KCRCT-ND"
 			(at 241.3 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -7701,7 +7701,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-680RCRCT-ND"
+			"311-680CRCT-ND"
 			(at 248.92 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -8569,7 +8569,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-0RCRCT-ND"
+			"311-0.0CRCT-ND"
 			(at 226.06 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -8790,7 +8790,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-5K1CRCT-ND"
+			"311-5.10KCRCT-ND"
 			(at 170.18 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -9038,7 +9038,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-1KCRCT-ND"
+			"311-1.00KCRCT-ND"
 			(at 170.18 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9339,7 +9339,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-5K1CRCT-ND"
+			"311-5.10KCRCT-ND"
 			(at 199.39 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -9587,7 +9587,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-5K1CRCT-ND"
+			"311-5.10KCRCT-ND"
 			(at 199.39 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +9888,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-5K1CRCT-ND"
+			"311-5.10KCRCT-ND"
 			(at 228.6 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -10136,7 +10136,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-2K4CRCT-ND"
+			"311-2.40KCRCT-ND"
 			(at 228.6 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -10437,7 +10437,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-0RCRCT-ND"
+			"311-0.0CRCT-ND"
 			(at 257.81 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -11530,7 +11530,7 @@
 		)
 		(property
 			"Datasheet"
-			"https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf"
+			"https://www.vishay.com/en/search/?q=MAL214651101E3"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -11543,7 +11543,7 @@
 		)
 		(property
 			"MPN"
-			"50YXJ100M10X12.5"
+			"MAL214651101E3"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -11556,7 +11556,7 @@
 		)
 		(property
 			"Manufacturer"
-			"Rubycon"
+			"Vishay"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -11569,7 +11569,7 @@
 		)
 		(property
 			"DigiKey"
-			"1189-2249-ND"
+			"4498PHBK-ND"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -11582,7 +11582,7 @@
 		)
 		(property
 			"PartDesc"
-			"100uF 50V radial electrolytic - buck input bulk"
+			"100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -11595,7 +11595,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1189-2249-ND"
+			"https://www.digikey.com/en/products/result?keywords=4498PHBK-ND"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)

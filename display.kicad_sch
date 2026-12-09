@@ -6133,7 +6133,7 @@
 		)
 		(property
 			"DigiKey"
-			"3296W-103LFCT-ND"
+			"3296W-103LF-ND"
 			(at 162.56 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6159,7 +6159,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=3296W-103LFCT-ND"
+			"https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND"
 			(at 162.56 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6575,7 +6575,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -8379,7 +8379,7 @@
 		)
 		(property
 			"DigiKey"
-			"1276-1006-1-ND"
+			"1276-1003-1-ND"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8405,7 +8405,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1276-1006-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND"
 			(at 205.74 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9190,7 +9190,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 203.2 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -9398,7 +9398,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 228.6 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -9606,7 +9606,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 254 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -9814,7 +9814,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 279.4 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10022,7 +10022,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 304.8 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10230,7 +10230,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 330.2 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10438,7 +10438,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 355.6 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10646,7 +10646,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-150RCRCT-ND"
+			"311-150CRCT-ND"
 			(at 381 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10876,7 +10876,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-680RCRCT-ND"
+			"311-680CRCT-ND"
 			(at 45.72 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -11037,7 +11037,7 @@
 		)
 		(property
 			"DigiKey"
-			"1727-3022-1-ND"
+			"1727-2917-1-ND"
 			(at 55.88 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -11063,7 +11063,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 55.88 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -11346,7 +11346,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-680RCRCT-ND"
+			"311-680CRCT-ND"
 			(at 111.76 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -11507,7 +11507,7 @@
 		)
 		(property
 			"DigiKey"
-			"1727-3022-1-ND"
+			"1727-2917-1-ND"
 			(at 121.92 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -11533,7 +11533,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 121.92 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -11816,7 +11816,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-680RCRCT-ND"
+			"311-680CRCT-ND"
 			(at 177.8 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -11977,7 +11977,7 @@
 		)
 		(property
 			"DigiKey"
-			"1727-3022-1-ND"
+			"1727-2917-1-ND"
 			(at 187.96 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -12003,7 +12003,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 187.96 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -12286,7 +12286,7 @@
 		)
 		(property
 			"DigiKey"
-			"311-680RCRCT-ND"
+			"311-680CRCT-ND"
 			(at 243.84 252.73 90)
 			(hide yes)
 			(show_name no)
@@ -12447,7 +12447,7 @@
 		)
 		(property
 			"DigiKey"
-			"1727-3022-1-ND"
+			"1727-2917-1-ND"
 			(at 254 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -12473,7 +12473,7 @@
 		)
 		(property
 			"Order"
-			"https://www.digikey.com/en/products/result?keywords=1727-3022-1-ND"
+			"https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND"
 			(at 254 252.73 0)
 			(hide yes)
 			(show_name no)
