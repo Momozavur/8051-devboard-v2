@@ -1,0 +1,457 @@
+"""Build 8051_DevBoard_V2.kicad_pcb: outline, placement, nets, silkscreen.
+
+No traces are routed here - placement and silkscreen only.
+
+Run with KiCad's bundled interpreter:
+  /Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 gen/mkpcb.py
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import pcbnew                                   # noqa: E402
+import netparse                                 # noqa: E402
+from pcblib import Board, overlaps, outside     # noqa: E402
+
+PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NET = os.path.join(PROJ, "build", "v2.net")
+PCB = os.path.join(PROJ, "8051_DevBoard_V2.kicad_pcb")
+PRO = os.path.join(PROJ, "8051_DevBoard_V2.kicad_pro")
+
+W, H = 235.0, 196.0
+
+SILK = pcbnew.F_SilkS
+CMT = pcbnew.Cmts_User
+
+# Module frames: name -> (x0, y0, x1, y1, title)
+MODULES = [
+    ("power",   2.0,   2.0,  70.0,  62.0, "POWER INPUT"),
+    ("lcd",    74.0,   2.0, 150.0,  62.0, "CHARACTER LCD"),
+    ("seg",   152.0,   2.0, 233.0,  62.0, "4-DIGIT 7-SEGMENT"),
+    ("prog",    2.0,  66.0,  70.0, 128.0, "USB-C PROGRAMMER"),
+    ("mcu",    74.0,  66.0, 162.0, 128.0, "AT89S52 CORE"),
+    ("userio",166.0,  66.0, 233.0, 187.0, "USER I/O"),
+    ("keypad", 74.0, 132.0, 162.0, 187.0, "4x4 MATRIX KEYPAD"),
+    ("analog",  2.0, 132.0,  70.0, 187.0, "MCP3208 ADC"),
+]
+
+MOUNT = [(5.5, 5.5), (117.5, 5.5), (229.0, 5.5),
+         (5.5, 190.5), (117.5, 190.5), (229.0, 190.5)]
+
+
+# --------------------------------------------------------------- placement
+def place(bd):
+    """Every module keeps a 7 mm band clear at the top for its silk title."""
+    P, C, E = bd.put_c, bd.col, bd.put_edge
+
+    # ---- POWER -----------------------------------------------------------
+    E("J8", "L", 16.0, rot=0)        # barrel jack, opening out the left edge
+    E("J7", "L", 34.0, rot=270)      # USB-C, opening out the left edge
+    P("R3", 14.0, 32.0, 90)          # CC1 pulldown, close to J7
+    P("R4", 19.0, 32.0, 90)          # CC2 pulldown
+    P("F1", 34.0, 12.0)              # PPTC, in series straight off the inputs
+    P("Q1", 27.0, 19.0)              # reverse-polarity P-FET
+    P("R5", 36.0, 24.0)              # P-FET gate pulldown
+    P("JP2", 34.0, 30.0, 90)         # source select
+    P("U2", 34.0, 38.0)              # R-78E5.0 switcher
+    P("C10", 24.0, 48.0)             # switcher input bulk
+    P("C12", 34.0, 48.0)
+    P("C11", 44.0, 48.0)             # switcher output bulk
+    P("R6", 34.0, 56.0)
+    P("D1", 48.0, 56.0)              # power LED
+    P("J9", 58.0, 17.0)              # +5V rail header
+    P("J10", 58.0, 33.0)             # GND rail header
+    P("TP1", 68.0, 13.0)
+    P("TP2", 68.0, 23.0)
+
+    # ---- CHARACTER LCD ---------------------------------------------------
+    P("LCD1", 112.0, 13.0, 90)       # 1x16 LCD connector
+    P("RV1", 85.0, 13.0)             # contrast pot
+    P("C24", 85.0, 23.0)
+    P("J15", 100.0, 25.0, 90)        # LCD data patch header
+    P("J16", 124.0, 25.0, 90)        # LCD control patch header
+    P("JP5", 85.0, 33.0, 90)         # R/W to GND
+    P("JP6", 100.0, 33.0, 90)        # LCD power
+    P("JP7", 115.0, 33.0, 90)        # backlight
+    P("R24", 130.0, 33.0)            # backlight series resistor
+
+    # ---- 7-SEGMENT -------------------------------------------------------
+    P("DS1", 190.0, 19.0, 90)        # 4-digit common-anode display
+    P("U5", 180.0, 36.0, 90)         # TBD62083 segment sink driver
+    bd.row(["R25", "R26", "R27", "R28", "R29", "R30", "R31", "R32"],
+           158.0, 51.0, 5.0, 90)     # segment current limiting
+    bd.row(["Q3", "Q4", "Q5", "Q6"], 200.0, 36.0, 5.0, 90)      # digit drivers
+    bd.row(["R33", "R34", "R35", "R36"], 200.0, 51.0, 5.0, 90)  # digit bases
+    P("J17", 228.0, 22.0)            # segment patch header
+    P("J18", 228.0, 46.0)            # digit select patch header
+
+    # ---- USB-C PROGRAMMER ------------------------------------------------
+    P("C23", 26.0, 76.0)             # AREF
+    P("C15", 36.0, 76.0)             # decoupling, one per supply pin pair
+    P("C22", 46.0, 76.0)             # UCAP
+    P("JP3", 10.0, 79.0)             # ISP enable
+    P("J12", 59.0, 79.0)             # 32U4 self-programming header
+    P("U4", 36.0, 88.0)              # ATmega32U4
+    P("C16", 26.0, 88.0, 90)
+    P("C17", 46.0, 88.0, 90)
+    P("C19", 54.0, 99.0)             # bridge bulk
+    P("JP4", 10.0, 93.0)             # UART enable
+    P("J13", 59.0, 90.0)             # AVR-ISP out to the target
+    P("C18", 36.0, 98.0)
+    P("Y2", 36.0, 104.0)             # 16 MHz, hard against the bridge
+    P("C20", 26.0, 104.0)
+    P("C21", 46.0, 104.0)
+    P("SW2", 12.0, 106.0)            # bridge reset
+    P("Q2", 64.0, 99.0)              # target reset polarity inverter
+    bd.col(["D2", "D3", "D4"], 66.5, 76.0, 8.0)    # status LEDs
+    bd.row(["R9", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17",
+            "R18", "R19", "R20", "R21", "R22", "R23"],
+           6.0, 121.0, 4.3, 90)
+
+    # ---- AT89S52 CORE ----------------------------------------------------
+    P("U1", 118.0, 97.0)             # DIP-40 socket
+    P("J1", 90.0, 86.0)              # PORT1
+    P("J3", 90.0, 112.0)             # PORT3
+    P("J2", 148.0, 86.0)             # PORT0
+    P("J5", 148.0, 112.0)            # PORT2
+    P("RN1", 158.0, 90.0, 90)        # Port 0 pull-up pack
+    P("Y1", 100.0, 97.0)             # 11.0592 MHz, beside the XTAL pins
+    P("C4", 100.0, 88.0)
+    P("C5", 100.0, 106.0)
+    P("C1", 136.0, 78.0)             # VCC decoupling
+    P("C2", 136.0, 88.0)
+    P("C3", 100.0, 78.0)             # reset timing cap
+    P("R1", 80.0, 79.0, 90)          # reset pulldown
+    P("SW1", 80.0, 91.0)             # reset button
+    P("R2", 80.0, 102.0, 90)         # EA pull-up
+    P("JP1", 80.0, 114.0)            # external-memory jumper
+    P("J6", 136.0, 112.0)            # ALE / PSEN
+
+    # ---- USER I/O --------------------------------------------------------
+    LEDY = [78.0 + 8.0 * i for i in range(8)]
+    for ref, y in zip(["D5", "D6", "D7", "D8", "D9", "D10", "D11", "D12"], LEDY):
+        P(ref, 173.0, y)
+    for ref, y in zip(["R37", "R38", "R39", "R40", "R41", "R42", "R43", "R44"],
+                      LEDY):
+        P(ref, 184.0, y)
+    P("JP8", 196.0, 78.0)            # LED bank power
+    P("J19", 196.0, 106.0)           # LED patch header
+    P("SW3", 212.0, 88.0)            # 8-way DIP switch
+    P("RN2", 228.0, 88.0, 90)        # DIP switch pull-ups
+    P("J20", 212.0, 114.0)           # DIP switch patch header
+    P("BZ1", 178.0, 146.0)           # piezo
+    P("R45", 196.0, 140.0)
+    P("Q7", 196.0, 147.0)
+    P("JP10", 196.0, 154.0)
+    P("J21", 214.0, 147.0)
+    P("SW4", 178.0, 167.0)           # INT0
+    P("SW5", 178.0, 181.0)           # INT1
+    P("R46", 198.0, 164.0)
+    P("R47", 198.0, 170.0)
+    P("R48", 198.0, 178.0)
+    P("R49", 198.0, 184.0)
+    P("C25", 214.0, 167.0)
+    P("C26", 214.0, 181.0)
+    P("J22", 227.0, 174.0)
+
+    # ---- KEYPAD ----------------------------------------------------------
+    kx = [86.0, 101.0, 116.0, 131.0]
+    ky = [142.0, 155.0, 168.0, 181.0]
+    keys = [["SW6", "SW7", "SW8", "SW9"],
+            ["SW10", "SW11", "SW12", "SW13"],
+            ["SW14", "SW15", "SW16", "SW17"],
+            ["SW18", "SW19", "SW20", "SW21"]]
+    for r, y in enumerate(ky):
+        for c, x in enumerate(kx):
+            P(keys[r][c], x, y)
+    bd.col(["R50", "R51", "R52", "R53"], 147.0, 142.0, 13.0, 90)  # row pull-ups
+    bd.col(["R54", "R55", "R56", "R57"], 155.0, 142.0, 13.0, 90)  # col series
+    P("J23", 76.0, 162.0)
+
+    # ---- ANALOG ----------------------------------------------------------
+    P("U6", 24.0, 152.0)             # MCP3208
+    P("C27", 11.0, 143.0)
+    P("C29", 37.0, 143.0)
+    P("C28", 37.0, 152.0)
+    P("RV2", 14.0, 174.0)            # 10k pot
+    P("R58", 34.0, 174.0)
+    P("JP12", 50.0, 174.0)
+    P("JP11", 50.0, 143.0)
+    P("J25", 50.0, 156.0)            # SPI patch header
+    P("J26", 62.0, 162.0)            # ADC input patch header
+
+    # ---- MECHANICAL ------------------------------------------------------
+    for i, (x, y) in enumerate(MOUNT):
+        P("MH%d" % (i + 1), x, y)
+
+
+# --------------------------------------------------------------- silkscreen
+def silkscreen(bd):
+    """Module frames, titles, and the notes a user needs while patching.
+
+    Title and note share the 7 mm band kept clear at the top of each module:
+    title left-aligned clear of any corner mounting hole, note right-aligned
+    to the frame.
+    """
+    notes = {
+        "power":  "USB-C or 7-12V jack; JP2 selects",
+        "lcd":    "RV1 contrast, JP7 backlight",
+        "seg":    "common anode, U5 sinks segments",
+        "prog":   "JP3 off: port 1 free",
+        "mcu":    "JP1 open = internal flash (EA high)",
+        "userio": "LEDs and switches active LOW",
+        "keypad": "drive a column low, read the rows",
+        "analog": "SPI mode 0,0;  10 kHz - 2 MHz",
+    }
+    for key, x0, y0, x1, y1, title in MODULES:
+        if key == "power":
+            # J7 and J8 hang off the board edge through this line, so draw
+            # it in two pieces rather than across their bodies.
+            bd.seg((x0, y0), (x1, y0), SILK, 0.2)
+            bd.seg((x1, y0), (x1, y1), SILK, 0.2)
+            bd.seg((x1, y1), (x0, y1), SILK, 0.2)
+            bd.seg((x0, y1), (x0, 42.0), SILK, 0.2)
+            bd.seg((x0, 8.0), (x0, y0), SILK, 0.2)
+        else:
+            bd.rect((x0, y0), (x1, y1), SILK, 0.2)
+        bd.text(title, (x0 + 9.0, y0 + 3.4), SILK, size=2.0, thick=0.3,
+                hjust=-1, bold=True)
+        nx = {"seg": x1 - 9.0, "keypad": x1 - 19.0}.get(key, x1 - 2.5)
+        bd.text(notes[key], (nx, y0 + 3.6), SILK, size=1.1, thick=0.18,
+                hjust=1)
+
+    bd.text("8051 DEVELOPMENT BOARD V2", (60.0, 191.0), SILK,
+            size=3.0, thick=0.45, bold=True)
+    bd.text("AT89S52 - USB-C programming and console - rev A",
+            (180.0, 191.0), SILK, size=1.6, thick=0.25)
+
+    # Header pinouts: what each patch header carries, from pin 1 outward.
+    # (ref, text, dx, dy, hjust, rot)   hjust -1 left, 0 centre, 1 right
+    labels = [
+        ("J9", "+5V", 3.2, 0.0, -1, 0), ("J10", "GND", 3.2, 0.0, -1, 0),
+        ("J1", "P1.0-7", -4.0, 0.0, 0, 90), ("J3", "P3.0-7", -4.0, 0.0, 0, 90),
+        ("J2", "P0.0-7", 4.0, 0.0, 0, 90), ("J5", "P2.0-7", 4.0, 0.0, 0, 90),
+        ("J15", "LCD D4-D7", 0.0, -3.6, 0, 0), ("J16", "RS RW E", 0.0, -3.6, 0, 0),
+        ("J17", "SEG A-DP", -3.2, 0.0, 1, 0), ("J18", "DIG 1-4", -3.2, 0.0, 1, 0),
+        ("J19", "LED 0-7", 0.0, -12.6, 0, 0), ("J20", "SW 0-7", 0.0, -12.6, 0, 0),
+        ("J23", "ROW1-4 COL1-4", -1.8, -14.5, -1, 0),
+        ("J25", "CS CLK DIN DOUT", 0.0, -7.4, 0, 0),
+        ("J26", "AIN0-AIN7", 0.0, -12.6, 0, 0),
+        ("J12", "32U4 ISP", 0.0, -6.4, 0, 0), ("J13", "AVR ISP", -4.5, 0.0, 1, 0),
+        ("J21", "BUZZ", 0.0, 4.6, 0, 0), ("J22", "INT0 INT1", -3.2, 0.0, 1, 0),
+        ("TP1", "+5V", 0.0, 2.8, 0, 0), ("TP2", "GND", 0.0, 2.8, 0, 0),
+    ]
+    for ref, txt, dx, dy, hj, rot in labels:
+        if ref not in bd.fps:
+            continue
+        x0, y0, x1, y1 = bd.bbox(ref)
+        cx, cy = (x0 + x1) / 2.0, (y0 + y1) / 2.0
+        bd.text(txt, (cx + dx, cy + dy), SILK, size=1.1, thick=0.18, hjust=hj,
+                rot=rot)
+
+
+def tidy_fields(bd):
+    """Small silkscreen reference designators, values off the silk.
+
+    Values would double the silk clutter on a 169-part through-hole board;
+    the ones a user actually reads while patching (key legends, LED and
+    switch numbering) are drawn explicitly instead.
+    """
+    for ref, fp in bd.fps.items():
+        fp.Value().SetVisible(False)
+        r = fp.Reference()
+        if not ref or ref.startswith("MH"):
+            r.SetVisible(False)
+            continue
+        r.SetLayer(pcbnew.F_SilkS)
+        r.SetTextSize(pcbnew.VECTOR2I(pcbnew.FromMM(1.0), pcbnew.FromMM(1.0)))
+        r.SetTextThickness(pcbnew.FromMM(0.15))
+        r.SetVisible(True)
+        fp.AutoPositionFields()
+
+
+KEYS = {"SW6": "1", "SW7": "2", "SW8": "3", "SW9": "A",
+        "SW10": "4", "SW11": "5", "SW12": "6", "SW13": "B",
+        "SW14": "7", "SW15": "8", "SW16": "9", "SW17": "C",
+        "SW18": "*", "SW19": "0", "SW20": "#", "SW21": "D"}
+
+
+REF_AT = {          # ref -> (x, y, rot) where auto-placement lands badly
+    "LCD1": (112.0, 8.6, 0),
+    "DS1": (190.0, 7.6, 0),
+    "U5": (180.0, 29.0, 0),
+    "SW3": (222.0, 88.0, 90),
+    "RN2": (231.5, 88.0, 90),
+    "U1": (118.0, 68.8, 0),
+    "U4": (36.0, 81.0, 0),
+    "U6": (24.0, 140.0, 0),
+    "BZ1": (178.0, 138.5, 0),
+    "J23": (76.0, 175.5, 0),
+    "J1": (90.0, 73.6, 0), "J3": (90.0, 99.5, 0),
+    "J2": (148.0, 73.6, 0), "J5": (148.0, 99.5, 0),
+    "U5": (194.5, 36.0, 0),
+    "J19": (196.0, 118.6, 0), "J20": (212.0, 126.6, 0),
+    "J25": (50.0, 163.6, 0), "J26": (62.0, 174.6, 0),
+    "J17": (228.0, 34.6, 0), "J18": (228.0, 53.6, 0),
+}
+
+
+ROW_REFS = [            # refs packed too tightly for a sideways designator
+    (["R9", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17",
+      "R18", "R19", "R20", "R21", "R22", "R23"], -1.4),
+    (["R25", "R26", "R27", "R28", "R29", "R30", "R31", "R32"], -1.4),
+    (["R33", "R34", "R35", "R36"], -1.4),
+    (["Q3", "Q4", "Q5", "Q6"], -1.4),
+]
+
+
+def fix_refs(bd):
+    for refs, dy in ROW_REFS:
+        for ref in refs:
+            x0, y0, x1, y1 = bd.bbox(ref)
+            r = bd.fps[ref].Reference()
+            r.SetTextAngleDegrees(0.0)
+            r.SetPosition(bd.abs((x0 + x1) / 2.0, y0 + dy))
+    for ref, (x, y, rot) in REF_AT.items():
+        if ref not in bd.fps:
+            continue
+        r = bd.fps[ref].Reference()
+        r.SetPosition(bd.abs(x, y))
+        r.SetTextAngleDegrees(float(rot))
+
+
+def legends(bd):
+    """The markings a user reads while patching: key faces, LED and switch
+    numbering, and the ratings worth printing on the copper."""
+    for ref, ch in KEYS.items():
+        x0, y0, x1, y1 = bd.bbox(ref)
+        bd.text(ch, (x0 - 2.4, (y0 + y1) / 2.0), SILK, size=2.2, thick=0.38,
+                bold=True)
+    for i, ref in enumerate(["D5", "D6", "D7", "D8", "D9", "D10", "D11", "D12"]):
+        x0, y0, x1, y1 = bd.bbox(ref)
+        bd.text(str(i), (x0 - 2.4, (y0 + y1) / 2.0), SILK, size=1.4, thick=0.22)
+    x0, y0, x1, y1 = bd.bbox("SW3")
+    for i in range(8):
+        bd.text(str(i), (x0 - 2.4, y0 + 2.6 + i * 2.54), SILK,
+                size=1.1, thick=0.18)
+    bd.text("ON", ((x0 + x1) / 2.0, y0 - 1.8), SILK, size=1.2, thick=0.2)
+    bd.text("1.1A", (42.0, 12.0), SILK, size=1.1, thick=0.18, hjust=-1)
+    bd.text("5V 1A", (46.0, 38.0), SILK, size=1.1, thick=0.18, hjust=-1)
+
+
+# -------------------------------------------------------------- net classes
+NETCLASSES = [
+    # name, track, clearance, via dia, via drill, patterns
+    # 0.20 mm clearance, not more: the stock TO-92 land pattern puts its own
+    # pads 0.22 mm apart, and at 5 V nothing is gained by widening it.
+    ("Power", 0.80, 0.20, 1.0, 0.5,
+     ["+5V", "GND", "USB_5V", "DC_5V"]),
+    ("USB", 0.40, 0.20, 0.7, 0.35, ["USB_D+", "USB_D-"]),
+]
+
+
+def write_netclasses(pro_path, netnames):
+    with open(pro_path) as fh:
+        pro = json.load(fh)
+    ns = pro.setdefault("net_settings", {})
+    classes = [c for c in ns.get("classes", []) if c.get("name") == "Default"]
+    if not classes:
+        classes = [{"name": "Default"}]
+    base = dict(classes[0])
+    base.update({"track_width": 0.3, "clearance": 0.2,
+                 "via_diameter": 0.7, "via_drill": 0.35})
+    classes = [base]
+    patterns = []
+    unmatched = []
+    for name, tw, cl, vd, vdr, pats in NETCLASSES:
+        c = dict(base)
+        c.update({"name": name, "track_width": tw, "clearance": cl,
+                  "via_diameter": vd, "via_drill": vdr})
+        if name == "USB":
+            c.update({"diff_pair_width": 0.4, "diff_pair_gap": 0.2})
+        classes.append(c)
+        for p in pats:
+            if p not in netnames:
+                unmatched.append(p)
+                continue
+            patterns.append({"netclass": name, "pattern": p})
+    ns["classes"] = classes
+    ns["netclass_patterns"] = patterns
+    with open(pro_path, "w") as fh:
+        json.dump(pro, fh, indent=2)
+        fh.write("\n")
+    return patterns, unmatched
+
+
+def apply_design_rules(bd):
+    ds = bd.b.GetDesignSettings()
+    ds.SetCopperLayerCount(2)
+    ds.m_TrackMinWidth = pcbnew.FromMM(0.2)
+    ds.m_MinClearance = pcbnew.FromMM(0.2)
+    ds.m_ViasMinSize = pcbnew.FromMM(0.6)
+    ds.m_MinThroughDrill = pcbnew.FromMM(0.3)
+    ds.m_HoleClearance = pcbnew.FromMM(0.15)
+    ds.m_SilkClearance = pcbnew.FromMM(0.15)
+
+
+# --------------------------------------------------------------------- main
+def main():
+    comps = netparse.components(NET)
+    netmap = netparse.nets(NET)
+
+    bd = Board(W, H)
+    bd.b.SetCopperLayerCount(2)
+
+    for ref in sorted(comps):
+        c = comps[ref]
+        if not c["footprint"]:
+            print("  !! no footprint:", ref)
+            continue
+        bd.add(ref, c["footprint"], c["value"], c["path"])
+
+    place(bd)
+
+    missing = bd.connect(netmap)
+    bd.outline()
+    tidy_fields(bd)
+    silkscreen(bd)
+    legends(bd)
+    fix_refs(bd)
+    apply_design_rules(bd)
+
+    unplaced = [r for r in comps
+                if abs(pcbnew.ToMM(bd.fps[r].GetPosition().x) - bd.ox) < 0.01
+                and abs(pcbnew.ToMM(bd.fps[r].GetPosition().y) - bd.oy) < 0.01]
+    ov = overlaps(bd)
+    off = outside(bd)
+    bd.save(PCB)
+    # after SaveBoard: pcbnew rewrites the project file as it saves, so the
+    # net classes have to go in once it is done with it.
+    pats, unmatched = write_netclasses(PRO, set(netmap))
+
+    print("board      %.0f x %.0f mm, 2 layers" % (W, H))
+    print("footprints %d  (incl. %d mounting holes)" % (len(comps), len(MOUNT)))
+    print("nets       %d, netclass patterns %d" % (len(netmap), len(pats)))
+    if unmatched:
+        print("  !! netclass patterns matching no net:", ", ".join(unmatched))
+    if missing:
+        print("  !! unconnected pads (%d): %s" % (len(missing), missing[:8]))
+    if unplaced:
+        print("  !! never placed (%d): %s" % (len(unplaced), " ".join(unplaced)))
+    if off:
+        print("  !! outside the outline (%d):" % len(off))
+        for r in off:
+            print("       %-6s %7.1f %7.1f  %7.1f %7.1f" % r)
+    if ov:
+        print("  !! courtyard overlaps (%d):" % len(ov))
+        for a, b, ox, oy in ov:
+            print("       %-6s %-6s  %5.2f x %5.2f mm" % (a, b, ox, oy))
+    if not (ov or off or unplaced or missing):
+        print("placement clean: no overlaps, nothing off-board, all pads netted")
+    print("saved", PCB)
+
+
+if __name__ == "__main__":
+    main()

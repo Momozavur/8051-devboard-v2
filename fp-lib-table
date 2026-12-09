@@ -1,0 +1,10 @@
+(fp_lib_table
+	(version 7)
+	(lib
+		(name "8051_DevBoard_V2")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/libs/8051_DevBoard_V2.pretty")
+		(options "")
+		(descr "Project-specific footprints for the 8051 Dev Board V2")
+	)
+)

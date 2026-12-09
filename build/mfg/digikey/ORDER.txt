@@ -1,0 +1,16 @@
+8051_DevBoard_V2 - DigiKey order
+================================
+  8051_DevBoard_V2-digikey-handfit.csv
+      what JLCPCB does not fit: every through-hole part plus U1's DIP-40 socket.
+      Quantities are for ONE board - multiply by the number of boards.
+  8051_DevBoard_V2-digikey-full.csv
+      the whole board, for building one without JLCPCB assembly.  Four lines
+      (Y1, Y2, F12, F13) are LCSC-only parts; their DigiKey equivalents are
+      given as manufacturer part numbers with an empty DigiKey column.
+  Shorting jumpers for the patch and selector headers are not schematic
+  parts: order a bag of 2.54 mm shunts, Sullins QPC02SXGN-RC (DigiKey
+  S9337-ND), about 100 per board.
+  The schematic PDF is alongside for reference.
+  Upload either file at digikey.com > myLists > Upload a file.  The columns
+  Quantity / DigiKey Part Number / Manufacturer Part Number / Customer Reference
+  map straight onto the list importer.

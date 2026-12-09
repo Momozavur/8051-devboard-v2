@@ -1,0 +1,235 @@
+"""Power sheet: USB-C input, barrel jack, 5V switcher, source select, rails."""
+
+from common import (P, FP, hdr_fp, header, new_sheet, box, note, stub, gnd,
+                    v5, cap, res)
+
+USB_FIELDS = dict(P["USBC"])
+
+
+def _f(key):
+    return dict(P[key])
+
+
+def build(lib):
+    sh = new_sheet(lib, "power", "Power Input and Rails")
+
+    box(sh, (20.32, 64.77), (144.78, 161.29), "power", "USB-C INPUT")
+    box(sh, (20.32, 168.91), (152.4, 243.84), "power", "DC JACK  ->  5V SWITCHER")
+    box(sh, (154.94, 64.77), (242.57, 120.65), "power", "SOURCE SELECT")
+    box(sh, (154.94, 127.0), (242.57, 170.18), "power", "CURRENT BUDGET")
+    box(sh, (248.92, 64.77), (339.09, 168.91), "power",
+        "RAILS, TEST POINTS, POWER LED")
+    box(sh, (154.94, 190.5), (396.24, 243.84), "power",
+        "WHAT CHANGED FROM V1")
+
+    # ----------------------------------------------------------- USB-C in
+    usb = sh.symbol("Connector:USB_C_Receptacle_USB2.0_16P", "J7", P["USBC"]["MPN"],
+                    at=(45.72, 100.33),
+                    footprint="Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+                    datasheet=P["USBC"]["Datasheet"],
+                    ref_at=(27.94, 71.12), val_at=(27.94, 73.66),
+                    ref_justify="left", val_justify="left", fields=_f("USBC"))
+
+    f1 = sh.symbol("Device:Polyfuse_Small", "F1", "1.1A", at=(83.82, 85.09), rot=90,
+                   footprint=FP["PTC"],
+                   ref_at=(83.82, 76.2), val_at=(83.82, 78.74), fields=_f("PTC"))
+    sh.wire(usb.pin("A4"), f1.pin("1"))
+    sh.wire(f1.pin("2"), (114.3, 85.09))
+    sh.glabel("USB_5V", (114.3, 85.09), 0, size=1.4)
+    sh.junction((99.06, 85.09))
+    sh.wire((99.06, 85.09), (99.06, 76.2))
+    sh.symbol("power:PWR_FLAG", "#FLG03", "PWR_FLAG", at=(99.06, 76.2),
+              hide_ref=True, val_at=(99.06, 72.39))
+
+    for pin, lab, kind in (("A5", "CC1", "local"), ("B5", "CC2", "local"),
+                           ("A7", "USB_D-", "global"), ("B7", "USB_D-", "global"),
+                           ("A6", "USB_D+", "global"), ("B6", "USB_D+", "global")):
+        stub(sh, usb.pin(pin), "R", lab, length=10.16, label=kind, size=1.4)
+    sh.nc(usb.pin("A8"))
+    sh.nc(usb.pin("B8"))
+    gnd(sh, usb.pin("A1"), length=6.35)
+    gnd(sh, usb.pin("SH"), length=6.35)
+
+    for x, ref, lab in ((93.98, "R3", "CC1"), (116.84, "R4", "CC2")):
+        r = res(sh, ref, "5.1k", (x, 128.27), fields=_f("RES"))
+        stub(sh, r.pin("1"), "U", lab, length=6.35, size=1.4)
+        gnd(sh, r.pin("2"), length=6.35)
+
+    note(sh, "CC1 and CC2 each get their own 5.1k to GND.  A USB-C source\n"
+             "will not switch VBUS on without them, and one shared resistor\n"
+             "makes the cable orientation decide whether the board powers up.",
+         (22.86, 146.05), size=1.4)
+
+    # -------------------------------------------- barrel jack and switcher
+    jack = sh.symbol("Connector:Barrel_Jack_Switch", "J8", P["JACK"]["MPN"],
+                     at=(40.64, 190.5),
+                     footprint="Connector_BarrelJack:BarrelJack_Horizontal",
+                     datasheet=P["JACK"]["Datasheet"],
+                     ref_at=(27.94, 175.26), val_at=(27.94, 177.8),
+                     ref_justify="left", val_justify="left", fields=_f("JACK"))
+    sh.wire(jack.pin("1"), (55.88, 187.96))
+    sh.wire((55.88, 187.96), (55.88, 190.5))
+    sh.wire((55.88, 190.5), (60.96, 190.5))
+    sh.wire(jack.pin("2"), (48.26, 201.93))
+    gnd(sh, (48.26, 201.93), length=0)
+    sh.nc(jack.pin("3"))
+
+    q1 = sh.symbol("Transistor_FET:Q_PMOS_GSD", "Q1", P["PFET"]["MPN"],
+                   at=(66.04, 193.04), rot=90, mirror="y", footprint=FP["SOT23"],
+                   datasheet=P["PFET"]["Datasheet"],
+                   ref_at=(72.39, 182.88), val_at=(72.39, 185.42),
+                   ref_justify="left", val_justify="left", fields=_f("PFET"))
+    sh.wire(q1.pin("3"), (86.36, 190.5))
+    sh.wire(q1.pin("1"), (66.04, 203.2))
+    r5 = res(sh, "R5", "100k", (66.04, 205.74), fields=_f("RES"))
+    gnd(sh, r5.pin("2"), length=6.35)
+
+    sh.junction((86.36, 190.5))
+    sh.junction((93.98, 190.5))
+    sh.wire((93.98, 190.5), (93.98, 182.88))
+    sh.symbol("power:PWR_FLAG", "#FLG04", "PWR_FLAG", at=(93.98, 182.88),
+              hide_ref=True, val_at=(88.9, 179.07))
+    c10 = cap(sh, "C10", "100uF 25V", (86.36, 196.85), polarized=True, side="L")
+    sh.wire((86.36, 190.5), c10.pin("1"))
+    gnd(sh, c10.pin("2"), length=6.35)
+
+    reg = sh.symbol("Converter_DCDC:R-78E5.0-1.0", "U2", P["REG5"]["MPN"],
+                    at=(104.14, 190.5),
+                    footprint="Converter_DCDC:Converter_DCDC_RECOM_R-78E-0.5_THT",
+                    datasheet=P["REG5"]["Datasheet"],
+                    ref_at=(104.14, 178.44), val_at=(104.14, 180.98),
+                    fields=_f("REG5"))
+    sh.wire((86.36, 190.5), reg.pin("1"))
+    gnd(sh, reg.pin("2"), length=6.35)
+    sh.wire(reg.pin("3"), (140.97, 190.5))
+    sh.glabel("DC_5V", (140.97, 190.5), 0, size=1.4)
+    for x, ref, val, pol, key, sd in ((119.38, "C11", "100uF 25V", True, "C100U", "L"),
+                                      (134.62, "C12", "100nF", False, "RES", "R")):
+        sh.junction((x, 190.5))
+        c = cap(sh, ref, val, (x, 196.85), polarized=pol, side=sd)
+        sh.wire((x, 190.5), c.pin("1"))
+        gnd(sh, c.pin("2"), length=6.35)
+
+    note(sh, "Feed J8 from a 9-12V centre-positive supply.  The R-78E needs at least\n"
+             "8V in, so the 7V wall-warts that work with a 7805 will not do here.\n"
+             "Q1 blocks a reversed plug with no forward drop.  U2 is a switcher in the\n"
+             "7805 pinout: ~0.5W of heat at 1A instead of 7W, so there is no heatsink.",
+         (22.86, 224.79), size=1.4)
+
+    # ------------------------------------------------------ source select
+    jp2 = sh.symbol("Jumper:Jumper_3_Open", "JP2", "PWR SRC", at=(198.12, 95.25),
+                    rot=180, footprint=hdr_fp(3),
+                    ref_at=(198.12, 100.33), val_at=(198.12, 102.87),
+                    fields=_f("HDR1X40"))
+    sh.wire(jp2.pin("3"), (175.26, 95.25))
+    sh.glabel("USB_5V", (175.26, 95.25), 180, size=1.4)
+    sh.wire(jp2.pin("1"), (220.98, 95.25))
+    sh.glabel("DC_5V", (220.98, 95.25), 0, size=1.4)
+    sh.wire(jp2.pin("2"), (198.12, 85.09))
+    v5(sh, (198.12, 85.09), length=0)
+    sh.junction((198.12, 85.09))
+    sh.wire((198.12, 85.09), (210.82, 85.09))
+    sh.symbol("power:PWR_FLAG", "#FLG01", "PWR_FLAG", at=(210.82, 85.09),
+              hide_ref=True, val_at=(210.82, 81.28))
+
+    note(sh, "Shunt LEFT  -> the board runs from USB-C.\n"
+             "Shunt RIGHT -> the board runs from the barrel jack.\n"
+             "A jumper rather than OR-ing diodes: no 0.5V drop, and the\n"
+             "unused source is physically open, so a 12V supply can never\n"
+             "be back-fed into a USB host port.",
+         (157.48, 106.68), size=1.4)
+
+    # ------------------------------------------- rails, test points, LED
+    rails = (("J9", "+5V", 266.7), ("J10", "GND", 309.88))
+    ytop = 83.82
+    for ref, lab, x in rails:
+        header(sh, ref, 4, (x, ytop), face="L", value=lab, hide_val=False,
+               ref_at=(x + 5.08, ytop - 8.89), val_at=(x + 5.08, ytop - 6.35),
+               fields=_f("HDR1X40"))
+        bus = x - 10.16
+        for k in range(4):
+            sh.wire((x, ytop + 2.54 * k), (bus, ytop + 2.54 * k))
+        sh.wire((bus, ytop), (bus, ytop + 7.62))
+        for k in (1, 2):
+            sh.junction((bus, ytop + 2.54 * k))
+        if lab == "GND":
+            gnd(sh, (bus, ytop + 7.62), length=6.35)
+        else:
+            v5(sh, (bus, ytop), length=6.35)
+
+    for ref, kind, x in (("TP1", "+5V", 266.7), ("TP2", "GND", 309.88)):
+        rot = 0 if kind == "GND" else 180
+        tp = sh.symbol("Connector:TestPoint", ref, kind, at=(x, 125.73), rot=rot,
+                       footprint="TestPoint:TestPoint_Pad_D1.5mm",
+                       exclude_from_bom=True,
+                       ref_at=(x + 2.54, 124.46), val_at=(x + 2.54, 127.0),
+                       ref_justify="right" if rot else "left",
+                       val_justify="right" if rot else "left")
+        if kind == "GND":
+            gnd(sh, tp.pin("1"), length=6.35)
+        else:
+            v5(sh, tp.pin("1"), length=6.35)
+
+    r6 = res(sh, "R6", "1k", (262.89, 144.78), fields=_f("RES"))
+    v5(sh, r6.pin("1"), length=6.35)
+    d1 = sh.symbol("Device:LED_Small", "D1", "GREEN", at=(262.89, 152.4), rot=90,
+                   footprint=FP["LED"], datasheet=P["LEDG"]["Datasheet"],
+                   ref_at=(266.7, 151.13), val_at=(266.7, 153.67),
+                   ref_justify="right", val_justify="right", fields=_f("LEDG"))
+    sh.wire(r6.pin("2"), d1.pin("2"))
+    gnd(sh, d1.pin("1"), length=6.35)
+
+    sh.symbol("power:PWR_FLAG", "#FLG02", "PWR_FLAG", at=(300.99, 144.78),
+              hide_ref=True, val_at=(300.99, 140.97))
+    gnd(sh, (300.99, 144.78), length=6.35)
+
+    note(sh, "POWER LED", (266.7, 140.97), size=1.4)
+    note(sh, "Rail breakouts: four pins each, for patch wires\n"
+             "to the peripheral modules.", (262.89, 104.14), size=1.4)
+
+    # --------------------------------------------------------- page notes
+    sh.text("POWER", (20.32, 20.32), size=5.0, bold=True,
+            color=(50, 50, 50, 1.0), justify="left top")
+    note(sh, "Two inputs, one jumper, one 5V rail.  USB-C or a 9-12V barrel jack,\n"
+             "selected by JP2.  Everything on the board runs from 5V.",
+         (20.32, 29.21), size=1.9, color=(80, 80, 80, 1.0))
+
+    note(sh,
+         "AT89S52 + crystal  . . . . . . . .   25 mA\n"
+         "16x2 LCD with backlight  . . . . .   20 mA\n"
+         "4-digit 7-seg, 1 of 4 muxed  . . .   35 mA   (120 mA peak)\n"
+         "8 indicator LEDs at 1k . . . . . .   25 mA\n"
+         "ATmega32U4 USB bridge  . . . . . .   30 mA\n"
+         "MCP3208 + pot  . . . . . . . . . .    3 mA\n"
+         "------------------------------------------\n"
+         "about 140 mA typical, 250 mA peak\n"
+         "\n"
+         "Both sources are specified at 1A, so there is\n"
+         "ample headroom for whatever gets patched\n"
+         "onto the port headers.",
+         (158.75, 137.16), size=1.65, color=(70, 70, 70, 1.0))
+
+    note(sh,
+         "V1 ran a 7805 from the 12V jack.  At 400 mA that is 2.8 W in a bare TO-220, and at 1 A it is 7 W -\n"
+         "the regulator reaches thermal shutdown and the whole rail collapses mid-program.  U2 is a\n"
+         "pin-compatible switching module, so the same three holes now dissipate well under a watt.\n"
+         "\n"
+         "V1 also had no reverse-polarity protection and no input bulk capacitor.  Q1 blocks a reversed\n"
+         "plug with no forward drop, and C10 / C11 hold the rail up through the 7-segment multiplex\n"
+         "current steps.  Every rail that reaches the board through a jumper carries its own PWR_FLAG.",
+         (158.75, 200.66), size=1.65, color=(70, 70, 70, 1.0))
+
+    # Mechanical only - here so the board and the schematic stay in step
+    # when the layout is updated from the schematic.
+    box(sh, (345.44, 64.77), (398.78, 137.16), "power", "MOUNTING")
+    for i in range(6):
+        x = 358.14 + (i % 2) * 27.94
+        y = 80.01 + (i // 2) * 15.24
+        sh.symbol("Mechanical:MountingHole", "MH%d" % (i + 1), "M3",
+                  at=(x, y), footprint="MountingHole:MountingHole_3.2mm_M3_Pad",
+                  ref_at=(x, y + 3.81), val_at=(x, y + 6.35),
+                  exclude_from_bom=True)
+    note(sh, "Six M3 holes, 3.2 mm\ndrill, pad for a\ngrounded standoff.",
+         (347.98, 124.46), size=1.5, color=(70, 70, 70, 1.0))
+
+    return sh

@@ -1,0 +1,52 @@
+#VRML V2.0 utf8
+# PTC_Radial_D13.0mm_W3.1mm_P5.08mm
+# Littelfuse 60R110XU radial leaded PPTC resettable fuse.
+# Authored by 8051_DevBoard_V2/gen/mkfp_ptc.py. Units: 0.1 inch, Z up.
+
+Transform {
+  translation 1.00000 0 3.14961
+  rotation 1 0 0 1.5707963
+  children [
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.09 0.32 0.45
+        specularColor 0.2 0.2 0.2
+        ambientIntensity 0.3
+        shininess 0.25
+      } }
+      geometry Box { size 5.11811 3.93701 1.22047 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.00000 0 0.23622
+  rotation 1 0 0 1.5707963
+  children [
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.78 0.78 0.80
+        specularColor 0.6 0.6 0.6
+        ambientIntensity 0.3
+        shininess 0.6
+      } }
+      geometry Cylinder { radius 0.15945 height 1.88976 }
+    }
+  ]
+}
+
+Transform {
+  translation 2.00000 0 0.23622
+  rotation 1 0 0 1.5707963
+  children [
+    Shape {
+      appearance Appearance { material Material {
+        diffuseColor 0.78 0.78 0.80
+        specularColor 0.6 0.6 0.6
+        ambientIntensity 0.3
+        shininess 0.6
+      } }
+      geometry Cylinder { radius 0.15945 height 1.88976 }
+    }
+  ]
+}

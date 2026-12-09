@@ -1,0 +1,20 @@
+8051_DevBoard_V2 - JLCPCB order
+================================
+PCB
+  8051_DevBoard_V2-gerbers.zip   gerbers (RS-274X), Excellon PTH + NPTH drills, drill maps, job file
+  Layers 4   Size 300 x 265 mm   Thickness 1.6 mm   Outer copper 1 oz   Inner copper 0.5 oz
+  Surface finish: HASL lead-free or ENIG, either is fine.  Mask green, silk white.
+  Stackup: JLC04161H-7628 (or any standard 4-layer).  No impedance control.
+  Smallest drill 0.3 mm, smallest track / clearance 0.20 / 0.15 mm.
+  Four 2 mm routed isolation slots under the relays are on the Edge.Cuts layer.
+  Three 1 mm fiducials in 2 mm mask windows, top side.
+  Mask dams between pads under U10 and U22 (0.5 mm pitch) are below 0.2 mm;
+  let the fab window those.
+ASSEMBLY (top side only, SMD only)
+  8051_DevBoard_V2-bom-jlcpcb.csv   Comment / Designator / Footprint / LCSC Part #
+  8051_DevBoard_V2-cpl-jlcpcb.csv   Designator / Mid X / Mid Y / Layer / Rotation
+  Coordinates are in mm from the board's bottom-left corner.
+  Every through-hole part is left for hand assembly and is in the DigiKey list.
+  Check the rotation of polarised parts (diodes, ICs, the USB-C and crystal
+  footprints) in the placement preview before confirming - KiCad's zero
+  rotation and LCSC's do not always agree.

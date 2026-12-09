@@ -1,0 +1,215 @@
+(footprint "PTC_Radial_D13.0mm_W3.1mm_P5.08mm"
+	(version 20260206)
+	(generator "8051_DevBoard_V2/gen/mkfp_ptc.py")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Radial leaded PPTC resettable fuse, body 13.0mm wide x 3.1mm thick, lead pitch 5.08mm (Littelfuse 60R110XU)")
+	(tags "PPTC polyfuse resettable fuse radial THT")
+	(property "Reference" "REF**"
+		(at 2.54 2.86 0)
+		(layer "F.SilkS")
+		(uuid "8bf1c798-a36e-538c-a145-83ecf15ecba0")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PTC_Radial_D13.0mm_W3.1mm_P5.08mm"
+		(at 2.54 -2.86 0)
+		(layer "F.Fab")
+		(uuid "4b06454b-8fa4-5597-8593-210963540bf5")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.farnell.com/datasheets/578265.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b347987b-74d2-5d49-92b6-5729b011868e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Radial leaded PPTC resettable fuse"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a2bf5796-9bd2-508f-84fb-abe1db5e1572")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.07 -1.66)
+		(end -4.07 1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91730a87-610b-55c3-874c-65e8bf093ac9")
+	)
+	(fp_line
+		(start -4.07 -1.66)
+		(end 9.15 -1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "69d9cb2b-15b3-5e28-b28e-e4012bb34ca5")
+	)
+	(fp_line
+		(start -4.07 1.66)
+		(end 9.15 1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2efcc650-75df-50a6-9a11-b656130f0e45")
+	)
+	(fp_line
+		(start 9.15 -1.66)
+		(end 9.15 1.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3010dc56-9102-5665-a6cb-88e7b3425f4a")
+	)
+	(fp_line
+		(start -4.21 -1.8)
+		(end -4.21 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "05a1e9ea-2271-5b65-b79e-c3acaeb7e7a8")
+	)
+	(fp_line
+		(start -4.21 -1.8)
+		(end 9.29 -1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3b683398-00c4-53e9-99d1-ca09521dd466")
+	)
+	(fp_line
+		(start -4.21 1.8)
+		(end 9.29 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9c01832a-5dc1-5ad9-abb4-f97c2cccd10d")
+	)
+	(fp_line
+		(start 9.29 -1.8)
+		(end 9.29 1.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7c7651ee-542b-5866-aa45-e26769a6ead5")
+	)
+	(fp_line
+		(start -3.96 -1.55)
+		(end -3.96 1.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6826fa99-a27d-53d3-8eef-911cec5a5cd1")
+	)
+	(fp_line
+		(start -3.96 -1.55)
+		(end 9.04 -1.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87038314-cb63-5494-ad3d-6f00e4207709")
+	)
+	(fp_line
+		(start -3.96 1.55)
+		(end 9.04 1.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "57842230-0c83-5fbd-bff7-05fd2e26f192")
+	)
+	(fp_line
+		(start 9.04 -1.55)
+		(end 9.04 1.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "02110fad-2834-5f57-937d-6eb2cce441cb")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 0 0)
+		(layer "F.Fab")
+		(uuid "8bde200b-80f8-5dc9-9bb2-e999014c96c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.9 1.9)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2e2b3048-72c0-52f2-86db-bd4c42fc5a5f")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 1.9 1.9)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f6f8eafb-00d8-57eb-b614-8d889f0cf941")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/8051_DevBoard_V2.3dshapes/PTC_Radial_D13.0mm_W3.1mm_P5.08mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

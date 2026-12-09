@@ -1,0 +1,91 @@
+#!/bin/bash
+# Deterministic fabrication / assembly outputs for 8051_DevBoard_V2.
+# Everything lands under build/fab; nothing here edits the design.
+set -u
+cd "$(dirname "$0")/.."
+K=/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli
+P=8051_DevBoard_V2
+OUT=build/fab
+rm -rf "$OUT"; mkdir -p "$OUT/gerbers" "$OUT/assembly" "$OUT/docs"
+q() { "$@" 2>&1 | grep -v "Debug:\|image handler\|Fontconfig\|assert"; }
+
+echo "== kicad-cli $("$K" version)"
+echo "== gerbers"
+q "$K" pcb export gerbers -o "$OUT/gerbers/" \
+   --layers F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts,F.Fab,B.Fab \
+   --subtract-soldermask --precision 6 "$P.kicad_pcb"
+echo "== drill"
+q "$K" pcb export drill -o "$OUT/gerbers/" --format excellon --drill-origin absolute \
+   --excellon-units mm --excellon-zeros-format decimal --excellon-separate-th \
+   --generate-map --map-format gerberx2 "$P.kicad_pcb"
+echo "== position"
+q "$K" pcb export pos -o "$OUT/assembly/${P}-pos-kicad.csv" --format csv --units mm \
+   --side both --exclude-dnp "$P.kicad_pcb"
+echo "== BOM"
+q "$K" sch export bom -o "$OUT/assembly/${P}-bom-full.csv" \
+   --fields "Reference,Value,Footprint,MPN,Manufacturer,DigiKey,LCSC,PartDesc,Datasheet,Order" \
+   --labels "Refs,Value,Footprint,MPN,Manufacturer,DigiKey PN,LCSC,Description,Datasheet,Order link" \
+   --group-by "Value,MPN" --exclude-dnp "$P.kicad_sch"
+q "$K" sch export bom -o "$OUT/assembly/${P}-bom-jlcpcb.csv" \
+   --fields "Value,Reference,Footprint,LCSC" --labels "Comment,Designator,Footprint,LCSC Part #" \
+   --group-by "Value,LCSC" --exclude-dnp "$P.kicad_sch"
+echo "== manufacturing packages"
+MFG=build/mfg; rm -rf "$MFG"; mkdir -p "$MFG/jlcpcb" "$MFG/digikey"
+q "$K" sch export bom -o "$OUT/assembly/${P}-bom-perref.csv" \
+   --fields "Reference,Value,Footprint,MPN,Manufacturer,DigiKey,LCSC,PartDesc,Socket,\${DNP},\${EXCLUDE_FROM_BOM}" \
+   --labels "Reference,Value,Footprint,MPN,Manufacturer,DigiKey,LCSC,Description,Socket,DNP,ExcludeFromBOM" \
+   --sort-field Reference "$P.kicad_sch"
+q "$K" pcb export pos -o "$OUT/assembly/${P}-pos-origin.csv" --format csv --units mm \
+   --side both --exclude-dnp --use-drill-file-origin "$P.kicad_pcb"
+python3 -I gen/mfgpack.py "$OUT/assembly/${P}-bom-perref.csv" "$OUT/assembly/${P}-pos-origin.csv" "$MFG"
+(cd "$OUT/gerbers" && ls | sort | zip -X -q "../../mfg/jlcpcb/${P}-gerbers.zip" -@)
+cat > "$MFG/jlcpcb/ORDER.txt" <<'TXT'
+8051_DevBoard_V2 - JLCPCB order
+================================
+PCB
+  8051_DevBoard_V2-gerbers.zip   gerbers (RS-274X), Excellon PTH + NPTH drills, drill maps, job file
+  Layers 4   Size 300 x 265 mm   Thickness 1.6 mm   Outer copper 1 oz   Inner copper 0.5 oz
+  Surface finish: HASL lead-free or ENIG, either is fine.  Mask green, silk white.
+  Stackup: JLC04161H-7628 (or any standard 4-layer).  No impedance control.
+  Smallest drill 0.3 mm, smallest track / clearance 0.20 / 0.15 mm.
+  Four 2 mm routed isolation slots under the relays are on the Edge.Cuts layer.
+  Three 1 mm fiducials in 2 mm mask windows, top side.
+  Mask dams between pads under U10 and U22 (0.5 mm pitch) are below 0.2 mm;
+  let the fab window those.
+ASSEMBLY (top side only, SMD only)
+  8051_DevBoard_V2-bom-jlcpcb.csv   Comment / Designator / Footprint / LCSC Part #
+  8051_DevBoard_V2-cpl-jlcpcb.csv   Designator / Mid X / Mid Y / Layer / Rotation
+  Coordinates are in mm from the board's bottom-left corner.
+  Every through-hole part is left for hand assembly and is in the DigiKey list.
+  Check the rotation of polarised parts (diodes, ICs, the USB-C and crystal
+  footprints) in the placement preview before confirming - KiCad's zero
+  rotation and LCSC's do not always agree.
+TXT
+cat > "$MFG/digikey/ORDER.txt" <<'TXT'
+8051_DevBoard_V2 - DigiKey order
+================================
+  8051_DevBoard_V2-digikey-handfit.csv
+      what JLCPCB does not fit: every through-hole part plus U1's DIP-40 socket.
+      Quantities are for ONE board - multiply by the number of boards.
+  8051_DevBoard_V2-digikey-full.csv
+      the whole board, for building one without JLCPCB assembly.  Four lines
+      (Y1, Y2, F12, F13) are LCSC-only parts; their DigiKey equivalents are
+      given as manufacturer part numbers with an empty DigiKey column.
+  Shorting jumpers for the patch and selector headers are not schematic
+  parts: order a bag of 2.54 mm shunts, Sullins QPC02SXGN-RC (DigiKey
+  S9337-ND), about 100 per board.
+  The schematic PDF is alongside for reference.
+  Upload either file at digikey.com > myLists > Upload a file.  The columns
+  Quantity / DigiKey Part Number / Manufacturer Part Number / Customer Reference
+  map straight onto the list importer.
+TXT
+echo "== documentation"
+q "$K" sch export pdf -o "$OUT/docs/${P}-schematic.pdf" "$P.kicad_sch"
+q "$K" pcb export pdf -o "$OUT/docs/${P}-layers.pdf" \
+   --layers F.Cu,In1.Cu,In2.Cu,B.Cu,F.SilkS,F.Mask,B.Mask,Edge.Cuts,F.Fab \
+   --black-and-white --include-border-title --drill-shape-opt 2 --mode-multipage "$P.kicad_pcb"
+cp "$OUT/docs/${P}-schematic.pdf" "$MFG/digikey/"
+echo "== STEP"
+q "$K" pcb export step -o "$OUT/docs/${P}.step" --force --subst-models --no-dnp "$P.kicad_pcb"
+echo "== outputs"
+find "$OUT" "$MFG" -type f | sort | while read f; do printf "  %9d  %s\n" "$(stat -f %z "$f")" "$f"; done

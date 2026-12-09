@@ -1,0 +1,393 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T16:57:16",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "schematic_parity": [
+        {
+            "description": "No pad found for pin A1 in schematic",
+            "items": [
+                {
+                    "description": "Footprint LCD1",
+                    "pos": {
+                        "x": 246.0,
+                        "y": 40.0
+                    },
+                    "uuid": "aee8d332-e199-40c4-84a1-5a3117b59e1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin A2 in schematic",
+            "items": [
+                {
+                    "description": "Footprint LCD1",
+                    "pos": {
+                        "x": 246.0,
+                        "y": 40.0
+                    },
+                    "uuid": "aee8d332-e199-40c4-84a1-5a3117b59e1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin K1 in schematic",
+            "items": [
+                {
+                    "description": "Footprint LCD1",
+                    "pos": {
+                        "x": 246.0,
+                        "y": 40.0
+                    },
+                    "uuid": "aee8d332-e199-40c4-84a1-5a3117b59e1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "No pad found for pin K2 in schematic",
+            "items": [
+                {
+                    "description": "Footprint LCD1",
+                    "pos": {
+                        "x": 246.0,
+                        "y": 40.0
+                    },
+                    "uuid": "aee8d332-e199-40c4-84a1-5a3117b59e1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "8051_DevBoard_V2.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint JP46",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 142.0
+                    },
+                    "uuid": "3564c6af-0983-413a-a39b-58d7d19458ce"
+                },
+                {
+                    "description": "Footprint JP47",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 147.079999
+                    },
+                    "uuid": "cee83e70-71ac-4c4b-b499-d721032b19e5"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint JP40",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 114.0
+                    },
+                    "uuid": "458866a0-ac03-44a9-84dc-88857acc6350"
+                },
+                {
+                    "description": "Footprint JP41",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 119.08
+                    },
+                    "uuid": "b1dc9f14-04d8-4d2d-84b2-428d9f81485b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint JP44",
+                    "pos": {
+                        "x": 220.0,
+                        "y": 114.0
+                    },
+                    "uuid": "5762b6ee-5e5e-4a55-8188-021e9e8b6b13"
+                },
+                {
+                    "description": "Footprint JP45",
+                    "pos": {
+                        "x": 220.0,
+                        "y": 119.08
+                    },
+                    "uuid": "e996d359-73d9-4980-8781-8d090fe54612"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint JP43",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 119.08
+                    },
+                    "uuid": "72921c5d-1766-429c-a70e-36f0bdaf45e8"
+                },
+                {
+                    "description": "Footprint JP42",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 114.0
+                    },
+                    "uuid": "d02c0f62-b452-456a-bd61-8e6c33bc085b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint JP48",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 142.0
+                    },
+                    "uuid": "cb1be0c3-05ca-4667-ae10-812d2fc18e1a"
+                },
+                {
+                    "description": "Footprint JP49",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 147.079999
+                    },
+                    "uuid": "fa5d0f72-b61f-4405-b1d9-3a3566bff297"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP46",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 142.0
+                    },
+                    "uuid": "3564c6af-0983-413a-a39b-58d7d19458ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP40",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 114.0
+                    },
+                    "uuid": "458866a0-ac03-44a9-84dc-88857acc6350"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm_ThermalVias' does not match copy in library 'Package_SO'",
+            "items": [
+                {
+                    "description": "Footprint U31",
+                    "pos": {
+                        "x": 258.0,
+                        "y": 262.0
+                    },
+                    "uuid": "45c587b4-7d5b-4459-95e5-e0ef60a8b126"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP44",
+                    "pos": {
+                        "x": 220.0,
+                        "y": 114.0
+                    },
+                    "uuid": "5762b6ee-5e5e-4a55-8188-021e9e8b6b13"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP43",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 119.08
+                    },
+                    "uuid": "72921c5d-1766-429c-a70e-36f0bdaf45e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP41",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 119.08
+                    },
+                    "uuid": "b1dc9f14-04d8-4d2d-84b2-428d9f81485b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP48",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 142.0
+                    },
+                    "uuid": "cb1be0c3-05ca-4667-ae10-812d2fc18e1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP47",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 147.079999
+                    },
+                    "uuid": "cee83e70-71ac-4c4b-b499-d721032b19e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_2x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP42",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 114.0
+                    },
+                    "uuid": "d02c0f62-b452-456a-bd61-8e6c33bc085b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP45",
+                    "pos": {
+                        "x": 220.0,
+                        "y": 119.08
+                    },
+                    "uuid": "e996d359-73d9-4980-8781-8d090fe54612"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm_ThermalVias' does not match copy in library 'Package_SO'",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 45.0
+                    },
+                    "uuid": "f56890ad-237e-42cf-8de5-76bc5ba041ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinHeader_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint JP49",
+                    "pos": {
+                        "x": 190.0,
+                        "y": 147.079999
+                    },
+                    "uuid": "fa5d0f72-b61f-4405-b1d9-3a3566bff297"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

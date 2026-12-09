@@ -1,0 +1,20 @@
+# KiCad
+*.lck
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+
+# generated: keep the fabrication and order packages, the renders and the
+# netlists the generator reads; drop the rest
+build/*
+!build/fab/
+!build/mfg/
+!build/render/
+!build/v2.net
+!build/fresh.net
+!build/drc_final.json
+
+backups/
+.DS_Store
+__pycache__/

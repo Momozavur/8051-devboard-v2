@@ -1,0 +1,971 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8d554a3c-633b-57e6-93cf-0588c8f3eae6")
+	(paper "A3")
+	(title_block
+		(title "8051 Development Board V2")
+		(date "2026-12-08")
+		(rev "B")
+		(comment 1 "Modular 8051 mechatronics trainer")
+		(comment 2 "AT89S52 - USB-C PD power, USB-C programming, shunt-jumper interconnect")
+	)
+	(lib_symbols)
+	(text
+		"8051 DEVELOPMENT BOARD  V2"
+		(exclude_from_sim no)
+		(at 20.32 24.13 0)
+		(effects
+			(font
+				(size 5 5)
+				(bold yes)
+				(color 40 40 40 1)
+			)
+			(justify left)
+		)
+		(uuid "4c6e241e-3c9a-5f04-8cc5-21958c071b7c")
+	)
+	(text
+		"A modular 8051 trainer for assembly programming and mechatronics\nAT89S52 @ 11.0592 MHz  -  USB-C PD power, USB-C programming, every connection made with a 0.1 in shorting jumper"
+		(exclude_from_sim no)
+		(at 20.32 31.75 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 80 80 80 1)
+			)
+			(justify left)
+		)
+		(uuid "200d4168-ed1a-5793-a3b2-a6c7b5b9f3ff")
+	)
+	(sheet
+		(at 20.32 46.99)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4df17e97-65dd-5ad7-a3a6-6dc953009d06")
+		(property
+			"Sheetname"
+			"Power Inlets: PD and Jack"
+			(at 20.32 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"power.kicad_sch"
+			(at 20.32 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text
+		"USB-C PD sink negotiates 9-15 V\nfrom a charger; barrel jack as the\nalternative.  One jumper picks the\nsource.  CYPD3177, no firmware."
+		(exclude_from_sim no)
+		(at 22.86 55.88 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "ebb74ae0-90f0-5515-afb4-317311844722")
+	)
+	(sheet
+		(at 120.65 46.99)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5cafbe1-426f-5dcd-8da7-bd4758ab9006")
+		(property
+			"Sheetname"
+			"5V/3A Buck and Logic Rails"
+			(at 120.65 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"rails.kicad_sch"
+			(at 120.65 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text
+		"TPS54340 buck: 9-24 V in, 5 V at\n3 A out for the actuators.  A second\njumper picks whether logic runs from\nthat or from the USB port.  3V3 LDO."
+		(exclude_from_sim no)
+		(at 123.19 55.88 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "0ebc2097-74d8-5324-9462-20916b408271")
+	)
+	(sheet
+		(at 220.98 46.99)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ec7441ed-4821-55ea-83a3-1af96cf9412f")
+		(property
+			"Sheetname"
+			"USB-C Programmer and Console"
+			(at 220.98 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"usbprog.kicad_sch"
+			(at 220.98 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text
+		"ATmega32U4 bridges one USB-C to\nboth the AT89S52 ISP port and the\nUART console.  2x3 ISP header in\nparallel for an external USBasp."
+		(exclude_from_sim no)
+		(at 223.52 55.88 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "cf41ad30-9447-5122-8f28-db6f37583f26")
+	)
+	(sheet
+		(at 321.31 46.99)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c56ffb8e-8a20-5b3f-9b78-7f8ae3991f48")
+		(property
+			"Sheetname"
+			"MCU Core"
+			(at 321.31 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"mcu.kicad_sch"
+			(at 321.31 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text
+		"AT89S52 in a DIP-40 socket.\nReset, 11.0592 MHz clock, EA high,\nPort 0 pull-ups.  All four ports on\n1x8 headers and on global labels."
+		(exclude_from_sim no)
+		(at 323.85 55.88 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "a4fcc34e-5113-5399-ab67-2eaacf4ad620")
+	)
+	(sheet
+		(at 20.32 90.17)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c4aff8f6-9605-5d68-932e-fa9dc6a36b7d")
+		(property
+			"Sheetname"
+			"Port Bus Selectors"
+			(at 20.32 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"bus.kicad_sch"
+			(at 20.32 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text
+		"Five 8-bit blocks, two 8-bit buses.\nShunt a bit up for P0, down for P2,\nor leave it open and patch it.\nThis is where the board is wired."
+		(exclude_from_sim no)
+		(at 22.86 99.06 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "5f969884-c62c-500b-9588-b7102fda7cdc")
+	)
+	(sheet
+		(at 120.65 90.17)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d4304684-dbb3-549d-8e55-5d8f33a848a2")
+		(property
+			"Sheetname"
+			"Signal Patch Matrix"
+			(at 120.65 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"patch.kicad_sch"
+			(at 120.65 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text
+		"One jumper per signal: P1 services,\nactuator drive, aux sink, display\ncontrol, and 1-of-N selectors for\nthe two interrupts and two timers."
+		(exclude_from_sim no)
+		(at 123.19 99.06 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "a75507e2-ee9b-58a8-85b2-12ba98a5ad24")
+	)
+	(sheet
+		(at 220.98 90.17)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bce5574b-1623-55ae-bad0-32bdb2865f04")
+		(property
+			"Sheetname"
+			"Displays"
+			(at 220.98 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"display.kicad_sch"
+			(at 220.98 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text
+		"16x2 HD44780 LCD with contrast and\nbacklight control.  4-digit common\nanode 7-segment, multiplexed:\nTBD62083 sinks, BC807s source."
+		(exclude_from_sim no)
+		(at 223.52 99.06 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "6f7950c5-a31c-5000-bce9-b9ef48766697")
+	)
+	(sheet
+		(at 321.31 90.17)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c93357e1-de03-5d56-8f80-fe7c72bd83af")
+		(property
+			"Sheetname"
+			"LEDs, Switches, Buzzer"
+			(at 321.31 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"userio.kicad_sch"
+			(at 321.31 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "9")
+				)
+			)
+		)
+	)
+	(text
+		"8 active-low LEDs, 8-way DIP switch\nwith pull-ups, piezo buzzer with a\ntransistor driver, INT0/INT1\nbuttons, debounced."
+		(exclude_from_sim no)
+		(at 323.85 99.06 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "fb9438c8-0c1d-581d-98fb-e1bb07c7bfe6")
+	)
+	(sheet
+		(at 20.32 133.35)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "36d947b1-4eaf-5333-94ad-211c646900b6")
+		(property
+			"Sheetname"
+			"4x4 Keypad"
+			(at 20.32 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"keypad.kicad_sch"
+			(at 20.32 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "10")
+				)
+			)
+		)
+	)
+	(text
+		"4x4 matrix of tactile switches.\nRow pull-ups and column series\nresistors so a double key press\ncannot short two port pins."
+		(exclude_from_sim no)
+		(at 22.86 142.24 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "32b3f02c-8beb-592f-9f6d-3c9f919c69ab")
+	)
+	(sheet
+		(at 120.65 133.35)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d668c03f-4e4b-546a-8676-08cd7ea0f4df")
+		(property
+			"Sheetname"
+			"Analog / ADC"
+			(at 120.65 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"analog.kicad_sch"
+			(at 120.65 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "11")
+				)
+			)
+		)
+	)
+	(text
+		"MCP3208 12-bit 8-channel SPI ADC\non the 5 V rail, with a 10k panel\npot on CH0 and CH1-CH7 selected\nby jumper on the patch sheet."
+		(exclude_from_sim no)
+		(at 123.19 142.24 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "3283b3f7-8a20-5707-92a7-cf64f66c7f69")
+	)
+	(sheet
+		(at 220.98 133.35)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "056bb090-4c66-55b0-b17f-dd58ed72aaab")
+		(property
+			"Sheetname"
+			"Analog Out and Sensors"
+			(at 220.98 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"dac.kicad_sch"
+			(at 220.98 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "12")
+				)
+			)
+		)
+	)
+	(text
+		"MCP4922 dual 12-bit DAC behind two\nunity-gain buffers, plus the two\nanalogue sensors: a 10k NTC and a\nphototransistor."
+		(exclude_from_sim no)
+		(at 223.52 142.24 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "32a6ea33-144c-59e8-956d-99b786cecce9")
+	)
+	(sheet
+		(at 321.31 133.35)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c377a2e0-c0e7-5fd6-b5dc-85e92a590327")
+		(property
+			"Sheetname"
+			"I2C Sensors"
+			(at 321.31 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"sensors.kicad_sch"
+			(at 321.31 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "13")
+				)
+			)
+		)
+	)
+	(text
+		"One I2C bus, level shifted 5V/3V3:\nLM75B temperature, DS3231M RTC with\na CR2032, LSM6DSO 6-axis IMU, and\nan expansion header."
+		(exclude_from_sim no)
+		(at 323.85 142.24 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "232f8861-c861-5f20-995a-d4ef7a78f74f")
+	)
+	(sheet
+		(at 20.32 176.53)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c7712200-76ac-5c12-850c-b3e169340a90")
+		(property
+			"Sheetname"
+			"Relays, H-Bridge, Servos"
+			(at 20.32 175.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"actuators.kicad_sch"
+			(at 20.32 206.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "14")
+				)
+			)
+		)
+	)
+	(text
+		"Two SPDT relays on a DMOS driver,\na DRV8833 dual H-bridge, four servo\nports.  Each branch separately\nfused off the 5 V / 3 A rail."
+		(exclude_from_sim no)
+		(at 22.86 185.42 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "6e1ba1ed-ef03-5a86-be03-a3227859d3ca")
+	)
+	(sheet
+		(at 120.65 176.53)
+		(size 74.93 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ec2d30a3-9561-50cc-a0d0-3ac4d3941aba")
+		(property
+			"Sheetname"
+			"External I/O"
+			(at 120.65 175.8184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property
+			"Sheetfile"
+			"extio.kicad_sch"
+			(at 120.65 206.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project
+				""
+				(path
+					"/8d554a3c-633b-57e6-93cf-0588c8f3eae6"
+					(page "15")
+				)
+			)
+		)
+	)
+	(text
+		"TSOP38238 IR receiver, two\nquadrature encoder ports with\nfiltering, an HC-SR04 rangefinder\nport, and a general sensor port."
+		(exclude_from_sim no)
+		(at 123.19 185.42 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 110 110 110 1)
+			)
+			(justify left)
+		)
+		(uuid "392008b2-72cf-5248-89c4-114b70499b71")
+	)
+	(text
+		"HOW THIS BOARD IS MEANT TO BE USED\n\nNothing is hard wired to a port pin.  Every peripheral terminates in a named signal, every\nsignal appears on a jumper header opposite a port pin, and the connection is a 0.1 in shunt -\nthe same part that sets a jumper on a PC motherboard.  Put a shunt on and the link exists;\npull it and the port pin is free and the signal is on an exposed pin for a patch wire.\n\nAn AT89S52 has 32 I/O pins and this board has about sixty signals that want one.  That is not\nan oversight.  Choosing which twenty of them to connect for today's lab is the exercise, and\nthe board makes that choice visible: you can read what it is wired to do by looking at it.\n\nThe only permanent connections are the ones programming needs - P1.5/P1.6/P1.7 and RST to\nthe on-board programmer - and even those have an isolation jumper."
+		(exclude_from_sim no)
+		(at 20.32 228.6 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 70 70 70 1)
+			)
+			(justify left)
+		)
+		(uuid "ef1d79a2-337b-573c-b99c-4063ac1d57f0")
+	)
+	(text
+		"POWER, IN ONE PARAGRAPH\n\nPlug a USB-C phone charger into J4 and the\nboard asks it for 9-15 V at 2 A, bucks that to\n5 V at 3 A, and runs the motors, servos and\nrelays from it.  Plug a laptop into J7 and the\nlogic and the programmer run from 500 mA of\nUSB while the actuator rail stays dead - which\nis the correct behaviour, not a fault.  Plug in\nboth and you can program the board with one\nhand while it drives something with the other."
+		(exclude_from_sim no)
+		(at 254 228.6 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 70 70 70 1)
+			)
+			(justify left)
+		)
+		(uuid "ad15f5b2-ae01-5a58-8396-e80c9f0ea692")
+	)
+	(sheet_instances
+		(path
+			"/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

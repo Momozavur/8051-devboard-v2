@@ -1,0 +1,179 @@
+# BOM notes — Rev B
+
+`build/bom.csv` is generated, never edited by hand:
+
+```
+kicad-cli sch export bom \
+  --fields "Reference,Value,Footprint,MPN,Manufacturer,DigiKey,LCSC,PartDesc,Datasheet,Order" \
+  --labels "Refs,Value,Footprint,MPN,Manufacturer,DigiKey PN,LCSC,Description,Datasheet,Order link" \
+  --group-by "Value,MPN" -o build/bom.csv 8051_DevBoard_V2.kicad_sch
+```
+
+143 line items, 327 placed parts. Every line has an MPN and an order link,
+and every line but the four LCSC-only ones below (Y1, Y2, F12/F13) a DigiKey
+part number; the fields live in the part table at the bottom of
+`gen/common.py`, so a substitution is one edit and a rebuild.
+
+`gen/fab.sh` writes the two BOMs a build actually uses into `build/fab/assembly/`:
+the full one above, and a JLCPCB one (Comment, Designator, Footprint, LCSC
+Part #). On the JLCPCB one, 89 of the 143 lines have no LCSC code - all of
+them through-hole parts, which this board hand-fits by design - and only the
+54 surface-mount lines are for the pick-and-place. The DIP-40 socket for U1
+is named in U1's `Socket` field, not as a BOM line of its own, so add it to
+the order by hand.
+
+## LCSC
+
+Every surface-mount line also carries an `LCSC` field, so the board can be
+ordered as a JLCPCB assembly job without a hand-matching pass. All 54 of them
+were checked against a live LCSC stock listing on 2026-12-08: the order code
+resolves to that exact manufacturer part number, from that manufacturer, with
+stock on hand. Nothing in the SMD BOM is a guess, and nothing is a "closest
+match".
+
+Where the part that was already in the design had no LCSC stock, it was
+replaced rather than left to be substituted at the factory:
+
+| Ref | Was | Is | LCSC | Why |
+|---|---|---|---|---|
+| R122 | 243 k | **240 k** | C137564 | 243 k: 13 in stock. fsw moves 400 -> 405 kHz. |
+| R123 / R124 | 53.6 k / 10.2 k | **52.3 k / 10 k** | C273887 / C84376 | 10 and 3 in stock. Vout 5.004 -> 4.984 V. |
+| R125 | 8.45 k | **8.2 k** | C114545 | Zero in stock. Loop crossover 20.8 -> 19.9 kHz. |
+| C4, C5, C20, C21 | KEMET C0805C330J5GAC7210 | **Yageo CC0805JRNPO9BN330** | C107115 | Zero in stock; 918 k of the Yageo. Same 33 pF C0G 0805. C20/C21 were separately getting the 22 pF part number, off a value-to-part table that mapped `33pF` to the 22 pF entry; they are 33 pF in both places now. |
+| C121 | Samsung CL21B822KBCNNNC | **Yageo CC0805JRX7R9BB822** | C309490 | Not listed at LCSC at all. |
+| L1 | Coilcraft XAL7030-103MEC | **Coilcraft XAL6060-103MEC** | C5329540 | Zero in stock. Smaller, 27 mohm instead of 34, Isat 7.6 A - see docs/BUCK_DESIGN.md. |
+| U5, U30 | Toshiba TBD62083AFG,EL | **TBD62083AFWG,EL** | C165895 | Zero in stock. Same die, same pinout, the 300-mil SOIC body our footprint already was. |
+| F1, F10, F11 | Littelfuse 1812L110/16MR | **1812L110/33MR** | C142747 | The 16 V part is not at LCSC; the 33 V one is, 28 k of it. |
+| F12, F13 | Littelfuse 1812L200/16MR | **LUTE 1812L200/33GR** | C18198343 | LCSC lists no Littelfuse 2 A 1812L in any voltage. Same trip table, same body. DigiKey side: 1812L200/33MR. |
+| TH1 | NTCS0805E3103FMT | **NTCS0805E3103FHT** | C3195213 | 21 in stock against 7 316. Same 10 k / B25/85 3984 K curve, tighter B tolerance. |
+| Y1 | ECS-110.5-20-5PX-TR | **YXC X49SM110592MSD2SC** | C2245 | No 11.0592 MHz part from ECS, Abracon or CTS is stocked at LCSC above single digits. |
+| Y2 | ECS-160-20-5PX-TR | **YXC X49SM16MSD2SC** | C12676 | Four in stock. Same family as Y1, so one reflow profile. |
+
+Three parts are LCSC-only (no dual source): Y1, Y2 and F12/F13. Their
+`PartDesc` names the DigiKey equivalent and their `Order` link points at it,
+so a DigiKey-only build still works - it just does not use the same MPN.
+
+Two substitutions were brand corrections rather than stock ones. `SMAJ5.0A`
+and `AP2112K-3.3TRG1` both have well-stocked clone listings at LCSC under the
+same part number; the codes in the BOM are the genuine Littelfuse (C83329)
+and Diodes Incorporated (C51118) ones.
+
+Three parts are real but thin at LCSC. All three are deep at DigiKey, so for
+anything other than a large assembly run order them there:
+
+| Ref | Part | LCSC stock |
+|---|---|---|
+| U4 | ATMEGA32U4-AU | 104 |
+| U10 | CYPD3177-24LQXQ | 463 |
+| U23 | MCP4922-E/SL | 341 |
+
+MH1-6 (mounting holes) and TP1-4 (test points) are `exclude_from_bom` and are
+the only components in the netlist that do not appear on the BOM. That is the
+intended difference: 337 netlist components - 10 = 327.
+
+## Parts that are surface-mount only because a through-hole one was wrong
+
+| Ref | Was | Is | Why |
+|---|---|---|---|
+| Y1 | CTS ATS111, HC-49/US through hole | X49SM110592MSD2SC, HC-49S SMD | Same 20 pF load, same industry-standard HC-49/US land, 4.3 mm tall instead of 13. C4/C5 stay 33 pF. |
+| Y2 | ECS-160-20-4X, HC-49/USX through hole | X49SM16MSD2SC, HC-49S SMD | As above. |
+| C4, C5, C20, C21 | KEMET C315C330J1G5TA, 33 pF radial | Yageo CC0805JRNPO9BN330 | These were already drawn on an 0805 land, so the radial MPN was simply wrong. |
+| RN1, RN3 (was RN1) | Bourns 4609X-101-103LF, bussed SIP-9 | 2 x Bourns CAY16-103J4LF | No bussed resistor array is stocked in volume in an SMD package. Four isolated 10k elements per package, two packages per byte, and the common +5V end is a track instead of a pin. |
+| RN2, RN4 (was RN2) | as above | as above | as above |
+
+The two crystals are the one place on this board where the layout is the
+design. Both now sit directly on their oscillator pins - 9.3/9.6 mm to U1
+pins 18 and 19, 6 mm from there to C4/C5; 6.6 mm to U4 pins 16 and 17 - where
+Y1 used to be 55 mm away from the AT89S52 with its load capacitors somewhere
+else again.
+
+## Part numbers that did not match their land pattern
+
+Found while checking the SMD lines against LCSC and fixed in the same pass.
+Each of these would have produced a board that could not be built from its
+own BOM.
+
+| Ref | Was | Is | What was wrong |
+|---|---|---|---|
+| C3, C22, C28 | Murata RDER71H105K2M1H03A | Samsung CL21B105KBFNNNE | A 5 mm radial through-hole 1 uF on an 0805 land. The 0805 part was already in the table under another key; the three callers now use it. |
+| Q7 | 2N3904 | BC817-40,215 | The symbol is `Transistor_BJT:BC817` and the footprint SOT-23, but a second `part("NPN", ...)` later in the file silently overwrote the Nexperia entry with a TO-92 2N3904. The duplicate is gone. |
+| RV1 | Bourns PTV09A-4225F-B103 | Bourns 3296W-1-103LF | A 9 mm panel pot on a 3/8 in square trimmer land. RV1 is LCD contrast - set once with a screwdriver - so it becomes the trimmer the footprint already was. |
+| RV2 | Bourns PTV09A-4225F-B103 | Bourns 3296W-1-103LF | RV2 is now the same 3296W 25-turn trimmer as RV1, not a 9 mm panel knob: one part number, one footprint and one screwdriver for both adjusters, and 25 turns park the ADC demo input on a precise voltage far more easily than a single-turn knob. |
+| C2, C19, C140 | 25YXJ100M5X11 on `CP_Radial_D6.3mm_P2.50mm`, and C140 forced to `CP_Radial_D8.0mm_P3.50mm` | same part on `CP_Radial_D5.0mm_P2.00mm` | The can is 5 mm on 2 mm leads. |
+| C120, C145 | 25YXJ470M8X11.5 on `CP_Radial_D10.0mm_P5.00mm` | same part on `CP_Radial_D8.0mm_P3.50mm` | The can is 8 mm on 3.5 mm leads. C107/C110 keep the 10 mm land, which is right for their 50YXJ100M10X12.5. |
+
+## Supply risk
+
+Check these three before ordering a kit; everything else on the board is a
+jellybean with multiple sources.
+
+| Ref | Part | Risk | If it is gone |
+|---|---|---|---|
+| U10 | CYPD3177-24LQXQ | single source (Infineon), has been on allocation | The board still works from the barrel jack and from USB_5V. Depopulate U10, R103-R108, and fit R113; the PD inlet J4 becomes dead copper. |
+| K1, K2 | Omron G5LE-14 DC5 | long lead times on the DC5 coil variant | Any G5LE-1 with a 5 V coil drops in. Do not substitute a 12 V coil: RLY_V is 5 V. |
+| U22 | LSM6DSOTR | ST MEMS parts have gone to 16+ week lead times before | Pin-for-pin compatible with LSM6DSL and LSM6DSM (ST AN5192). The footprint and the symbol take all three; only the WHO_AM_I value changes. |
+
+Second-source notes that are already in the design:
+
+* U20 LM75BD,118 — the LM75B is made by NXP, TI and ON in the same SO-8; any
+  of them answers at 0x48.
+* U30 TBD62083AFWG — deliberately *not* a ULN2803. The ULN2803 needs about
+  1 mA of base current and an 8051 port pin sourcing through its weak internal
+  pull-up cannot supply that. The DMOS TBD62083 has the same pinout and draws
+  nothing. If you substitute, keep the DMOS part.
+* U11 TPS54340DDA — the DDA (SO PowerPAD-8) package. The TPS54340B is the same
+  silicon with tighter specs and also fits.
+
+## Intentional ERC warnings
+
+`kicad-cli sch erc` reports two categories. Both are expected.
+
+**569 x `lib_symbol_issues`** — an environment artifact, not a design problem.
+The CLI does not resolve KiCad 10's consolidated `sym-lib-table`, so it cannot
+compare the cached symbols against the libraries and flags every one of them.
+The same report appears for the V1 project. Opening the schematic in the GUI
+shows no symbol issues.
+
+**3 x `pin_to_pin`: "Pins of type Bidirectional and Power output are
+connected"** — all three are a bidirectional pin tied to GND, which carries a
+PWR_FLAG (`Power output`). All three are correct design:
+
+| Symbol | Pin | Why it is on GND |
+|---|---|---|
+| U22 LSM6DSO | 1, SDO/SA0 | address strap. Low = 0x6A. Lift it to +3V3 for 0x6B and a second IMU can live on J30. |
+| U31 DRV8833 | 3, AISEN | "If current control is not needed, the xISEN pins should be connected directly to ground" - datasheet 8.3.3. |
+| U31 DRV8833 | 6, BISEN | same |
+
+They are left visible rather than hidden behind ERC exclusions: a reader
+should see that those pins are grounded on purpose.
+
+## Checks that must pass before a release
+
+| Command | Expected |
+|---|---|
+| `python3 gen/schcheck.py` | `--- total 0` |
+| `python3 gen/collide.py` | `--- collisions: 0` |
+| `python3 gen/tbcheck.py` | `--- title-block intrusions: 0` |
+| `build/venv/bin/python gen/cosmetic.py build/venv/bin/python` | `--- 0` |
+| `python3 gen/netcheck.py 8051_DevBoard_V2.kicad_sch` | no single-node net that is not an explicit `unconnected-` |
+| `kicad-cli sch erc` | only the two categories above |
+| `python3 gen/fieldaudit.py` | only MH1-6 and TP1-4 without purchase fields |
+| `python3 gen/fpaudit.py` | every footprint resolves; the one `MODEL FILE MISSING` is `Fuse_1812_4532Metric` (F1, F10-F13), for which KiCad ships no model |
+| `<kicad-python> gen/mkpcb.py` | `placement clean: no overlaps, nothing off-board, all pads netted`, and `0 with nowhere to go` is not required but every failure must be a pad whose net is already stitched elsewhere on the same part |
+| `<kicad-python> gen/silkcheck.py` | `--- silk overlaps: 0` |
+| `kicad-cli pcb drc` on the unrouted board | only the five intentional bus-pair courtyard overlaps |
+| `<kicad-python> gen/route.py` | no `clearance`, `shorting_items` or `track_dangling` added; unrouted count falls |
+| `<kicad-python> gen/fixup.py cut` | idempotent: a second run in a row removes nothing and leaves `Found 0 unconnected items` |
+| `<kicad-python> gen/fixup.py` | `0 left for the router`, and `kicad-cli pcb drc` then reports only the five intentional bus-pair courtyard overlaps |
+| `<kicad-python> gen/silkpatch.py` | idempotent: a second run reports `0 servo pin names raised` and leaves DRC unchanged |
+| `<kicad-python> gen/paritypatch.py` | idempotent: a second run reports `footprint ids completed: 0   fields added: 0` |
+| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 54 BOM lines, 204 placements`, `digikey hand-fit list 24 lines (123 through-hole parts + 1 socket)`, no `!!` lines |
+| `<kicad-python> gen/fidpatch.py` | idempotent: a second run reports `0 added, 0 moved, 3 already in place`; FID1-3 are board-only, so the BOM stays at 143 lines / 327 parts and the position file at 327 rows |
+| `kicad-cli pcb drc --refill-zones --schematic-parity` | 5 x `courtyards_overlap` (the bus pairs); 12 x `lib_footprint_mismatch` (JP40-JP49, whose own silk the generator replaces with one box per pair, and U11/U31, whose thermal-via drills it opens to 0.3 mm); 4 x `net_conflict` on LCD1 (pins A1/A2/K1/K2 are no-connects on the symbol and have no pad - the backlight is pins 15/16); `0 unconnected items` |
+| `<kicad-python> gen/pcbreport.py` | `unrouted  0 connection(s)` |
+| `gen/fab.sh` | every file in the listing at the end is present and non-trivial; the JLCPCB position file has 327 rows, all `T` |
+
+The board carries the same purchase fields as the schematic: `copy_fields()` in
+`gen/mkpcb.py` writes MPN, Manufacturer, DigiKey, LCSC, PartDesc, Datasheet and
+Order into each footprint as hidden F.Fab fields (1958 fields over 327 parts),
+so a position file or a board-side BOM is self-contained.
