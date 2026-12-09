@@ -57,14 +57,56 @@ them through-hole parts, which this board hand-fits by design - and only the
 is named in U1's `Socket` field, not as a BOM line of its own, so add it to
 the order by hand.
 
+## JLCPCB Basic vs Extended
+
+JLCPCB charges a loading fee for every Extended-library line, and the first
+quote (2026-12-09) had 49 of the 54 assembled lines Extended. Every line was
+checked against JLCPCB's parts search (`gen/jlcquery.py status <bom>` prints
+library type, stock and price per line; `gen/jlcquery.py search "<kw>" base`
+looks for a Basic part). Where a Basic part has the same value, package and
+pinout the LCSC code was moved to it; the MPN/DigiKey fields still name the
+original part, and `PartDesc` ends with "LCSC fits <part> (JLCPCB Basic)".
+`gen/jlcfix.py` holds the list. Now 25 lines are Basic.
+
+| Lines | DigiKey-side part | JLCPCB fits (Basic) | Check |
+|---|---|---|---|
+| 0805 resistors, 13 values | Yageo RC0805FR-07 1 % | UNI-ROYAL 0805W8F 1 % 125 mW | same value and tolerance |
+| R110 | 49.9 k | 51 k (Basic; 49.9 k is not) | CYPD3177 FLIP pull-up, "about 50 k" per datasheet |
+| C 100 nF x24 | Samsung CL21B104KBCNNNC | Yageo CC0805KRX7R9BB104 | 50 V X7R 10 % |
+| C 10 nF x5 | Samsung CL21B103KBCNNNC | Samsung CL21B103KBANNNC | same part, A-suffix listing |
+| C143 2.2 uF | Samsung CL21A225KAFNNNE 25 V | Samsung CL21A225KBQNNNE 50 V | higher voltage, same X5R 0805 |
+| RN1-RN4 | Bourns CAY16-103J4LF 1 % | UNI-ROYAL 4D03WGJ0103T5E 5 % | pull-ups, tolerance irrelevant |
+| Q2-Q6 PNP | BC807-40 | Changjiang SS8550 | SOT-23 B-E-C, 25 V 1.5 A, hFE 200-350 |
+| Q7 NPN | BC817-40 | Changjiang SS8050 | SOT-23 B-E-C |
+| Q20, Q21 | BSS138 | Changjiang 2N7002 | SOT-23 G-S-D, Vgs(th) max 2.5 V, 3.3 V gate drive |
+
+Left Extended on purpose: R120/R121 (UVLO 294 k / 57.6 k), R122 (RT 240 k),
+R123 (52.3 k feedback) - JLCPCB has no Basic 0805 in those values and the
+buck design depends on them; C4/C5/C20/C21 33 pF (Basic only in 0603);
+C121 8.2 nF (Basic only in 0603); C101/C111-C113 10 uF 50 V 1210 (the Basic
+10 uF 50 V is a 1206 X5R that loses too much to DC bias); Q1 DMP3098L (the
+Basic AO3401A is rated +/-12 V gate-source, the input can be 24 V); the
+fuses, TVS, Schottky, inductor, LDO, NTC, crystals and every IC.
+
+Two parts changed for stock rather than fee:
+
+* J4, J7: the GCT USB4105-GF-A listing (C3020560) showed no JLCPCB stock.
+  HCTL HC-TYPE-C-16P-01A (C2894897) is the same 16-pin hybrid land pattern -
+  KiCad ships both footprints, pads within 0.07 mm, identical shell slots -
+  so the board is unchanged and the GCT part stays the DigiKey-side part.
+  XKB U262-161N-4BVC11 (C319148) fits the same pattern if HCTL runs out.
+* U22 LSM6DSOTR is a JLCPCB "Standard only" part. So is every other LGA IMU
+  in their catalogue (LSM6DSL/DSM/DSR/DS3TR-C, BMI160/270, ICM-42670, QMI8658,
+  MPU-6500), so there is no Economic-eligible substitute. Untick U22 for an
+  Economic order and fit it later, or take Standard assembly.
+
 ## LCSC
 
 Every surface-mount line also carries an `LCSC` field, so the board can be
 ordered as a JLCPCB assembly job without a hand-matching pass. All 54 of them
-were checked against a live LCSC stock listing on 2026-12-08: the order code
-resolves to that exact manufacturer part number, from that manufacturer, with
-stock on hand. Nothing in the SMD BOM is a guess, and nothing is a "closest
-match".
+were checked against a live LCSC stock listing on 2026-12-08 and against
+JLCPCB's own parts search on 2026-12-09: the order code resolves to the part
+named in `PartDesc`, from that manufacturer, with stock on hand.
 
 Where the part that was already in the design had no LCSC stock, it was
 replaced rather than left to be substituted at the factory:

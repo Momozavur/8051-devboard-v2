@@ -4258,7 +4258,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 226.06 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4284,7 +4284,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 226.06 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6230,7 +6230,7 @@
 		)
 		(property
 			"PartDesc"
-			"10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte"
+			"10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)"
 			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6256,7 +6256,7 @@
 		)
 		(property
 			"LCSC"
-			"C784821"
+			"C29718"
 			(at 241.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6510,7 +6510,7 @@
 		)
 		(property
 			"PartDesc"
-			"10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte"
+			"10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)"
 			(at 256.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6536,7 +6536,7 @@
 		)
 		(property
 			"LCSC"
-			"C784821"
+			"C29718"
 			(at 256.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7709,7 +7709,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 96.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7735,7 +7735,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 96.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8791,7 +8791,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 160.02 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -8817,7 +8817,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 160.02 220.98 0)
 			(hide yes)
 			(show_name no)

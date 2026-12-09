@@ -6066,7 +6066,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 97.79 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6092,7 +6092,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 97.79 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6248,7 +6248,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 106.68 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6274,7 +6274,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 106.68 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6430,7 +6430,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 115.57 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6456,7 +6456,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 115.57 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6612,7 +6612,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 124.46 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6638,7 +6638,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 124.46 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8306,7 +8306,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8332,7 +8332,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 45.72 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8830,7 +8830,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 71.12 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8856,7 +8856,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 71.12 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9102,7 +9102,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 88.9 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9128,7 +9128,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 88.9 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9646,7 +9646,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 124.46 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9672,7 +9672,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 124.46 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -10373,7 +10373,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 266.7 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -10399,7 +10399,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 266.7 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -10555,7 +10555,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 266.7 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -10581,7 +10581,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 266.7 121.92 90)
 			(hide yes)
 			(show_name no)
@@ -10737,7 +10737,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 266.7 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -10763,7 +10763,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 266.7 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -10919,7 +10919,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 266.7 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -10945,7 +10945,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 266.7 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -11922,7 +11922,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 264.16 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -11948,7 +11948,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 264.16 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -12104,7 +12104,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 264.16 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -12130,7 +12130,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 264.16 198.12 90)
 			(hide yes)
 			(show_name no)
@@ -12568,7 +12568,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 60.96 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -12594,7 +12594,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 60.96 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -12855,7 +12855,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 73.66 254 90)
 			(hide yes)
 			(show_name no)
@@ -12881,7 +12881,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 73.66 254 90)
 			(hide yes)
 			(show_name no)
@@ -13027,7 +13027,7 @@
 		)
 		(property
 			"PartDesc"
-			"PNP 45V 500mA, SOT-23 - digit driver / reset inverter"
+			"PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)"
 			(at 86.36 254 0)
 			(hide yes)
 			(show_name no)
@@ -13053,7 +13053,7 @@
 		)
 		(property
 			"LCSC"
-			"C57316"
+			"C8542"
 			(at 86.36 254 0)
 			(hide yes)
 			(show_name no)
@@ -13299,7 +13299,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 101.6 264.16 90)
 			(hide yes)
 			(show_name no)
@@ -13325,7 +13325,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 101.6 264.16 90)
 			(hide yes)
 			(show_name no)
@@ -13535,7 +13535,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 347.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13561,7 +13561,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 347.98 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13965,7 +13965,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 365.76 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13991,7 +13991,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 365.76 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14395,7 +14395,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 383.54 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14421,7 +14421,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 383.54 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14853,7 +14853,7 @@
 		)
 		(property
 			"PartDesc"
-			"USB Type-C receptacle, USB2.0, SMT + THT shield legs"
+			"USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern"
 			(at 287.02 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -14879,7 +14879,7 @@
 		)
 		(property
 			"LCSC"
-			"C3020560"
+			"C2894897"
 			(at 287.02 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -15384,7 +15384,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)"
 			(at 350.52 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -15410,7 +15410,7 @@
 		)
 		(property
 			"LCSC"
-			"C84375"
+			"C27834"
 			(at 350.52 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -15654,7 +15654,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)"
 			(at 368.3 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -15680,7 +15680,7 @@
 		)
 		(property
 			"LCSC"
-			"C84375"
+			"C27834"
 			(at 368.3 59.69 0)
 			(hide yes)
 			(show_name no)

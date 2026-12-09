@@ -127,11 +127,11 @@ def build(lib):
 
     # FLIP: open drain.  Datasheet: a 50k pull-up sets the UFP VDO
     # data-capability bit to 0.  This port carries no data, so say so.
-    r110 = res_s(sh, "R110", "49.9k", (241.30, 101.60), rot=90)
+    r110 = res_s(sh, "R110", "51k", (241.30, 101.60), rot=90)
     sh.wire(u10.pin("10"), r110.pin("1"))
     sh.wire(r110.pin("2"), (269.24, 101.60))
     rail(sh, "VDDD", (269.24, 101.60), "U", length=6.35)
-    note(sh, "49.9k, not 4.7k:\nthis port is not\ndata capable.",
+    note(sh, "51k, not 4.7k:\nthis port is not\ndata capable.",
          (148.34, 99.06), size=1.3)
 
     # FAULT: driven HIGH when the contract cannot be met.  LED plus a tap.

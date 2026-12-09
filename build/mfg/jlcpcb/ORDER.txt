@@ -15,6 +15,13 @@ ASSEMBLY (top side only, SMD only)
   8051_DevBoard_V2-cpl-jlcpcb.csv   Designator / Mid X / Mid Y / Layer / Rotation
   Coordinates are in mm from the board's bottom-left corner.
   Every through-hole part is left for hand assembly and is in the DigiKey list.
+  Library type: 25 of the 54 lines are Basic (no loading fee); the rest are
+  Extended because JLCPCB has no Basic part in that value/package (crystals,
+  fuses, 33 pF, 8.2 nF, 10 uF/50 V 1210, the buck divider resistors) or
+  because it is an IC.
+  U22 (LSM6DSOTR) is a "Standard only" part - every LGA IMU at JLCPCB is.
+  For Economic assembly untick U22 and leave it unfitted (or fit it later
+  with hot air); for Standard assembly it can stay in.
   Check the rotation of polarised parts (diodes, ICs, the USB-C and crystal
   footprints) in the placement preview before confirming - KiCad's zero
   rotation and LCSC's do not always agree.

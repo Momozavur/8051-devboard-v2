@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "8051_DevBoard_V2/8051_DevBoard_V2.kicad_sch")
-		(date "2026-12-09T18:12:43")
+		(date "2026-12-09T18:30:27")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -829,11 +829,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -861,7 +861,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -869,7 +869,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -1009,11 +1009,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1041,7 +1041,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -1049,7 +1049,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -1099,11 +1099,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -1131,7 +1131,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -1139,7 +1139,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -1537,11 +1537,11 @@
 				(field
 					(name "DigiKey") "2073-USB4105-GF-ACT-ND")
 				(field
-					(name "PartDesc") "USB Type-C receptacle, second position: PD power inlet")
+					(name "PartDesc") "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=2073-USB4105-GF-ACT-ND")
 				(field
-					(name "LCSC") "C3020560")
+					(name "LCSC") "C2894897")
 				(field
 					(name "Role") "PD POWER IN - no data")
 				(field
@@ -1571,7 +1571,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "USB Type-C receptacle, second position: PD power inlet")
+				(value "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
 			)
 			(property
 				(name "Order")
@@ -1579,7 +1579,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C3020560")
+				(value "C2894897")
 			)
 			(property
 				(name "Role")
@@ -2409,11 +2409,11 @@
 				(field
 					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L")
 				(field
-					(name "LCSC") "C84375")
+					(name "LCSC") "C27834")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2441,7 +2441,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2449,7 +2449,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84375")
+				(value "C27834")
 			)
 			(property
 				(name "Sheetname")
@@ -2499,11 +2499,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2531,7 +2531,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2539,7 +2539,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -2589,11 +2589,11 @@
 				(field
 					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L")
 				(field
-					(name "LCSC") "C84375")
+					(name "LCSC") "C27834")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2621,7 +2621,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2629,7 +2629,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84375")
+				(value "C27834")
 			)
 			(property
 				(name "Sheetname")
@@ -2679,11 +2679,11 @@
 				(field
 					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L")
 				(field
-					(name "LCSC") "C84375")
+					(name "LCSC") "C27834")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2711,7 +2711,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2719,7 +2719,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84375")
+				(value "C27834")
 			)
 			(property
 				(name "Sheetname")
@@ -2769,11 +2769,11 @@
 				(field
 					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L")
 				(field
-					(name "LCSC") "C84375")
+					(name "LCSC") "C27834")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2801,7 +2801,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2809,7 +2809,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84375")
+				(value "C27834")
 			)
 			(property
 				(name "Sheetname")
@@ -2859,11 +2859,11 @@
 				(field
 					(name "DigiKey") "311-2.40KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2401T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-072K4L")
 				(field
-					(name "LCSC") "C114521")
+					(name "LCSC") "C17526")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2891,7 +2891,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2401T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2899,7 +2899,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114521")
+				(value "C17526")
 			)
 			(property
 				(name "Sheetname")
@@ -2949,11 +2949,11 @@
 				(field
 					(name "DigiKey") "311-0.0CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F0000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-070RL")
 				(field
-					(name "LCSC") "C100045")
+					(name "LCSC") "C17477")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -2981,7 +2981,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F0000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -2989,7 +2989,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C100045")
+				(value "C17477")
 			)
 			(property
 				(name "Sheetname")
@@ -3039,11 +3039,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3071,7 +3071,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -3079,7 +3079,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -3118,22 +3118,22 @@
 		)
 		(comp
 			(ref "R110")
-			(value "49.9k")
+			(value "51k")
 			(footprint "Resistor_SMD:R_0805_2012Metric")
 			(datasheet "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf")
 			(fields
 				(field
-					(name "MPN") "RC0805FR-0749K9L")
+					(name "MPN") "RC0805FR-0751KL")
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
-					(name "DigiKey") "311-49.9KCRCT-ND")
+					(name "DigiKey") "311-51.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5102T5E (JLCPCB Basic)")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0749K9L")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0751KL")
 				(field
-					(name "LCSC") "C114540")
+					(name "LCSC") "C17737")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3149,7 +3149,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0805FR-0749K9L")
+				(value "RC0805FR-0751KL")
 			)
 			(property
 				(name "Manufacturer")
@@ -3157,19 +3157,19 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "311-49.9KCRCT-ND")
+				(value "311-51.0KCRCT-ND")
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5102T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=RC0805FR-0749K9L")
+				(value "https://www.digikey.com/en/products/result?keywords=RC0805FR-0751KL")
 			)
 			(property
 				(name "LCSC")
-				(value "C114540")
+				(value "C17737")
 			)
 			(property
 				(name "Sheetname")
@@ -3219,11 +3219,11 @@
 				(field
 					(name "DigiKey") "311-680CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07680RL")
 				(field
-					(name "LCSC") "C114549")
+					(name "LCSC") "C17798")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3251,7 +3251,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -3259,7 +3259,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114549")
+				(value "C17798")
 			)
 			(property
 				(name "Sheetname")
@@ -3309,11 +3309,11 @@
 				(field
 					(name "DigiKey") "311-100KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1003T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100KL")
 				(field
-					(name "LCSC") "C96346")
+					(name "LCSC") "C149504")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3341,7 +3341,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1003T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -3349,7 +3349,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C96346")
+				(value "C149504")
 			)
 			(property
 				(name "Sheetname")
@@ -3399,11 +3399,11 @@
 				(field
 					(name "DigiKey") "311-0.0CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F0000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-070RL")
 				(field
-					(name "LCSC") "C100045")
+					(name "LCSC") "C17477")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -3431,7 +3431,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F0000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -3439,7 +3439,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C100045")
+				(value "C17477")
 			)
 			(property
 				(name "Sheetname")
@@ -4002,11 +4002,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -4034,7 +4034,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -4042,7 +4042,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -4092,11 +4092,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -4124,7 +4124,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -4132,7 +4132,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -6232,11 +6232,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -6264,7 +6264,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -6272,7 +6272,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -6322,11 +6322,11 @@
 				(field
 					(name "DigiKey") "311-8.20KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F8201T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-078K2L")
 				(field
-					(name "LCSC") "C114545")
+					(name "LCSC") "C17828")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -6354,7 +6354,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F8201T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -6362,7 +6362,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114545")
+				(value "C17828")
 			)
 			(property
 				(name "Sheetname")
@@ -6412,11 +6412,11 @@
 				(field
 					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-072K2L")
 				(field
-					(name "LCSC") "C114561")
+					(name "LCSC") "C17520")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -6444,7 +6444,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -6452,7 +6452,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114561")
+				(value "C17520")
 			)
 			(property
 				(name "Sheetname")
@@ -6502,11 +6502,11 @@
 				(field
 					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-072K2L")
 				(field
-					(name "LCSC") "C114561")
+					(name "LCSC") "C17520")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -6534,7 +6534,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -6542,7 +6542,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114561")
+				(value "C17520")
 			)
 			(property
 				(name "Sheetname")
@@ -6592,11 +6592,11 @@
 				(field
 					(name "DigiKey") "311-100KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1003T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100KL")
 				(field
-					(name "LCSC") "C96346")
+					(name "LCSC") "C149504")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -6624,7 +6624,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1003T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -6632,7 +6632,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C96346")
+				(value "C149504")
 			)
 			(property
 				(name "Sheetname")
@@ -6682,11 +6682,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -6714,7 +6714,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -6722,7 +6722,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -7198,11 +7198,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7230,7 +7230,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -7238,7 +7238,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -7288,11 +7288,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7320,7 +7320,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -7328,7 +7328,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -7378,11 +7378,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7410,7 +7410,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -7418,7 +7418,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -7468,11 +7468,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7500,7 +7500,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -7508,7 +7508,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -7914,11 +7914,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -7946,7 +7946,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -7954,7 +7954,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -8346,11 +8346,11 @@
 				(field
 					(name "DigiKey") "2073-USB4105-GF-ACT-ND")
 				(field
-					(name "PartDesc") "USB Type-C receptacle, USB2.0, SMT + THT shield legs")
+					(name "PartDesc") "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=2073-USB4105-GF-ACT-ND")
 				(field
-					(name "LCSC") "C3020560")
+					(name "LCSC") "C2894897")
 				(field
 					(name "Role") "DATA + 5V LOGIC")
 				(field
@@ -8380,7 +8380,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "USB Type-C receptacle, USB2.0, SMT + THT shield legs")
+				(value "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
 			)
 			(property
 				(name "Order")
@@ -8388,7 +8388,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C3020560")
+				(value "C2894897")
 			)
 			(property
 				(name "Role")
@@ -8871,11 +8871,11 @@
 				(field
 					(name "DigiKey") "1727-2917-1-ND")
 				(field
-					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
-					(name "LCSC") "C57316")
+					(name "LCSC") "C8542")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -8903,7 +8903,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -8911,7 +8911,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C57316")
+				(value "C8542")
 			)
 			(property
 				(name "Sheetname")
@@ -8964,11 +8964,11 @@
 				(field
 					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L")
 				(field
-					(name "LCSC") "C84375")
+					(name "LCSC") "C27834")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -8996,7 +8996,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9004,7 +9004,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84375")
+				(value "C27834")
 			)
 			(property
 				(name "Sheetname")
@@ -9054,11 +9054,11 @@
 				(field
 					(name "DigiKey") "311-5.10KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-075K1L")
 				(field
-					(name "LCSC") "C84375")
+					(name "LCSC") "C27834")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9086,7 +9086,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9094,7 +9094,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84375")
+				(value "C27834")
 			)
 			(property
 				(name "Sheetname")
@@ -9144,11 +9144,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9176,7 +9176,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9184,7 +9184,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -9234,11 +9234,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9266,7 +9266,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9274,7 +9274,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -9324,11 +9324,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9356,7 +9356,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9364,7 +9364,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9414,11 +9414,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9446,7 +9446,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9454,7 +9454,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9504,11 +9504,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9536,7 +9536,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9544,7 +9544,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9594,11 +9594,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9626,7 +9626,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9634,7 +9634,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9684,11 +9684,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9716,7 +9716,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9724,7 +9724,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9774,11 +9774,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9806,7 +9806,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9814,7 +9814,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9864,11 +9864,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9896,7 +9896,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9904,7 +9904,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -9954,11 +9954,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -9986,7 +9986,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -9994,7 +9994,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -10044,11 +10044,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -10076,7 +10076,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -10084,7 +10084,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -10134,11 +10134,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -10166,7 +10166,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -10174,7 +10174,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -10224,11 +10224,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -10256,7 +10256,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -10264,7 +10264,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -10314,11 +10314,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -10346,7 +10346,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -10354,7 +10354,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -10404,11 +10404,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -10436,7 +10436,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -10444,7 +10444,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -10881,11 +10881,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -10913,7 +10913,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -10921,7 +10921,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -11903,11 +11903,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -11935,7 +11935,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -11943,7 +11943,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -11993,11 +11993,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -12025,7 +12025,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -12033,7 +12033,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -12083,11 +12083,11 @@
 				(field
 					(name "DigiKey") "CAY16-103J4LFCT-ND")
 				(field
-					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=CAY16-103J4LFCT-ND")
 				(field
-					(name "LCSC") "C784821")
+					(name "LCSC") "C29718")
 				(field
 					(name "Footprint") "Resistor_SMD:R_Array_Convex_4x0603")
 				(field
@@ -12115,7 +12115,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -12123,7 +12123,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C784821")
+				(value "C29718")
 			)
 			(property
 				(name "Sheetname")
@@ -12191,11 +12191,11 @@
 				(field
 					(name "DigiKey") "CAY16-103J4LFCT-ND")
 				(field
-					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=CAY16-103J4LFCT-ND")
 				(field
-					(name "LCSC") "C784821")
+					(name "LCSC") "C29718")
 				(field
 					(name "Footprint") "Resistor_SMD:R_Array_Convex_4x0603")
 				(field
@@ -12223,7 +12223,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -12231,7 +12231,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C784821")
+				(value "C29718")
 			)
 			(property
 				(name "Sheetname")
@@ -14750,11 +14750,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -14782,7 +14782,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -14790,7 +14790,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -15725,11 +15725,11 @@
 				(field
 					(name "DigiKey") "1727-2917-1-ND")
 				(field
-					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
-					(name "LCSC") "C57316")
+					(name "LCSC") "C8542")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -15757,7 +15757,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -15765,7 +15765,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C57316")
+				(value "C8542")
 			)
 			(property
 				(name "Sheetname")
@@ -15818,11 +15818,11 @@
 				(field
 					(name "DigiKey") "1727-2917-1-ND")
 				(field
-					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
-					(name "LCSC") "C57316")
+					(name "LCSC") "C8542")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -15850,7 +15850,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -15858,7 +15858,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C57316")
+				(value "C8542")
 			)
 			(property
 				(name "Sheetname")
@@ -15911,11 +15911,11 @@
 				(field
 					(name "DigiKey") "1727-2917-1-ND")
 				(field
-					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
-					(name "LCSC") "C57316")
+					(name "LCSC") "C8542")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -15943,7 +15943,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -15951,7 +15951,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C57316")
+				(value "C8542")
 			)
 			(property
 				(name "Sheetname")
@@ -16004,11 +16004,11 @@
 				(field
 					(name "DigiKey") "1727-2917-1-ND")
 				(field
-					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+					(name "PartDesc") "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2917-1-ND")
 				(field
-					(name "LCSC") "C57316")
+					(name "LCSC") "C8542")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -16036,7 +16036,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter")
+				(value "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16044,7 +16044,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C57316")
+				(value "C8542")
 			)
 			(property
 				(name "Sheetname")
@@ -16097,11 +16097,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16129,7 +16129,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16137,7 +16137,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16187,11 +16187,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16219,7 +16219,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16227,7 +16227,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16277,11 +16277,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16309,7 +16309,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16317,7 +16317,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16367,11 +16367,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16399,7 +16399,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16407,7 +16407,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16457,11 +16457,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16489,7 +16489,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16497,7 +16497,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16547,11 +16547,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16579,7 +16579,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16587,7 +16587,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16637,11 +16637,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16669,7 +16669,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16677,7 +16677,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16727,11 +16727,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16759,7 +16759,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16767,7 +16767,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16817,11 +16817,11 @@
 				(field
 					(name "DigiKey") "311-150CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07150RL")
 				(field
-					(name "LCSC") "C114523")
+					(name "LCSC") "C17471")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16849,7 +16849,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16857,7 +16857,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114523")
+				(value "C17471")
 			)
 			(property
 				(name "Sheetname")
@@ -16907,11 +16907,11 @@
 				(field
 					(name "DigiKey") "311-680CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07680RL")
 				(field
-					(name "LCSC") "C114549")
+					(name "LCSC") "C17798")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -16939,7 +16939,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -16947,7 +16947,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114549")
+				(value "C17798")
 			)
 			(property
 				(name "Sheetname")
@@ -16997,11 +16997,11 @@
 				(field
 					(name "DigiKey") "311-680CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07680RL")
 				(field
-					(name "LCSC") "C114549")
+					(name "LCSC") "C17798")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -17029,7 +17029,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -17037,7 +17037,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114549")
+				(value "C17798")
 			)
 			(property
 				(name "Sheetname")
@@ -17087,11 +17087,11 @@
 				(field
 					(name "DigiKey") "311-680CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07680RL")
 				(field
-					(name "LCSC") "C114549")
+					(name "LCSC") "C17798")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -17119,7 +17119,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -17127,7 +17127,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114549")
+				(value "C17798")
 			)
 			(property
 				(name "Sheetname")
@@ -17177,11 +17177,11 @@
 				(field
 					(name "DigiKey") "311-680CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07680RL")
 				(field
-					(name "LCSC") "C114549")
+					(name "LCSC") "C17798")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -17209,7 +17209,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -17217,7 +17217,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114549")
+				(value "C17798")
 			)
 			(property
 				(name "Sheetname")
@@ -17576,11 +17576,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -17608,7 +17608,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -17616,7 +17616,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -17666,11 +17666,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -17698,7 +17698,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -17706,7 +17706,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -18968,11 +18968,11 @@
 				(field
 					(name "DigiKey") "1727-2919-1-ND")
 				(field
-					(name "PartDesc") "NPN 45V 500mA, SOT-23 - buzzer driver")
+					(name "PartDesc") "NPN 45V 500mA, SOT-23 - buzzer driver - LCSC fits Changjiang SS8050 25V 1.5A (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1727-2919-1-ND")
 				(field
-					(name "LCSC") "C52801")
+					(name "LCSC") "C2150")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -19000,7 +19000,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "NPN 45V 500mA, SOT-23 - buzzer driver")
+				(value "NPN 45V 500mA, SOT-23 - buzzer driver - LCSC fits Changjiang SS8050 25V 1.5A (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19008,7 +19008,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C52801")
+				(value "C2150")
 			)
 			(property
 				(name "Sheetname")
@@ -19061,11 +19061,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19093,7 +19093,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19101,7 +19101,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19151,11 +19151,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19183,7 +19183,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19191,7 +19191,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19241,11 +19241,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19273,7 +19273,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19281,7 +19281,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19331,11 +19331,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19363,7 +19363,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19371,7 +19371,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19421,11 +19421,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19453,7 +19453,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19461,7 +19461,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19511,11 +19511,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19543,7 +19543,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19551,7 +19551,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19601,11 +19601,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19633,7 +19633,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19641,7 +19641,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19691,11 +19691,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19723,7 +19723,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19731,7 +19731,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19781,11 +19781,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19813,7 +19813,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19821,7 +19821,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -19871,11 +19871,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19903,7 +19903,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -19911,7 +19911,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -19961,11 +19961,11 @@
 				(field
 					(name "DigiKey") "311-100CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100RL")
 				(field
-					(name "LCSC") "C105577")
+					(name "LCSC") "C17408")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -19993,7 +19993,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20001,7 +20001,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105577")
+				(value "C17408")
 			)
 			(property
 				(name "Sheetname")
@@ -20051,11 +20051,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -20083,7 +20083,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20091,7 +20091,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -20141,11 +20141,11 @@
 				(field
 					(name "DigiKey") "311-100CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100RL")
 				(field
-					(name "LCSC") "C105577")
+					(name "LCSC") "C17408")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -20173,7 +20173,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20181,7 +20181,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105577")
+				(value "C17408")
 			)
 			(property
 				(name "Sheetname")
@@ -20231,11 +20231,11 @@
 				(field
 					(name "DigiKey") "CAY16-103J4LFCT-ND")
 				(field
-					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=CAY16-103J4LFCT-ND")
 				(field
-					(name "LCSC") "C784821")
+					(name "LCSC") "C29718")
 				(field
 					(name "Footprint") "Resistor_SMD:R_Array_Convex_4x0603")
 				(field
@@ -20263,7 +20263,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20271,7 +20271,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C784821")
+				(value "C29718")
 			)
 			(property
 				(name "Sheetname")
@@ -20339,11 +20339,11 @@
 				(field
 					(name "DigiKey") "CAY16-103J4LFCT-ND")
 				(field
-					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+					(name "PartDesc") "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=CAY16-103J4LFCT-ND")
 				(field
-					(name "LCSC") "C784821")
+					(name "LCSC") "C29718")
 				(field
 					(name "Footprint") "Resistor_SMD:R_Array_Convex_4x0603")
 				(field
@@ -20371,7 +20371,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte")
+				(value "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20379,7 +20379,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C784821")
+				(value "C29718")
 			)
 			(property
 				(name "Sheetname")
@@ -20835,11 +20835,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -20867,7 +20867,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20875,7 +20875,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -20925,11 +20925,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -20957,7 +20957,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -20965,7 +20965,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -21015,11 +21015,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -21047,7 +21047,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -21055,7 +21055,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -21105,11 +21105,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -21137,7 +21137,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -21145,7 +21145,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -21195,11 +21195,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -21227,7 +21227,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -21235,7 +21235,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -21285,11 +21285,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -21317,7 +21317,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -21325,7 +21325,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -21375,11 +21375,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -21407,7 +21407,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -21415,7 +21415,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -21465,11 +21465,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -21497,7 +21497,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -21505,7 +21505,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -22835,11 +22835,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -22867,7 +22867,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -22875,7 +22875,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -23015,11 +23015,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -23047,7 +23047,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -23055,7 +23055,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -23465,11 +23465,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -23497,7 +23497,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -23505,7 +23505,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -23774,11 +23774,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -23806,7 +23806,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -23814,7 +23814,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -23864,11 +23864,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -23896,7 +23896,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -23904,7 +23904,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -23954,11 +23954,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -23986,7 +23986,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -23994,7 +23994,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -24124,11 +24124,11 @@
 				(field
 					(name "DigiKey") "311-100CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100RL")
 				(field
-					(name "LCSC") "C105577")
+					(name "LCSC") "C17408")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -24156,7 +24156,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -24164,7 +24164,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105577")
+				(value "C17408")
 			)
 			(property
 				(name "Sheetname")
@@ -24214,11 +24214,11 @@
 				(field
 					(name "DigiKey") "311-100CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100RL")
 				(field
-					(name "LCSC") "C105577")
+					(name "LCSC") "C17408")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -24246,7 +24246,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -24254,7 +24254,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105577")
+				(value "C17408")
 			)
 			(property
 				(name "Sheetname")
@@ -24304,11 +24304,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -24336,7 +24336,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -24344,7 +24344,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -24394,11 +24394,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -24426,7 +24426,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -24434,7 +24434,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -24484,11 +24484,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -24516,7 +24516,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -24524,7 +24524,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -24574,11 +24574,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -24606,7 +24606,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -24614,7 +24614,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -25080,11 +25080,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -25112,7 +25112,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25120,7 +25120,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -25170,11 +25170,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -25202,7 +25202,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25210,7 +25210,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -25260,11 +25260,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -25292,7 +25292,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25300,7 +25300,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -25350,11 +25350,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -25382,7 +25382,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25390,7 +25390,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -25530,11 +25530,11 @@
 				(field
 					(name "DigiKey") "BSS138CT-ND")
 				(field
-					(name "PartDesc") "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch")
+					(name "PartDesc") "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=BSS138CT-ND")
 				(field
-					(name "LCSC") "C78284")
+					(name "LCSC") "C8545")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -25562,7 +25562,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch")
+				(value "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25570,7 +25570,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C78284")
+				(value "C8545")
 			)
 			(property
 				(name "Sheetname")
@@ -25623,11 +25623,11 @@
 				(field
 					(name "DigiKey") "BSS138CT-ND")
 				(field
-					(name "PartDesc") "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch")
+					(name "PartDesc") "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=BSS138CT-ND")
 				(field
-					(name "LCSC") "C78284")
+					(name "LCSC") "C8545")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
@@ -25655,7 +25655,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch")
+				(value "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25663,7 +25663,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C78284")
+				(value "C8545")
 			)
 			(property
 				(name "Sheetname")
@@ -25716,11 +25716,11 @@
 				(field
 					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-074K7L")
 				(field
-					(name "LCSC") "C60816")
+					(name "LCSC") "C17673")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -25748,7 +25748,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25756,7 +25756,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C60816")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -25806,11 +25806,11 @@
 				(field
 					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-074K7L")
 				(field
-					(name "LCSC") "C60816")
+					(name "LCSC") "C17673")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -25838,7 +25838,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25846,7 +25846,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C60816")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -25896,11 +25896,11 @@
 				(field
 					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-074K7L")
 				(field
-					(name "LCSC") "C60816")
+					(name "LCSC") "C17673")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -25928,7 +25928,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -25936,7 +25936,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C60816")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -25986,11 +25986,11 @@
 				(field
 					(name "DigiKey") "311-4.70KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-074K7L")
 				(field
-					(name "LCSC") "C60816")
+					(name "LCSC") "C17673")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -26018,7 +26018,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -26026,7 +26026,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C60816")
+				(value "C17673")
 			)
 			(property
 				(name "Sheetname")
@@ -26076,11 +26076,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -26108,7 +26108,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -26116,7 +26116,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -26166,11 +26166,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -26198,7 +26198,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -26206,7 +26206,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -26256,11 +26256,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -26288,7 +26288,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -26296,7 +26296,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -26562,7 +26562,7 @@
 				(field
 					(name "DigiKey") "497-18181-1-ND")
 				(field
-					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V")
+					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND")
 				(field
@@ -26594,7 +26594,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V")
+				(value "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly")
 			)
 			(property
 				(name "Order")
@@ -26862,11 +26862,11 @@
 				(field
 					(name "DigiKey") "1276-1003-1-ND")
 				(field
-					(name "PartDesc") "100nF 50V X7R 0805")
+					(name "PartDesc") "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1003-1-ND")
 				(field
-					(name "LCSC") "C1711")
+					(name "LCSC") "C49678")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -26894,7 +26894,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "100nF 50V X7R 0805")
+				(value "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -26902,7 +26902,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C1711")
+				(value "C49678")
 			)
 			(property
 				(name "Sheetname")
@@ -26952,11 +26952,11 @@
 				(field
 					(name "DigiKey") "1276-1763-1-ND")
 				(field
-					(name "PartDesc") "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified")
+					(name "PartDesc") "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified - LCSC fits Samsung CL21A225KBQNNNE 50V (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1763-1-ND")
 				(field
-					(name "LCSC") "C87994")
+					(name "LCSC") "C377773")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -26984,7 +26984,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified")
+				(value "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified - LCSC fits Samsung CL21A225KBQNNNE 50V (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -26992,7 +26992,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C87994")
+				(value "C377773")
 			)
 			(property
 				(name "Sheetname")
@@ -27042,11 +27042,11 @@
 				(field
 					(name "DigiKey") "1276-1078-1-ND")
 				(field
-					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
-					(name "LCSC") "C84715")
+					(name "LCSC") "C1710")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -27074,7 +27074,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -27082,7 +27082,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84715")
+				(value "C1710")
 			)
 			(property
 				(name "Sheetname")
@@ -28634,11 +28634,11 @@
 				(field
 					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-072K2L")
 				(field
-					(name "LCSC") "C114561")
+					(name "LCSC") "C17520")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -28666,7 +28666,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -28674,7 +28674,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114561")
+				(value "C17520")
 			)
 			(property
 				(name "Sheetname")
@@ -28724,11 +28724,11 @@
 				(field
 					(name "DigiKey") "311-2.20KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-072K2L")
 				(field
-					(name "LCSC") "C114561")
+					(name "LCSC") "C17520")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -28756,7 +28756,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -28764,7 +28764,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C114561")
+				(value "C17520")
 			)
 			(property
 				(name "Sheetname")
@@ -28814,11 +28814,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -28846,7 +28846,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -28854,7 +28854,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -28904,11 +28904,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -28936,7 +28936,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -28944,7 +28944,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -28994,11 +28994,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -29026,7 +29026,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29034,7 +29034,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -29084,11 +29084,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -29116,7 +29116,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29124,7 +29124,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -29174,11 +29174,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -29206,7 +29206,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29214,7 +29214,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -29264,11 +29264,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -29296,7 +29296,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29304,7 +29304,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -29717,11 +29717,11 @@
 				(field
 					(name "DigiKey") "1276-1078-1-ND")
 				(field
-					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
-					(name "LCSC") "C84715")
+					(name "LCSC") "C1710")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -29749,7 +29749,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29757,7 +29757,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84715")
+				(value "C1710")
 			)
 			(property
 				(name "Sheetname")
@@ -29807,11 +29807,11 @@
 				(field
 					(name "DigiKey") "1276-1078-1-ND")
 				(field
-					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
-					(name "LCSC") "C84715")
+					(name "LCSC") "C1710")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -29839,7 +29839,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29847,7 +29847,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84715")
+				(value "C1710")
 			)
 			(property
 				(name "Sheetname")
@@ -29897,11 +29897,11 @@
 				(field
 					(name "DigiKey") "1276-1078-1-ND")
 				(field
-					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
-					(name "LCSC") "C84715")
+					(name "LCSC") "C1710")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -29929,7 +29929,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -29937,7 +29937,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84715")
+				(value "C1710")
 			)
 			(property
 				(name "Sheetname")
@@ -29987,11 +29987,11 @@
 				(field
 					(name "DigiKey") "1276-1078-1-ND")
 				(field
-					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+					(name "PartDesc") "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1276-1078-1-ND")
 				(field
-					(name "LCSC") "C84715")
+					(name "LCSC") "C1710")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
@@ -30019,7 +30019,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor")
+				(value "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30027,7 +30027,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84715")
+				(value "C1710")
 			)
 			(property
 				(name "Sheetname")
@@ -30443,11 +30443,11 @@
 				(field
 					(name "DigiKey") "311-100CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07100RL")
 				(field
-					(name "LCSC") "C105577")
+					(name "LCSC") "C17408")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -30475,7 +30475,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30483,7 +30483,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105577")
+				(value "C17408")
 			)
 			(property
 				(name "Sheetname")
@@ -30533,11 +30533,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -30565,7 +30565,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30573,7 +30573,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -30623,11 +30623,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -30655,7 +30655,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30663,7 +30663,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -30713,11 +30713,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -30745,7 +30745,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30753,7 +30753,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -30803,11 +30803,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -30835,7 +30835,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30843,7 +30843,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -30893,11 +30893,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -30925,7 +30925,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -30933,7 +30933,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -30983,11 +30983,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31015,7 +31015,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31023,7 +31023,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -31073,11 +31073,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31105,7 +31105,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31113,7 +31113,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -31163,11 +31163,11 @@
 				(field
 					(name "DigiKey") "311-10.0KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-0710KL")
 				(field
-					(name "LCSC") "C84376")
+					(name "LCSC") "C17414")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31195,7 +31195,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31203,7 +31203,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C84376")
+				(value "C17414")
 			)
 			(property
 				(name "Sheetname")
@@ -31253,11 +31253,11 @@
 				(field
 					(name "DigiKey") "311-1.00KCRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-071KL")
 				(field
-					(name "LCSC") "C95781")
+					(name "LCSC") "C17513")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31285,7 +31285,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31293,7 +31293,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C95781")
+				(value "C17513")
 			)
 			(property
 				(name "Sheetname")
@@ -31343,11 +31343,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31375,7 +31375,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31383,7 +31383,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -31433,11 +31433,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31465,7 +31465,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31473,7 +31473,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -31523,11 +31523,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31555,7 +31555,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31563,7 +31563,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -31613,11 +31613,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31645,7 +31645,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31653,7 +31653,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")
@@ -31703,11 +31703,11 @@
 				(field
 					(name "DigiKey") "311-330CRCT-ND")
 				(field
-					(name "PartDesc") "1/8W 1% thick film 0805 resistor series")
+					(name "PartDesc") "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=RC0805FR-07330RL")
 				(field
-					(name "LCSC") "C105878")
+					(name "LCSC") "C17630")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
 				(field
@@ -31735,7 +31735,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "1/8W 1% thick film 0805 resistor series")
+				(value "1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)")
 			)
 			(property
 				(name "Order")
@@ -31743,7 +31743,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C105878")
+				(value "C17630")
 			)
 			(property
 				(name "Sheetname")

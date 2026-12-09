@@ -3602,7 +3602,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 95.25 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3628,7 +3628,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 95.25 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4862,7 +4862,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 243.84 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -4888,7 +4888,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 243.84 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +5050,7 @@
 		)
 		(property
 			"PartDesc"
-			"100nF 50V X7R 0805"
+			"100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)"
 			(at 254 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5076,7 +5076,7 @@
 		)
 		(property
 			"LCSC"
-			"C1711"
+			"C49678"
 			(at 254 139.7 0)
 			(hide yes)
 			(show_name no)

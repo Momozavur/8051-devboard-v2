@@ -2407,7 +2407,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic)"
 			(at 104.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -2433,7 +2433,7 @@
 		)
 		(property
 			"LCSC"
-			"C105577"
+			"C17408"
 			(at 104.14 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -3159,7 +3159,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 116.84 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3185,7 +3185,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 116.84 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3778,7 +3778,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 205.74 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3804,7 +3804,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 205.74 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4043,7 +4043,7 @@
 		)
 		(property
 			"PartDesc"
-			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor"
+			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)"
 			(at 205.74 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4069,7 +4069,7 @@
 		)
 		(property
 			"LCSC"
-			"C84715"
+			"C1710"
 			(at 205.74 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4300,7 +4300,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 214.63 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -4326,7 +4326,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 214.63 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -4528,7 +4528,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 220.98 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4554,7 +4554,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 220.98 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4793,7 +4793,7 @@
 		)
 		(property
 			"PartDesc"
-			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor"
+			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)"
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -4819,7 +4819,7 @@
 		)
 		(property
 			"LCSC"
-			"C84715"
+			"C1710"
 			(at 220.98 127 0)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +5050,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 229.87 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5076,7 +5076,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 229.87 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5586,7 +5586,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 309.88 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5612,7 +5612,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 309.88 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5851,7 +5851,7 @@
 		)
 		(property
 			"PartDesc"
-			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor"
+			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)"
 			(at 309.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5877,7 +5877,7 @@
 		)
 		(property
 			"LCSC"
-			"C84715"
+			"C1710"
 			(at 309.88 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6108,7 +6108,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 318.77 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -6134,7 +6134,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 318.77 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -6336,7 +6336,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic)"
 			(at 325.12 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6362,7 +6362,7 @@
 		)
 		(property
 			"LCSC"
-			"C84376"
+			"C17414"
 			(at 325.12 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6601,7 +6601,7 @@
 		)
 		(property
 			"PartDesc"
-			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor"
+			"10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)"
 			(at 325.12 127 0)
 			(hide yes)
 			(show_name no)
@@ -6627,7 +6627,7 @@
 		)
 		(property
 			"LCSC"
-			"C84715"
+			"C1710"
 			(at 325.12 127 0)
 			(hide yes)
 			(show_name no)
@@ -6858,7 +6858,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic)"
 			(at 334.01 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -6884,7 +6884,7 @@
 		)
 		(property
 			"LCSC"
-			"C95781"
+			"C17513"
 			(at 334.01 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -7394,7 +7394,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)"
 			(at 83.82 193.04 90)
 			(hide yes)
 			(show_name no)
@@ -7420,7 +7420,7 @@
 		)
 		(property
 			"LCSC"
-			"C105878"
+			"C17630"
 			(at 83.82 193.04 90)
 			(hide yes)
 			(show_name no)
@@ -7598,7 +7598,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)"
 			(at 83.82 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -7624,7 +7624,7 @@
 		)
 		(property
 			"LCSC"
-			"C105878"
+			"C17630"
 			(at 83.82 203.2 90)
 			(hide yes)
 			(show_name no)
@@ -8274,7 +8274,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)"
 			(at 276.86 195.58 90)
 			(hide yes)
 			(show_name no)
@@ -8300,7 +8300,7 @@
 		)
 		(property
 			"LCSC"
-			"C105878"
+			"C17630"
 			(at 276.86 195.58 90)
 			(hide yes)
 			(show_name no)
@@ -8478,7 +8478,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)"
 			(at 276.86 204.47 90)
 			(hide yes)
 			(show_name no)
@@ -8504,7 +8504,7 @@
 		)
 		(property
 			"LCSC"
-			"C105878"
+			"C17630"
 			(at 276.86 204.47 90)
 			(hide yes)
 			(show_name no)
@@ -8693,7 +8693,7 @@
 		)
 		(property
 			"PartDesc"
-			"1/8W 1% thick film 0805 resistor series"
+			"1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic)"
 			(at 276.86 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -8719,7 +8719,7 @@
 		)
 		(property
 			"LCSC"
-			"C105878"
+			"C17630"
 			(at 276.86 213.36 90)
 			(hide yes)
 			(show_name no)

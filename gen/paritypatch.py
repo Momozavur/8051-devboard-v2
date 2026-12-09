@@ -35,6 +35,9 @@ def main():
         if c is None:
             missing += 1
             continue
+        if c.get("value") and fp.GetValue() != c["value"]:
+            fp.SetValue(c["value"])                 # value changed in the schematic
+            updated += 1
         want = c.get("footprint") or ""
         if ":" in want and fp.GetFPIDAsString() != want:
             lib, name = want.split(":", 1)

@@ -83,9 +83,9 @@ part("BRIDGE", "ATMEGA32U4-AU", "Microchip", "ATMEGA32U4-AU-ND",
      "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
      lcsc="C44854")
 part("USBC", "USB4105-GF-A", "GCT", "2073-USB4105-GF-ACT-ND",
-     "USB Type-C receptacle, USB2.0, SMT + THT shield legs",
+     "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern",
      "https://gct.co/files/specs/usb4105-spec.pdf",
-     lcsc="C3020560")
+     lcsc="C2894897")
 part("JACK", "PJ-002AH", "Same Sky", "CP-002AH-ND",
      "Barrel jack 2.1x5.5mm, 5A, THT right angle",
      "https://www.cuidevices.com/product/resource/pj-002ah.pdf")
@@ -107,13 +107,13 @@ part("SEGDRV", "TBD62083AFWG,EL", "Toshiba", "TBD62083AFWGELCT-ND",
      "https://toshiba.semicon-storage.com/info/docget.jsp?did=29893",
      lcsc="C165895")
 part("PNP", "BC807-40,215", "Nexperia", "1727-2917-1-ND",
-     "PNP 45V 500mA, SOT-23 - digit driver / reset inverter",
+     "PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic)",
      "https://assets.nexperia.com/documents/data-sheet/BC807_BC807W_BC327.pdf",
-     lcsc="C57316")
+     lcsc="C8542")
 part("NPN", "BC817-40,215", "Nexperia", "1727-2919-1-ND",
-     "NPN 45V 500mA, SOT-23 - buzzer driver",
+     "NPN 45V 500mA, SOT-23 - buzzer driver - LCSC fits Changjiang SS8050 25V 1.5A (JLCPCB Basic)",
      "https://assets.nexperia.com/documents/data-sheet/BC817_BC817W_BC337.pdf",
-     lcsc="C52801")
+     lcsc="C2150")
 part("ADC", "MCP3208-CI/SL", "Microchip", "MCP3208-CI/SL-ND",
      "12-bit 8-ch SPI ADC, SOIC-16, 2.7-5.5V",
      "https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf",
@@ -299,12 +299,20 @@ def _rcode(value):
 # LCSC order code per Yageo value code.  Every one of these was read off a
 # live LCSC stock listing; anything that was not stocked in the thousands was
 # moved to the nearest E24/E96 value that is - see docs/BOM_NOTES.md.
+# JLCPCB Basic-library resistors (UNI-ROYAL 0805W8F, 1 %, 125 mW): no
+# per-line loading fee.  Values JLCPCB has no Basic 0805 for stay on the
+# Yageo RC0805 code in _RES_LCSC and are fitted as Extended parts.
+_RES_BASIC = {
+    "0R": ("C17477", "0805W8F0000T5E"), "100R": ("C17408", "0805W8F1000T5E"),
+    "150R": ("C17471", "0805W8F1500T5E"), "330R": ("C17630", "0805W8F3300T5E"),
+    "680R": ("C17798", "0805W8F6800T5E"), "1K": ("C17513", "0805W8F1001T5E"),
+    "2K2": ("C17520", "0805W8F2201T5E"), "2K4": ("C17526", "0805W8F2401T5E"),
+    "4K7": ("C17673", "0805W8F4701T5E"), "5K1": ("C27834", "0805W8F5101T5E"),
+    "8K2": ("C17828", "0805W8F8201T5E"), "10K": ("C17414", "0805W8F1002T5E"),
+    "51K": ("C17737", "0805W8F5102T5E"), "100K": ("C149504", "0805W8F1003T5E"),
+}
 _RES_LCSC = {
-    "0R": "C100045", "100R": "C105577", "150R": "C114523",
-    "330R": "C105878", "680R": "C114549",
-    "1K": "C95781", "2K2": "C114561", "2K4": "C114521", "4K7": "C60816",
-    "5K1": "C84375", "8K2": "C114545", "10K": "C84376", "49K9": "C114540",
-    "52K3": "C273887", "57K6": "C163405", "100K": "C96346",
+    "49K9": "C114540", "52K3": "C273887", "57K6": "C163405",
     "240K": "C137564", "294K": "C483087",
 }
 
@@ -331,8 +339,12 @@ def res_fields(value):
     f["MPN"] = "RC0805FR-07%sL" % code
     f["DigiKey"] = "311-%sCRCT-ND" % _dk_rcode(code)
     f["Order"] = dk_url(f["MPN"])
-    lcsc = _RES_LCSC.get(code)
-    if lcsc:
+    basic = _RES_BASIC.get(code)
+    lcsc = basic[0] if basic else _RES_LCSC.get(code)
+    if basic:
+        f["LCSC"] = lcsc
+        f["PartDesc"] += " - LCSC fits UNI-ROYAL %s (JLCPCB Basic)" % basic[1]
+    elif lcsc:
         f["LCSC"] = lcsc
     else:                                    # a value nobody has ordered yet
         raise KeyError("no LCSC code for resistor value %r (code %s)"
@@ -408,9 +420,9 @@ part("PTC", "60R110XU", "Littelfuse", "F2010-ND",
      "PPTC resettable fuse, Ihold 1.1A, radial THT",
      "https://www.farnell.com/datasheets/578265.pdf")
 part("RNET", "CAY16-103J4LF", "Bourns", "CAY16-103J4LFCT-ND",
-     "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte",
+     "10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic)",
      "https://bourns.com/docs/Product-Datasheets/catcay.pdf",
-     lcsc="C784821")
+     lcsc="C29718")
 part("HDR1X40", "PRPC040SAAN-RC", "Sullins", "S1011EC-40-ND",
      "1x40 0.1in breakaway pin header",
      "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
@@ -531,9 +543,9 @@ part("RES0805", "RC0805FR-07<value>L", "Yageo", "see value",
      "1/8W 1% thick film 0805 resistor series",
      "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf")
 part("C100N_S", "CL21B104KBCNNNC", "Samsung", "1276-1003-1-ND",
-     "100nF 50V X7R 0805",
+     "100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic)",
      "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do",
-     lcsc="C1711")
+     lcsc="C49678")
 part("C1U_S", "CL21B105KBFNNNE", "Samsung", "1276-1029-1-ND",
      "1uF 50V X7R 0805",
      "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do",
@@ -566,13 +578,13 @@ part("C100U50", "MAL214651101E3", "Vishay", "4498PHBK-ND",
      "100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk",
      "https://www.vishay.com/en/search/?q=MAL214651101E3")
 part("C2U2", "CL21A225KAFNNNE", "Samsung", "1276-1763-1-ND",
-     "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified",
+     "2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified - LCSC fits Samsung CL21A225KBQNNNE 50V (JLCPCB Basic)",
      "https://product.samsungsem.com/mlcc/CL21A225KAFNNN.do",
-     lcsc="C87994")
+     lcsc="C377773")
 part("C10N", "CL21B103KBCNNNC", "Samsung", "1276-1078-1-ND",
-     "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor",
+     "10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic)",
      "https://product.samsungsem.com/mlcc/CL21B103KBCNNN.do",
-     lcsc="C84715")
+     lcsc="C1710")
 part("C470U", "25PX470MEFC8X11.5", "Rubycon", "1189-25PX470MEFC8X11.5-ND",
      "470uF 25V radial electrolytic, 8x11.5mm - servo/motor rail bulk",
      "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_px.pdf")
@@ -613,13 +625,13 @@ part("CR2032", "CR2032", "Panasonic", "P189-ND", "CR2032 3V lithium coin cell",
 # LSM6DSO is pin-for-pin compatible with the LSM6DSL/LSM6DSM it replaces
 # (ST AN5192), so the stock LSM6DSL symbol is the right one to draw it with.
 part("IMU", "LSM6DSOTR", "STMicroelectronics", "497-18181-1-ND",
-     "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V",
+     "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly",
      "https://www.st.com/resource/en/datasheet/lsm6dso.pdf",
      lcsc="C2655100")
 part("NFET", "BSS138", "onsemi", "BSS138CT-ND",
-     "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch",
+     "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)",
      "https://www.onsemi.com/pdf/datasheet/bss138-d.pdf",
-     lcsc="C78284")
+     lcsc="C8545")
 
 # --- actuators -----------------------------------------------------------
 part("RELAY", "G5LE-14 DC5", "Omron", "Z1011-ND",
@@ -648,9 +660,9 @@ part("HDR1X3", "PRPC003SAAN-RC", "Sullins", "S1011EC-03-ND",
      "1x3 0.1in pin header - servo / 3-wire sensor port",
      "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 part("USBC2", "USB4105-GF-A", "GCT", "2073-USB4105-GF-ACT-ND",
-     "USB Type-C receptacle, second position: PD power inlet",
+     "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern",
      "https://gct.co/files/specs/usb4105-spec.pdf",
-     lcsc="C3020560")
+     lcsc="C2894897")
 
 
 # ---------------------------------------------------------------- Rev B FP
