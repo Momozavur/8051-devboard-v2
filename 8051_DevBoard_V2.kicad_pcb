@@ -71377,7 +71377,7 @@
 				)
 			)
 		)
-		(property "Value" "LSM6DSOTR"
+		(property "Value" "LSM6DSLTR"
 			(at 0 2.2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71389,7 +71389,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lsm6dso.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71423,7 +71423,7 @@
 				)
 			)
 		)
-		(property "MPN" "LSM6DSOTR"
+		(property "MPN" "LSM6DSLTR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71447,7 +71447,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "497-18181-1-ND"
+		(property "DigiKey" "497-16705-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71471,7 +71471,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)"
+		(property "PartDesc" "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C126672 if you order Standard). Same land and pinout, swap for whichever is stocked: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C - only WHO_AM_I changes"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71483,7 +71483,7 @@
 				)
 			)
 		)
-		(property "Order" "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND"
+		(property "Order" "https://www.digikey.com/en/products/result?keywords=497-16705-1-ND"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

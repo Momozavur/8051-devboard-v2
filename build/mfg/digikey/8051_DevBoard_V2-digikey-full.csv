@@ -69,7 +69,7 @@ Quantity,DigiKey Part Number,Manufacturer Part Number,Manufacturer,Customer Refe
 1,AP2112K-3.3TRG1DICT-ND,AP2112K-3.3TRG1,Diodes Inc,U12,"3.3V 600mA LDO, 2.5-6V in, SOT-23-5"
 1,568-4688-1-ND,"LM75BD,118",NXP,U20,"Digital temperature sensor + thermal watchdog, I2C, SO-8, 2.8-5.5V"
 1,175-DS3231MZ+TRLCT-ND,DS3231MZ+TRL,Analog Devices,U21,"I2C RTC with integrated MEMS resonator, +/-5ppm, SOIC-8, battery backup"
-1,497-18181-1-ND,LSM6DSOTR,STMicroelectronics,U22,"6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)"
+1,497-16705-1-ND,LSM6DSLTR,STMicroelectronics,U22,"6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C126672 if you order Standard). Same land and pinout, swap for whichever is stocked: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C - only WHO_AM_I changes"
 1,MCP4922-E/SL-ND,MCP4922-E/SL,Microchip,U23,"Dual 12-bit SPI DAC, external Vref, SOIC-14, 2.7-5.5V"
 1,MCP6002T-I/SNCT-ND,MCP6002T-I/SN,Microchip,U24,"Dual rail-to-rail op-amp, 1MHz, SOIC-8 - DAC output buffer"
 1,296-29434-1-ND,DRV8833PWPR,Texas Instruments,U31,"Dual H-bridge motor driver, 2.7-10.8V, 1.5A rms/ch, HTSSOP-16 PowerPAD"

@@ -135,7 +135,7 @@
 "AP2112K-3.3TRG1","U12","Package_TO_SOT_SMD:SOT-23-5","C51118"
 "LM75BD,118","U20","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","C34565"
 "DS3231MZ+TRL","U21","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","C107410"
-"LSM6DSOTR","U22","Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",""
+"LSM6DSLTR","U22","Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",""
 "MCP4922-E/SL","U23","Package_SO:SOIC-14_3.9x8.7mm_P1.27mm","C39851"
 "MCP6002T-I/SN","U24","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","C7377"
 "DRV8833PWPR","U31","Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.66x2.46mm_ThermalVias","C50506"

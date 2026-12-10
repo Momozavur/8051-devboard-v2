@@ -1,4 +1,4 @@
-"""Sensors: 5V<->3V3 I2C level shift, LM75B, DS3231M RTC, LSM6DSO IMU."""
+"""Sensors: 5V<->3V3 I2C level shift, LM75B, DS3231M RTC, LSM6DSL IMU."""
 
 from common import (P, FP, hdr_fp, header, place_at_pin, new_sheet, box, note,
                     stub, gnd, v5, v33, cap_s, res_s)
@@ -18,7 +18,7 @@ def build(lib):
     box(sh, (149.86, 60.96), (266.70, 137.16), "analog",
         "LM75B  DIGITAL TEMPERATURE")
     box(sh, (149.86, 142.24), (266.70, 254.00), "analog",
-        "LSM6DSO  6-AXIS IMU")
+        "LSM6DSL  6-AXIS IMU")
     box(sh, (271.78, 60.96), (398.78, 175.26), "analog",
         "DS3231M  REAL-TIME CLOCK  +  CR2032 BACKUP")
     box(sh, (271.78, 180.34), (398.78, 251.46), "analog", "NOTES")
@@ -93,7 +93,7 @@ def build(lib):
     note(sh,
          "    0x48   LM75B temperature      A2 A1 A0 = 000\n"
          "    0x68   DS3231M real-time clock           fixed\n"
-         "    0x6A   LSM6DSO IMU            SA0 = 0\n"
+         "    0x6A   LSM6DSL IMU            SA0 = 0\n"
          "    0x40   CYPD3177 PD controller (HPI, off by default)\n"
          "\n"
          "    free:  everything else, out at J30",
@@ -198,7 +198,7 @@ def build(lib):
              "that is how you measure how far 11.0592 MHz has actually drifted.",
          (274.32, 132.08), size=1.35)
 
-    # =========================================================== LSM6DSO
+    # =========================================================== LSM6DSL
     u22 = sh.symbol("Sensor_Motion:LSM6DSL", "U22", P["IMU"]["MPN"],
                     at=(205.74, 190.50), footprint=FP["LGA14"],
                     ref_at=(182.88, 147.32), val_at=(182.88, 149.86),

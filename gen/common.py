@@ -622,11 +622,12 @@ part("COIN", "106", "Keystone", "36-106-ND",
      "https://www.keyelco.com/userAssets/drawing/106_dwg.pdf")
 part("CR2032", "CR2032", "Panasonic", "P189-ND", "CR2032 3V lithium coin cell",
      "https://industrial.panasonic.com/cdbs/www-data/pdf2/AAA4000/AAA4000C321.pdf")
-# LSM6DSO is pin-for-pin compatible with the LSM6DSL/LSM6DSM it replaces
-# (ST AN5192), so the stock LSM6DSL symbol is the right one to draw it with.
-part("IMU", "LSM6DSOTR", "STMicroelectronics", "497-18181-1-ND",
-     "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)",
-     "https://www.st.com/resource/en/datasheet/lsm6dso.pdf")
+# The whole LSM6D* family shares this land, this pinout and this symbol
+# (ST AN5192), so U22 takes whichever one is in stock.  The LSM6DSO was
+# backordered at DigiKey into 2027, hence the LSM6DSL.
+part("IMU", "LSM6DSLTR", "STMicroelectronics", "497-16705-1-ND",
+     "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C126672 if you order Standard). Same land and pinout, swap for whichever is stocked: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C - only WHO_AM_I changes",
+     "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf")
 part("NFET", "BSS138", "onsemi", "BSS138CT-ND",
      "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)",
      "https://www.onsemi.com/pdf/datasheet/bss138-d.pdf",

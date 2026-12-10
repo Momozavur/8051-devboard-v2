@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "8051_DevBoard_V2/8051_DevBoard_V2.kicad_sch")
-		(date "2026-12-09T21:06:07")
+		(date "2026-12-09T21:37:25")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -26551,27 +26551,27 @@
 		)
 		(comp
 			(ref "U22")
-			(value "LSM6DSOTR")
+			(value "LSM6DSLTR")
 			(footprint "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y")
-			(datasheet "https://www.st.com/resource/en/datasheet/lsm6dso.pdf")
+			(datasheet "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf")
 			(fields
 				(field
-					(name "MPN") "LSM6DSOTR")
+					(name "MPN") "LSM6DSLTR")
 				(field
 					(name "Manufacturer") "STMicroelectronics")
 				(field
-					(name "DigiKey") "497-18181-1-ND")
+					(name "DigiKey") "497-16705-1-ND")
 				(field
-					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)")
+					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C126672 if you order Standard). Same land and pinout, swap for whichever is stocked: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C - only WHO_AM_I changes")
 				(field
-					(name "Order") "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND")
+					(name "Order") "https://www.digikey.com/en/products/result?keywords=497-16705-1-ND")
 				(field
 					(name "LCSC")
 				)
 				(field
 					(name "Footprint") "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y")
 				(field
-					(name "Datasheet") "https://www.st.com/resource/en/datasheet/lsm6dso.pdf")
+					(name "Datasheet") "https://www.st.com/resource/en/datasheet/lsm6dsl.pdf")
 				(field
 					(name "Description")
 				)
@@ -26583,7 +26583,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "LSM6DSOTR")
+				(value "LSM6DSLTR")
 			)
 			(property
 				(name "Manufacturer")
@@ -26591,15 +26591,15 @@
 			)
 			(property
 				(name "DigiKey")
-				(value "497-18181-1-ND")
+				(value "497-16705-1-ND")
 			)
 			(property
 				(name "PartDesc")
-				(value "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)")
+				(value "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C126672 if you order Standard). Same land and pinout, swap for whichever is stocked: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C - only WHO_AM_I changes")
 			)
 			(property
 				(name "Order")
-				(value "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND")
+				(value "https://www.digikey.com/en/products/result?keywords=497-16705-1-ND")
 			)
 			(property
 				(name "LCSC")

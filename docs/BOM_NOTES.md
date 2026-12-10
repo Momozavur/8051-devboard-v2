@@ -48,6 +48,10 @@ rewrote the schematics. The things to know:
   (ships from Coilcraft, separate shipment).
 * RV1/RV2 3296W-1-103LF (3296W-103LF-ND) showed a 14-week lead time on one
   regional DigiKey site; check stock before ordering.
+* U22 was LSM6DSOTR (497-18181-1-ND) until DigiKey put it on backorder with
+  one piece due 2027-02-05. It is LSM6DSLTR (497-16705-1-ND) now. Stock on
+  this family moves, so confirm it live and swap to one of the alternates in
+  the supply-risk table if the listed one is out.
 
 `gen/fab.sh` writes the two BOMs a build actually uses into `build/fab/assembly/`:
 the full one above, and a JLCPCB one (Comment, Designator, Footprint, LCSC
@@ -99,15 +103,14 @@ Two parts are not about the fee:
   same land: C22383468 (SHOU HAN SH-U262-161N-4BVC11). The schematic Value of
   J4/J7 is "USB-C 16P" rather than the GCT part number so the BOM line cannot
   be matched back to the out-of-stock listing.
-* U22 LSM6DSOTR is a JLCPCB "Standard only" part, and so is every other LGA
-  IMU in their catalogue - LSM6DSL, DSM, DSR, DSOX, DS3TR-C, ISM330DLC,
-  BMI160, BMI270, ICM-42670, ICM-20600, QMI8658, MPU-6500 and LSM6DSV16X were
-  all checked. One Standard-only line forces the whole order to Standard
-  assembly, so U22 carries no LCSC field: it is off the JLCPCB BOM and
-  placement file and sits in the DigiKey hand-fit list. Fit it by hand with
-  hot air, or order Standard assembly and add the line `U22, C2655100`.
-  A future revision could use an IMU in a leaded package instead; there is no
-  drop-in for the LGA-14 land.
+* U22 is a JLCPCB "Standard only" part in every LGA IMU they stock - LSM6DSL,
+  DSO, DSM, DSR, DSOX, DS3TR-C, ISM330DLC, BMI160, BMI270, ICM-42670,
+  ICM-20600, QMI8658, MPU-6500 and LSM6DSV16X were all checked. One
+  Standard-only line forces the whole order to Standard assembly, so U22
+  carries no LCSC field: it is off the JLCPCB BOM and placement file and sits
+  in the DigiKey hand-fit list. Fit it by hand with hot air, or order Standard
+  assembly and add the line `U22, C126672`. A future revision could use an IMU
+  in a leaded package instead; there is no drop-in for the LGA-14 land.
 
 ## LCSC
 
@@ -199,7 +202,7 @@ jellybean with multiple sources.
 |---|---|---|---|
 | U10 | CYPD3177-24LQXQ | single source (Infineon), has been on allocation | The board still works from the barrel jack and from USB_5V. Depopulate U10, R103-R108, and fit R113; the PD inlet J4 becomes dead copper. |
 | K1, K2 | Omron G5LE-14 DC5 | long lead times on the DC5 coil variant | Any G5LE-1 with a 5 V coil drops in. Do not substitute a 12 V coil: RLY_V is 5 V. |
-| U22 | LSM6DSOTR | ST MEMS parts have gone to 16+ week lead times before | Pin-for-pin compatible with LSM6DSL and LSM6DSM (ST AN5192). The footprint and the symbol take all three; only the WHO_AM_I value changes. |
+| U22 | LSM6DSLTR | ST MEMS supply swings hard: the LSM6DSO this design started on went to backorder with one piece due 2027-02-05 | The whole LSM6D* family shares the land, the pinout and the symbol (ST AN5192), so order whichever is stocked and change one line in `gen/common.py`. DigiKey: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C. Only the WHO_AM_I value changes. |
 
 Second-source notes that are already in the design:
 
@@ -228,7 +231,7 @@ PWR_FLAG (`Power output`). All three are correct design:
 
 | Symbol | Pin | Why it is on GND |
 |---|---|---|
-| U22 LSM6DSO | 1, SDO/SA0 | address strap. Low = 0x6A. Lift it to +3V3 for 0x6B and a second IMU can live on J30. |
+| U22 LSM6DSL | 1, SDO/SA0 | address strap. Low = 0x6A. Lift it to +3V3 for 0x6B and a second IMU can live on J30. |
 | U31 DRV8833 | 3, AISEN | "If current control is not needed, the xISEN pins should be connected directly to ground" - datasheet 8.3.3. |
 | U31 DRV8833 | 6, BISEN | same |
 
