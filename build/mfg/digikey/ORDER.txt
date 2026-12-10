@@ -1,7 +1,9 @@
 8051_DevBoard_V2 - DigiKey order
 ================================
   8051_DevBoard_V2-digikey-handfit.csv
-      what JLCPCB does not fit: every through-hole part plus U1's DIP-40 socket.
+      everything the surface-mount order leaves: every through-hole part,
+      U1's DIP-40 socket and U22.  If you also buy JLCPCB's optional
+      through-hole assembly (jlcpcb/tht/), drop the parts listed there.
       Quantities are for ONE board - multiply by the number of boards.
   8051_DevBoard_V2-digikey-full.csv
       the whole board, for building one without JLCPCB assembly.  Four lines

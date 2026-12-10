@@ -291,6 +291,56 @@ any part swap. JLCPCB's placement preview, which uses their live library, is
 still the last check before confirming an order; their FAQ also says that
 where the preview and the silkscreen disagree they follow the silkscreen.
 
+## JLCPCB through-hole assembly
+
+JLCPCB will solder through-hole parts as well, as a separate service: a
+hand-soldering fee per order plus a fee per joint, on top of the
+surface-mount assembly. `build/mfg/jlcpcb/tht/` holds a second BOM and
+placement pair for that, and it is optional. Leaving it out changes nothing
+about the rest of the order.
+
+Which side a part is on is read from the board, not guessed from its fields:
+`gen/fab.sh` exports a second position file with `--smd-only`, and anything
+missing from it is through-hole. That is what keeps the two packages apart
+now that through-hole parts carry LCSC codes too.
+
+Every candidate was checked against JLCPCB's own land drawing before it went
+in, with `gen/jlcfit.py`: it pairs their pads off against ours and reports
+the worst gap. Under about 0.2 mm the parts are interchangeable. That check
+is what rejected the barrel jack (their DC-005 has five pads to our three),
+the relay (0.44 mm out) and the 100 uF 50 V can (no 10 mm body on 5.0 mm
+leads at JLCPCB at all).
+
+The headers are the one case where the code cannot live on the part: one
+part entry (`HDR1X40`) covers every size, because the real order is a long
+breakaway strip cut down. Their codes are keyed by footprint in
+`common.HDR_LCSC` instead, and the BOM names those lines by size rather than
+quoting the Sullins strip number, which is not what JLCPCB fits. U1's socket
+is the other special case: it has no symbol, so its code rides on U1's
+`Socket` field, and the U1 line in the through-hole BOM is the socket, with
+the MCU pushed in by hand afterwards.
+
+| In the through-hole package | Not in it |
+|---|---|
+| every 0.1 in pin header (12 sizes), both screw terminal sizes, the 10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR receiver, the three 100 uF 25 V cans, U1's socket | the 20 tactile switches and the DIP switch (JLCPCB stocks no through-hole tactile or DIP switch), the CR2032 holder, the 7-segment display, the LCD module, the two relays, the 100 uF 50 V and 470 uF 25 V cans, the barrel jack, the buzzer |
+
+Through-hole parts need the same rotation and centre correction as the
+surface-mount ones, and it matters more here: KiCad puts a pin header's
+origin on pin 1 while JLCPCB's library uses the body centre, so an
+uncorrected 2x16 header would be placed 19 mm off. `gen/jlcrot.py` covers
+them automatically.
+
+## BZ1 does not fit its own footprint
+
+The buzzer land on the board is `Buzzer_12x9.5RM7.6`, a 7.60 mm lead pitch.
+The part specified for it, TDK PS1240P02BT, has a 5 mm terminal pitch: the
+PS-series datasheet lists it under "Terminal pitch (mm)" as 5, and the
+outline drawing gives `5±0.5` between the pins. The two do not match, so the
+part will not drop into those holes by hand either, and no change of
+supplier fixes it. It is left as found; bridge BZ1 with wire on this
+revision, and either move the land to 5 mm or pick a 7.6 mm buzzer on the
+next one. This is the reason BZ1 is absent from the through-hole package.
+
 ## Checks that must pass before a release
 
 | Command | Expected |
@@ -311,8 +361,10 @@ where the preview and the silkscreen disagree they follow the silkscreen.
 | `<kicad-python> gen/fixup.py` | `0 left for the router`, and `kicad-cli pcb drc` then reports only the five intentional bus-pair courtyard overlaps |
 | `<kicad-python> gen/silkpatch.py` | idempotent: a second run reports `0 servo pin names raised` and leaves DRC unchanged |
 | `<kicad-python> gen/paritypatch.py` | idempotent: a second run reports `footprint ids completed: 0   fields added: 0` |
-| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
+| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `jlcpcb tht 21 BOM lines, 91 placements (90 through-hole parts + 1 socket)`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
 | `<kicad-python> -I gen/jlcrot.py check` | `--- rotation problems: 0`: every LCSC number in the assembly has an entry in `gen/jlc_rotations.csv` that still matches JLCPCB's library drawing |
+| `<kicad-python> -I gen/jlcfit.py` | `--- land-pattern mismatches: 0` over `gen/jlc_tht.csv`, except the four rows kept there as a record of what was rejected |
+| `python3 -I gen/thtfix.py` | idempotent: a second run reports `LCSC fields added: 0   changed: 0` |
 | `<kicad-python> gen/fidpatch.py` | idempotent: a second run reports `0 added, 0 moved, 3 already in place`; FID1-3 are board-only, so the BOM stays at 143 lines / 327 parts and the position file at 327 rows |
 | `kicad-cli pcb drc --refill-zones --schematic-parity` | 5 x `courtyards_overlap` (the bus pairs); 12 x `lib_footprint_mismatch` (JP40-JP49, whose own silk the generator replaces with one box per pair, and U11/U31, whose thermal-via drills it opens to 0.3 mm); 4 x `net_conflict` on LCD1 (pins A1/A2/K1/K2 are no-connects on the symbol and have no pad - the backlight is pins 15/16); `0 unconnected items` |
 | `<kicad-python> gen/pcbreport.py` | `unrouted  0 connection(s)` |

@@ -1,0 +1,27 @@
+Footprint,LCSC,MPN,Expect,Note
+PinHeader_1x02_P2.54mm_Vertical,C32713268,HX PZ2.54-1x2P ZZ,fits,in the through-hole package
+PinHeader_1x03_P2.54mm_Vertical,C49257,2.54-1*3PPin,fits,in the through-hole package
+PinHeader_1x04_P2.54mm_Vertical,C32713270,HX PZ2.54-1x4P ZZ,fits,in the through-hole package
+PinHeader_1x06_P2.54mm_Vertical,C32713272,HX PZ2.54-1x6P ZZ,fits,in the through-hole package
+PinHeader_1x08_P2.54mm_Vertical,C54876673,PZ2.54-1x8PZZ-L11.5,fits,in the through-hole package
+PinHeader_2x02_P2.54mm_Vertical,C66690,2.54-2*2PPin,fits,in the through-hole package
+PinHeader_2x03_P2.54mm_Vertical,C65114,2.54-2*3PPin,fits,in the through-hole package
+PinHeader_2x04_P2.54mm_Vertical,C225519,A2541WV-2x4P,fits,in the through-hole package
+PinHeader_2x07_P2.54mm_Vertical,C71397,2.54-2*7PPin,fits,in the through-hole package
+PinHeader_2x08_P2.54mm_Vertical,C68234,2.54-2*8PPin,fits,in the through-hole package
+PinHeader_2x10_P2.54mm_Vertical,C5383109,2541WV-2x10P,fits,in the through-hole package
+PinHeader_2x16_P2.54mm_Vertical,C25503139,2541WV-2x16P,fits,in the through-hole package
+LED_D5.0mm,C6926004,WP7113ID,fits,in the through-hole package - same part as the board specifies
+LED_D5.0mm,C7117617,WP7113GD,fits,in the through-hole package - same part as the board specifies
+LED_D3.0mm,C264296,PT334-6C,fits,in the through-hole package - same part as the board specifies
+Potentiometer_Bourns_3296W_Vertical,C118954,3296W-1-103,fits,in the through-hole package
+Vishay_MINICAST-3Pin,C141632,TSOP38238,fits,in the through-hole package - same part as the board specifies
+DIP-40_W15.24mm_Socket,C2332,ICSockets-40P,fits,in the through-hole package - U1's socket
+"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",C8465,WJ500V-5.08-2P,fits,in the through-hole package
+"TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",C557666,XY128V-A-5.08-3P,fits,in the through-hole package
+CP_Radial_D5.0mm_P2.00mm,C19270657,JBLE2101M025A080RLM,fits,in the through-hole package
+CP_Radial_D8.0mm_P3.50mm,C165643,NXA 25V470 8*15,fits,REJECTED on stock - 2 pieces at LCSC
+BarrelJack_Horizontal,C54899637,DC-005IB-2.1-09,rejected,REJECTED - five pads against our three
+CP_Radial_D10.0mm_P5.00mm,C350209,NXB 50V100 8*11.5,rejected,REJECTED - 8 mm can on 3.5 mm leads
+Relay_SPDT_Omron-G5LE-1,C116963,G5LE-14 DC5,rejected,REJECTED - land 0.44 mm out and 4 in stock
+Buzzer_12x9.5RM7.6,C76871,PS1240P02BT,rejected,REJECTED - the board's land is 7.6 mm and the part is 5 mm

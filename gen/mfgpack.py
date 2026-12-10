@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Split the KiCad exports into a JLCPCB assembly package and a DigiKey order.
 
-    python3 -I gen/mfgpack.py <per-reference BOM csv> <position csv> <out dir>
+    python3 -I gen/mfgpack.py <per-reference BOM csv> <position csv>
+                              <surface-mount-only position csv> <out dir>
 
 Nothing here is typed in by hand: every number comes from the schematic's
 fields (MPN, Manufacturer, DigiKey, LCSC, Socket) through kicad-cli's BOM
@@ -9,7 +10,13 @@ export, and every coordinate from the position export.
 
 JLCPCB builds the surface-mount side: every line with an LCSC number.  Their
 BOM and placement files list only those parts, so nothing unmatched shows up
-in the order.  Their placement file wants each part's rotation and centre as
+in the order.  The through-hole parts they can also fit (headers, trimmers,
+LEDs, screw terminals, the IR receiver, the DIP-40 socket) go into a second,
+optional pair of files under jlcpcb/tht/ - that side costs a per-order hand
+soldering fee plus a per-joint fee, so it is kept separate from the
+surface-mount order rather than merged into it.  Which side a part is on is
+read from the board, not guessed from its fields: kicad-cli writes a second
+position file with --smd-only, and anything missing from it is through-hole.  Their placement file wants each part's rotation and centre as
 their own library draws it, which differs from KiCad's per part (an SOIC is a
 quarter turn off, a SOT-23 a half turn, the USB-C's centre sits toward its
 pins): gen/jlc_rotations.csv, made by gen/jlcrot.py from JLCPCB's library
@@ -68,6 +75,12 @@ def strip_length(mpn):
     return int(m.group(1)) if m else 0
 
 
+def header_label(footprint):
+    """"Pin header 2x08 2.54mm" for a header footprint, else ""."""
+    m = re.search(r"PinHeader_(\d)x(\d+)_P([\d.]+)mm", footprint)
+    return "Pin header %sx%02d %smm" % (m.group(1), int(m.group(2)), m.group(3)) if m else ""
+
+
 def header_rows(footprint):
     """Pin positions along a PinHeader_RxN footprint (N), else 0."""
     m = re.search(r"PinHeader_(\d)x(\d+)_", footprint)
@@ -86,10 +99,22 @@ def jlc_place(r, corr):
     return x + bx, y - by, (rot + float(corr["Offset"])) % 360
 
 
-def main(bom_csv, pos_csv, out):
+def socket_of(p):
+    """(MPN, DigiKey number, LCSC code) from a Socket field, blanks if absent."""
+    f = p.get("Socket", "").strip()
+    if not f:
+        return ("", "", "")
+    mpn = re.match(r"(\S+)", f)
+    dk = re.search(r"\(DigiKey\s+(\S+?)\)", f)
+    lc = re.search(r"\(LCSC\s+(\S+?)\)", f)
+    return (mpn.group(1) if mpn else f, dk.group(1) if dk else "", lc.group(1) if lc else "")
+
+
+def main(bom_csv, pos_csv, smd_pos_csv, out):
     parts = [p for p in read(bom_csv)
              if p.get("DNP", "") == "" and p.get("ExcludeFromBOM", "") == ""]
     pos = dict((r["Ref"], r) for r in read(pos_csv))
+    smd_refs = set(r["Ref"] for r in read(smd_pos_csv))
     corr = dict((r["LCSC"], r) for r in read(ROTATIONS))
     jl = os.path.join(out, "jlcpcb")
     dk = os.path.join(out, "digikey")
@@ -97,7 +122,7 @@ def main(bom_csv, pos_csv, out):
     os.makedirs(dk, exist_ok=True)
 
     # ---------------------------------------------------------------- JLCPCB
-    smd = [p for p in parts if p["LCSC"].strip()]
+    smd = [p for p in parts if p["LCSC"].strip() and p["Reference"] in smd_refs]
     rows = []
     for (val, lcsc, fp), ps in sorted(group(smd, lambda p: (p["Value"], p["LCSC"], p["Footprint"])).items(),
                                       key=lambda kv: refkey(kv[1][0]["Reference"])):
@@ -120,6 +145,45 @@ def main(bom_csv, pos_csv, out):
         print("!! no JLCPCB rotation entry (run gen/jlcrot.py): " + ", ".join(missing))
     n_cpl = write(os.path.join(jl, "8051_DevBoard_V2-cpl-jlcpcb.csv"),
                   ["Designator", "Mid X", "Mid Y", "Layer", "Rotation"], rows)
+
+    # ------------------------------------------------ JLCPCB, through-hole
+    th = os.path.join(jl, "tht")
+    os.makedirs(th, exist_ok=True)
+    tht_jlc = [p for p in parts if p["LCSC"].strip() and p["Reference"] not in smd_refs]
+    sockets = [p for p in parts if socket_of(p)[2]]
+
+    rows = []
+    for (lcsc, fp), ps in sorted(group(tht_jlc, lambda p: (p["LCSC"], p["Footprint"])).items(),
+                                 key=lambda kv: refkey(kv[1][0]["Reference"])):
+        # One line per part, not per value: a 1x8 header is the same part
+        # whether the schematic calls it PORT0 or LCD DATA.  The headers are
+        # ordered from DigiKey as long strips and cut down, so their own MPN
+        # is not what JLCPCB fits - name those by size instead of quoting a
+        # part number that does not match the LCSC code on the same line.
+        mpn = ps[0]["MPN"]
+        comment = (header_label(fp) if strip_length(mpn) else "") or mpn
+        rows.append([comment, ",".join(p["Reference"] for p in ps), fp.split(":", 1)[-1], lcsc])
+    for p in sorted(sockets, key=lambda p: refkey(p["Reference"])):
+        mpn, _, lcsc = socket_of(p)
+        rows.append([mpn, p["Reference"], p["Footprint"].split(":", 1)[-1], lcsc])
+    n_tbom = write(os.path.join(th, "8051_DevBoard_V2-bom-jlcpcb-tht.csv"),
+                   ["Comment", "Designator", "Footprint", "LCSC Part #"], rows)
+
+    rows, missing = [], []
+    for p in sorted(tht_jlc + sockets, key=lambda p: refkey(p["Reference"])):
+        r = pos[p["Reference"]]
+        side = "T" if r["Side"].strip().lower() in ("top", "front") else "B"
+        c = corr.get(p["LCSC"].strip() or socket_of(p)[2])
+        if c is None or c["Footprint"] != p["Footprint"].split(":", 1)[-1]:
+            missing.append("%s %s" % (p["Reference"], p["LCSC"] or socket_of(p)[2]))
+            c = {"DX": 0, "DY": 0, "Offset": 0}
+        x, y, rot = jlc_place(r, c)
+        rows.append([r["Ref"], "%.4f" % x, "%.4f" % y, side, "%.1f" % rot])
+    if missing:
+        print("!! no JLCPCB rotation entry for a through-hole part "
+              "(run gen/jlcrot.py): " + ", ".join(missing))
+    n_tcpl = write(os.path.join(th, "8051_DevBoard_V2-cpl-jlcpcb-tht.csv"),
+                   ["Designator", "Mid X", "Mid Y", "Layer", "Rotation"], rows)
 
     # --------------------------------------------------------------- DigiKey
     header = ["Quantity", "DigiKey Part Number", "Manufacturer Part Number",
@@ -151,22 +215,24 @@ def main(bom_csv, pos_csv, out):
                          ",".join(q["Reference"] for q in g), desc])
         return rows
 
-    tht = [p for p in parts if not p["LCSC"].strip()]
+    smd_done = set(p["Reference"] for p in smd)
+    tht = [p for p in parts if p["Reference"] not in smd_done]
     rows = dk_rows(tht)
-    sockets = [p for p in parts if p.get("Socket", "").strip()]
-    for p in sockets:
-        m = re.match(r"(\S+)\s*\(DigiKey\s+(\S+)\)", p["Socket"])
-        mpn, dkpn = (m.group(1), m.group(2)) if m else (p["Socket"], "")
+    dk_sockets = [p for p in parts if p.get("Socket", "").strip()]
+    for p in dk_sockets:
+        mpn, dkpn, _ = socket_of(p)
         rows.append([1, dkpn, mpn, "", p["Reference"] + " socket",
                      "IC socket for %s (%s)" % (p["Reference"], p["Value"])])
     n_hand = write(os.path.join(dk, "8051_DevBoard_V2-digikey-handfit.csv"), header, rows)
     n_full = write(os.path.join(dk, "8051_DevBoard_V2-digikey-full.csv"), header,
-                   dk_rows(parts) + rows[len(rows) - len(sockets):])
+                   dk_rows(parts) + rows[len(rows) - len(dk_sockets):])
 
     print("jlcpcb     %d BOM lines, %d placements (%d parts with LCSC numbers)"
           % (n_bom, n_cpl, len(smd)))
+    print("jlcpcb tht %d BOM lines, %d placements (%d through-hole parts + %d socket)"
+          % (n_tbom, n_tcpl, len(tht_jlc), len(sockets)))
     print("digikey    hand-fit list %d lines (%d through-hole parts + %d socket), "
-          "full-board list %d lines" % (n_hand, len(tht), len(sockets), n_full))
+          "full-board list %d lines" % (n_hand, len(tht), len(dk_sockets), n_full))
     missing = [p["Reference"] for p in tht if not p["DigiKey"].strip()]
     if missing:
         print("  !! hand-fit parts without a DigiKey number:", " ".join(missing))
@@ -177,4 +243,4 @@ def main(bom_csv, pos_csv, out):
 
 
 if __name__ == "__main__":
-    sys.exit(main(*sys.argv[1:4]))
+    sys.exit(main(*sys.argv[1:5]))

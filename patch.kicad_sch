@@ -3325,6 +3325,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C68234"
+			(at 66.04 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 66.04 95.25 0)
@@ -3928,6 +3941,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 189.23 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C68234"
 			(at 189.23 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4553,6 +4579,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C68234"
+			(at 312.42 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 312.42 95.25 0)
@@ -5156,6 +5195,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 66.04 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C5383109"
 			(at 66.04 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5882,6 +5934,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 189.23 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C25503139"
 			(at 189.23 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6901,6 +6966,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C68234"
+			(at 312.42 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 312.42 172.72 0)
@@ -7506,6 +7584,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 66.04 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C71397"
 			(at 66.04 231.14 0)
 			(hide yes)
 			(show_name no)

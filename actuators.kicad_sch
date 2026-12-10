@@ -5281,6 +5281,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 123.19 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 123.19 97.79 90)
@@ -5647,6 +5660,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 123.19 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 123.19 143.51 90)
@@ -5816,6 +5842,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 175.26 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 175.26 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6472,6 +6511,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C557666"
+			(at 190.5 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=ED2610-ND"
 			(at 190.5 101.6 0)
@@ -6918,6 +6970,19 @@
 		(property
 			"PartDesc"
 			"3-position screw terminal, 5.08mm pitch, 300V 16A"
+			(at 190.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C557666"
 			(at 190.5 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -7881,6 +7946,19 @@
 		(property
 			"PartDesc"
 			"100uF 25V radial electrolytic, 5x11mm"
+			(at 210.82 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C19270657"
 			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -10112,6 +10190,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C8465"
+			(at 368.3 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=ED2609-ND"
 			(at 368.3 118.11 0)
@@ -10312,6 +10403,19 @@
 		(property
 			"PartDesc"
 			"2-position screw terminal, 5.08mm pitch, 300V 16A"
+			(at 368.3 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C8465"
 			(at 368.3 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -11359,6 +11463,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C49257"
+			(at 80.01 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND"
 			(at 80.01 218.44 0)
@@ -11807,6 +11924,19 @@
 		(property
 			"PartDesc"
 			"1x3 0.1in pin header - servo / 3-wire sensor port"
+			(at 107.95 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49257"
 			(at 107.95 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -12277,6 +12407,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C49257"
+			(at 135.89 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND"
 			(at 135.89 218.44 0)
@@ -12725,6 +12868,19 @@
 		(property
 			"PartDesc"
 			"1x3 0.1in pin header - servo / 3-wire sensor port"
+			(at 163.83 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C49257"
 			(at 163.83 218.44 0)
 			(hide yes)
 			(show_name no)

@@ -3164,6 +3164,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713268"
+			(at 140.97 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 140.97 110.49 0)
@@ -4285,6 +4298,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713270"
+			(at 165.1 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 165.1 140.97 0)
@@ -4538,6 +4564,19 @@
 		(property
 			"PartDesc"
 			"10k cermet trimmer, 25-turn, 3/8in square vertical, THT"
+			(at 228.6 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C118954"
 			(at 228.6 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5319,6 +5358,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713268"
+			(at 261.62 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 261.62 125.73 90)
@@ -5478,6 +5530,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 314.96 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 314.96 121.92 0)
 			(hide yes)
 			(show_name no)

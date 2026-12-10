@@ -50,6 +50,14 @@ def board_parts():
         except KeyError:
             lcsc = ""
         if not lcsc:
+            # A socketed part is fitted as its socket, and the socket's code
+            # rides on the Socket field because it has no symbol of its own.
+            try:
+                m = re.search(r"\(LCSC\s+(\S+?)\)", fp.GetFieldText("Socket"))
+            except KeyError:
+                m = None
+            lcsc = m.group(1) if m else ""
+        if not lcsc:
             continue
         fid = str(fp.GetFPID().GetLibItemName())
         groups.setdefault((lcsc, fid), []).append(fp.GetReference())

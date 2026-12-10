@@ -3856,7 +3856,7 @@
 		)
 		(property
 			"Socket"
-			"110-99-640-41-001000  (DigiKey ED3740-ND)"
+			"110-99-640-41-001000  (DigiKey ED3740-ND) (LCSC C2332)"
 			(at 215.9 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4441,6 +4441,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C19270657"
+			(at 195.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=1189-2237-ND"
 			(at 195.58 91.44 0)
@@ -4792,6 +4805,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 167.64 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 167.64 124.46 0)
@@ -4952,6 +4978,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 167.64 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 167.64 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5133,6 +5172,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 276.86 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 276.86 124.46 0)
@@ -5292,6 +5344,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 276.86 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 276.86 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6931,6 +6996,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 276.86 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713268"
 			(at 276.86 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -9049,6 +9127,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 142.24 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713268"
 			(at 142.24 227.33 0)
 			(hide yes)
 			(show_name no)

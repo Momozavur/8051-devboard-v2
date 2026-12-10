@@ -5589,6 +5589,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 245.11 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 245.11 92.71 0)

@@ -9906,6 +9906,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C49257"
+			(at 302.26 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 302.26 88.9 0)
@@ -11561,6 +11574,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713270"
+			(at 45.72 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 45.72 205.74 0)
@@ -11858,6 +11884,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 81.28 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713270"
 			(at 81.28 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -12177,6 +12216,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713270"
+			(at 116.84 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 116.84 205.74 0)
@@ -12474,6 +12526,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 152.4 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713270"
 			(at 152.4 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13707,6 +13772,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C7117617"
+			(at 170.18 215.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1263-ND"
 			(at 170.18 215.9 90)
@@ -14190,6 +14268,19 @@
 		(property
 			"PartDesc"
 			"5mm red LED, diffused"
+			(at 182.88 215.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C6926004"
 			(at 182.88 215.9 90)
 			(hide yes)
 			(show_name no)

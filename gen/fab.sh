@@ -37,7 +37,12 @@ q "$K" sch export bom -o "$OUT/assembly/${P}-bom-perref.csv" \
    --sort-field Reference "$P.kicad_sch"
 q "$K" pcb export pos -o "$OUT/assembly/${P}-pos-origin.csv" --format csv --units mm \
    --side both --exclude-dnp --use-drill-file-origin "$P.kicad_pcb"
-python3 -I gen/mfgpack.py "$OUT/assembly/${P}-bom-perref.csv" "$OUT/assembly/${P}-pos-origin.csv" "$MFG"
+# Which parts are surface-mount is the board's answer, not a guess from the
+# fields: this list is what splits the two JLCPCB assembly packages.
+q "$K" pcb export pos -o "$OUT/assembly/${P}-pos-smd.csv" --format csv --units mm \
+   --side both --exclude-dnp --use-drill-file-origin --smd-only "$P.kicad_pcb"
+python3 -I gen/mfgpack.py "$OUT/assembly/${P}-bom-perref.csv" \
+   "$OUT/assembly/${P}-pos-origin.csv" "$OUT/assembly/${P}-pos-smd.csv" "$MFG"
 (cd "$OUT/gerbers" && ls | sort | zip -X -q "../../mfg/jlcpcb/${P}-gerbers.zip" -@)
 cat > "$MFG/jlcpcb/ORDER.txt" <<'TXT'
 8051_DevBoard_V2 - JLCPCB order
@@ -83,19 +88,55 @@ ASSEMBLY (top side only, SMD only)
   C319148 (XKB).  If none of them can be placed, delete the J4/J7 line from
   the BOM and the CPL and hand-solder the two connectors - DigiKey stocks the
   GCT part, which is what the footprint was drawn for.
-  Every through-hole part is left for hand assembly and is in the DigiKey list.
   Rotations and centres in the CPL are already converted to JLCPCB's own
   library convention, part by part (gen/jlc_rotations.csv, derived from
   JLCPCB's library drawings): the SOIC, HTSSOP, TQFP, SOT-23-5 and resistor
   array parts turn a quarter, the SOT-23s a half, and the USB-C centre moves
   toward its pins.  Still look at the placement preview before confirming -
   it is the only check that uses JLCPCB's live library.
+
+THROUGH-HOLE ASSEMBLY (optional, tht/ folder)
+  tht/8051_DevBoard_V2-bom-jlcpcb-tht.csv   21 lines, 91 parts
+  tht/8051_DevBoard_V2-cpl-jlcpcb-tht.csv
+  Order this ONLY if you want JLCPCB to solder the through-hole side as
+  well.  It is priced separately: a hand-soldering fee per order plus a fee
+  per joint, and it adds about a day.  Upload these two files together with
+  the surface-mount pair - do not merge them into the SMD BOM, or the whole
+  order gets re-quoted.  Leaving this folder out changes nothing about the
+  rest of the order; the same parts are in the DigiKey hand-fit list.
+  What is in it: every 0.1 in pin header, the two screw terminal pairs, the
+  10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR
+  receiver, the three 100 uF 25 V electrolytics, and U1's DIP-40 socket.
+  The U1 line IS the socket, not the MCU - the AT89S52 pushes into it by
+  hand afterwards.  Every one of these was checked against JLCPCB's own
+  land drawing with gen/jlcfit.py before it went in.
+  What is NOT in it, and why - these stay hand-soldered:
+      SW1-SW21 (20 tactile switches)  JLCPCB has no 6x6 mm through-hole
+                                      tactile switch in stock at all
+      SW3 (8-way DIP switch)          none in their library
+      BT1 (CR2032 holder)             none on this land
+      DS1 (4-digit 7-segment)         none in their library
+      LCD1 (16x2 character LCD)       both listings show zero stock
+      K1, K2 (G5LE-14 DC5 relays)     4 in stock, and their land is 0.44 mm
+                                      off ours
+      C107, C110 (100 uF 50 V)        no 10 mm can on 5.0 mm leads
+      C120, C145 (470 uF 25 V)        only an 8x15 mm part, 2 in stock
+      J8 (barrel jack)                their DC-005 has 5 pads, ours has 3
+      BZ1 (buzzer)                    see the note below
+      U1 (AT89S52), U22 (IMU)         socketed / Standard-only
+  BZ1 does not fit its own footprint.  The board's land is a 7.60 mm lead
+  pitch, but the specified TDK PS1240P02BT is a 5 mm pitch part (PS series
+  datasheet, "Terminal pitch 5").  This is a board error, not a sourcing
+  one: no supplier can fix it, and the part will not drop into those holes
+  by hand either.  Bridge it with wire on this revision.
 TXT
 cat > "$MFG/digikey/ORDER.txt" <<'TXT'
 8051_DevBoard_V2 - DigiKey order
 ================================
   8051_DevBoard_V2-digikey-handfit.csv
-      what JLCPCB does not fit: every through-hole part plus U1's DIP-40 socket.
+      everything the surface-mount order leaves: every through-hole part,
+      U1's DIP-40 socket and U22.  If you also buy JLCPCB's optional
+      through-hole assembly (jlcpcb/tht/), drop the parts listed there.
       Quantities are for ONE board - multiply by the number of boards.
   8051_DevBoard_V2-digikey-full.csv
       the whole board, for building one without JLCPCB assembly.  Four lines

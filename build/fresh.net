@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "8051_DevBoard_V2/8051_DevBoard_V2.kicad_sch")
-		(date "2026-12-09T21:44:19")
+		(source "8051_DevBoard_V2.kicad_sch")
+		(date "2026-12-10T13:03:18")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -1365,6 +1365,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -1394,6 +1396,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -1767,6 +1773,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -1796,6 +1804,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -1851,6 +1863,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -1880,6 +1894,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -1935,6 +1953,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -1964,6 +1984,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -5079,6 +5103,8 @@
 				(field
 					(name "PartDesc") "5mm green LED, diffused")
 				(field
+					(name "LCSC") "C7117617")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1263-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -5108,6 +5134,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm green LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C7117617")
 			)
 			(property
 				(name "Order")
@@ -5163,6 +5193,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -5192,6 +5224,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -5337,6 +5373,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -5366,6 +5404,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -5427,6 +5469,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -5456,6 +5500,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -5517,6 +5565,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -5546,6 +5596,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -5607,6 +5661,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -5636,6 +5692,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -5697,6 +5757,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -5726,6 +5788,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -7560,6 +7626,8 @@
 				(field
 					(name "PartDesc") "100uF 25V radial electrolytic, 5x11mm")
 				(field
+					(name "LCSC") "C19270657")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-2237-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
@@ -7589,6 +7657,10 @@
 			(property
 				(name "PartDesc")
 				(value "100uF 25V radial electrolytic, 5x11mm")
+			)
+			(property
+				(name "LCSC")
+				(value "C19270657")
 			)
 			(property
 				(name "Order")
@@ -8006,6 +8078,8 @@
 				(field
 					(name "PartDesc") "5mm green LED, diffused")
 				(field
+					(name "LCSC") "C7117617")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1263-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -8035,6 +8109,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm green LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C7117617")
 			)
 			(property
 				(name "Order")
@@ -8090,6 +8168,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -8119,6 +8199,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -8174,6 +8258,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -8203,6 +8289,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -8489,6 +8579,8 @@
 				(field
 					(name "PartDesc") "2x3 0.1in header, AVR-ISP pinout")
 				(field
+					(name "LCSC") "C65114")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical")
@@ -8518,6 +8610,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x3 0.1in header, AVR-ISP pinout")
+			)
+			(property
+				(name "LCSC")
+				(value "C65114")
 			)
 			(property
 				(name "Order")
@@ -8585,6 +8681,8 @@
 				(field
 					(name "PartDesc") "2x3 0.1in header, AVR-ISP pinout")
 				(field
+					(name "LCSC") "C65114")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical")
@@ -8614,6 +8712,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x3 0.1in header, AVR-ISP pinout")
+			)
+			(property
+				(name "LCSC")
+				(value "C65114")
 			)
 			(property
 				(name "Order")
@@ -8681,6 +8783,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C225519")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical")
@@ -8710,6 +8814,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C225519")
 			)
 			(property
 				(name "Order")
@@ -8783,6 +8891,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C66690")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical")
@@ -8812,6 +8922,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C66690")
 			)
 			(property
 				(name "Order")
@@ -10973,6 +11087,8 @@
 				(field
 					(name "PartDesc") "100uF 25V radial electrolytic, 5x11mm")
 				(field
+					(name "LCSC") "C19270657")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-2237-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
@@ -11002,6 +11118,10 @@
 			(property
 				(name "PartDesc")
 				(value "100uF 25V radial electrolytic, 5x11mm")
+			)
+			(property
+				(name "LCSC")
+				(value "C19270657")
 			)
 			(property
 				(name "Order")
@@ -11329,6 +11449,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -11358,6 +11480,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -11431,6 +11557,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -11460,6 +11588,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -11533,6 +11665,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -11562,6 +11696,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -11635,6 +11773,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -11664,6 +11804,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -11737,6 +11881,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -11766,6 +11912,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -11821,6 +11971,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -11850,6 +12002,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -12383,7 +12539,7 @@
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=AT89S52-24PU-ND")
 				(field
-					(name "Socket") "110-99-640-41-001000  (DigiKey ED3740-ND)")
+					(name "Socket") "110-99-640-41-001000  (DigiKey ED3740-ND) (LCSC C2332)")
 				(field
 					(name "Footprint") "Package_DIP:DIP-40_W15.24mm_Socket")
 				(field
@@ -12419,7 +12575,7 @@
 			)
 			(property
 				(name "Socket")
-				(value "110-99-640-41-001000  (DigiKey ED3740-ND)")
+				(value "110-99-640-41-001000  (DigiKey ED3740-ND) (LCSC C2332)")
 			)
 			(property
 				(name "Sheetname")
@@ -12676,6 +12832,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -12705,6 +12863,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -12802,6 +12964,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -12831,6 +12995,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -12904,6 +13072,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -12933,6 +13103,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -13030,6 +13204,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -13059,6 +13235,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -13132,6 +13312,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -13161,6 +13343,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -13258,6 +13444,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -13287,6 +13475,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -13360,6 +13552,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -13389,6 +13583,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -13486,6 +13684,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -13515,6 +13715,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -13588,6 +13792,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -13617,6 +13823,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -13714,6 +13924,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -13743,6 +13955,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -13816,6 +14032,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -13845,6 +14063,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -13942,6 +14164,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -13971,6 +14195,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -14068,6 +14296,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -14097,6 +14327,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -14194,6 +14428,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C5383109")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical")
@@ -14223,6 +14459,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C5383109")
 			)
 			(property
 				(name "Order")
@@ -14332,6 +14572,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C25503139")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x16_P2.54mm_Vertical")
@@ -14361,6 +14603,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C25503139")
 			)
 			(property
 				(name "Order")
@@ -14506,6 +14752,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C68234")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
@@ -14535,6 +14783,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C68234")
 			)
 			(property
 				(name "Order")
@@ -14632,6 +14884,8 @@
 				(field
 					(name "PartDesc") "2x20 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C71397")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical")
@@ -14661,6 +14915,10 @@
 			(property
 				(name "PartDesc")
 				(value "2x20 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C71397")
 			)
 			(property
 				(name "Order")
@@ -14956,6 +15214,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -14985,6 +15245,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -15058,6 +15322,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -15087,6 +15353,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -15145,6 +15415,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -15174,6 +15446,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -15247,6 +15523,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -15276,6 +15554,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -15337,6 +15619,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -15366,6 +15650,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -15421,6 +15709,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -15450,6 +15740,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -15505,6 +15799,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -15534,6 +15830,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -17269,6 +17569,8 @@
 				(field
 					(name "PartDesc") "10k cermet trimmer, 25-turn, 3/8in square vertical, THT")
 				(field
+					(name "LCSC") "C118954")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND")
 				(field
 					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
@@ -17298,6 +17600,10 @@
 			(property
 				(name "PartDesc")
 				(value "10k cermet trimmer, 25-turn, 3/8in square vertical, THT")
+			)
+			(property
+				(name "LCSC")
+				(value "C118954")
 			)
 			(property
 				(name "Order")
@@ -17758,6 +18064,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -17787,6 +18095,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -17842,6 +18154,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -17871,6 +18185,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -17926,6 +18244,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -17955,6 +18275,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -18010,6 +18334,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -18039,6 +18365,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -18094,6 +18424,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -18123,6 +18455,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -18178,6 +18514,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -18207,6 +18545,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -18262,6 +18604,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -18291,6 +18635,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -18346,6 +18694,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -18375,6 +18725,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -18430,6 +18784,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -18459,6 +18815,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -18532,6 +18892,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -18561,6 +18923,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -18634,6 +19000,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -18663,6 +19031,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -18718,6 +19090,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -18747,6 +19121,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -18802,6 +19180,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -18831,6 +19211,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -18886,6 +19270,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -18915,6 +19301,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -20735,6 +21125,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -20764,6 +21156,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -23107,6 +23503,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -23136,6 +23534,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -23197,6 +23599,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -23226,6 +23630,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -23299,6 +23707,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -23328,6 +23738,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -23383,6 +23797,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713268")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
@@ -23412,6 +23828,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713268")
 			)
 			(property
 				(name "Order")
@@ -23557,6 +23977,8 @@
 				(field
 					(name "PartDesc") "10k cermet trimmer, 25-turn, 3/8in square vertical, THT")
 				(field
+					(name "LCSC") "C118954")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=3296W-103LF-ND")
 				(field
 					(name "Footprint") "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical")
@@ -23586,6 +24008,10 @@
 			(property
 				(name "PartDesc")
 				(value "10k cermet trimmer, 25-turn, 3/8in square vertical, THT")
+			)
+			(property
+				(name "LCSC")
+				(value "C118954")
 			)
 			(property
 				(name "Order")
@@ -24046,6 +24472,8 @@
 				(field
 					(name "PartDesc") "NPN phototransistor, 3mm clear THT, peak 940nm but broad visible response")
 				(field
+					(name "LCSC") "C264296")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1080-1159-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D3.0mm")
@@ -24075,6 +24503,10 @@
 			(property
 				(name "PartDesc")
 				(value "NPN phototransistor, 3mm clear THT, peak 940nm but broad visible response")
+			)
+			(property
+				(name "LCSC")
+				(value "C264296")
 			)
 			(property
 				(name "Order")
@@ -25442,6 +25874,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -25471,6 +25905,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -26691,6 +27129,8 @@
 				(field
 					(name "PartDesc") "100uF 25V radial electrolytic, 5x11mm")
 				(field
+					(name "LCSC") "C19270657")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=1189-2237-ND")
 				(field
 					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
@@ -26720,6 +27160,10 @@
 			(property
 				(name "PartDesc")
 				(value "100uF 25V radial electrolytic, 5x11mm")
+			)
+			(property
+				(name "LCSC")
+				(value "C19270657")
 			)
 			(property
 				(name "Order")
@@ -27219,6 +27663,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -27248,6 +27694,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -27303,6 +27753,8 @@
 				(field
 					(name "PartDesc") "5mm red LED, diffused")
 				(field
+					(name "LCSC") "C6926004")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=754-1264-ND")
 				(field
 					(name "Footprint") "LED_THT:LED_D5.0mm")
@@ -27332,6 +27784,10 @@
 			(property
 				(name "PartDesc")
 				(value "5mm red LED, diffused")
+			)
+			(property
+				(name "LCSC")
+				(value "C6926004")
 			)
 			(property
 				(name "Order")
@@ -27659,6 +28115,8 @@
 				(field
 					(name "PartDesc") "3-position screw terminal, 5.08mm pitch, 300V 16A")
 				(field
+					(name "LCSC") "C557666")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=ED2610-ND")
 				(field
 					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
@@ -27688,6 +28146,10 @@
 			(property
 				(name "PartDesc")
 				(value "3-position screw terminal, 5.08mm pitch, 300V 16A")
+			)
+			(property
+				(name "LCSC")
+				(value "C557666")
 			)
 			(property
 				(name "Order")
@@ -27746,6 +28208,8 @@
 				(field
 					(name "PartDesc") "3-position screw terminal, 5.08mm pitch, 300V 16A")
 				(field
+					(name "LCSC") "C557666")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=ED2610-ND")
 				(field
 					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
@@ -27775,6 +28239,10 @@
 			(property
 				(name "PartDesc")
 				(value "3-position screw terminal, 5.08mm pitch, 300V 16A")
+			)
+			(property
+				(name "LCSC")
+				(value "C557666")
 			)
 			(property
 				(name "Order")
@@ -27833,6 +28301,8 @@
 				(field
 					(name "PartDesc") "2-position screw terminal, 5.08mm pitch, 300V 16A")
 				(field
+					(name "LCSC") "C8465")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=ED2609-ND")
 				(field
 					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
@@ -27862,6 +28332,10 @@
 			(property
 				(name "PartDesc")
 				(value "2-position screw terminal, 5.08mm pitch, 300V 16A")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
 			)
 			(property
 				(name "Order")
@@ -27917,6 +28391,8 @@
 				(field
 					(name "PartDesc") "2-position screw terminal, 5.08mm pitch, 300V 16A")
 				(field
+					(name "LCSC") "C8465")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=ED2609-ND")
 				(field
 					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
@@ -27946,6 +28422,10 @@
 			(property
 				(name "PartDesc")
 				(value "2-position screw terminal, 5.08mm pitch, 300V 16A")
+			)
+			(property
+				(name "LCSC")
+				(value "C8465")
 			)
 			(property
 				(name "Order")
@@ -28001,6 +28481,8 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -28030,6 +28512,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x3 0.1in pin header - servo / 3-wire sensor port")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -28088,6 +28574,8 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -28117,6 +28605,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x3 0.1in pin header - servo / 3-wire sensor port")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -28175,6 +28667,8 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -28204,6 +28698,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x3 0.1in pin header - servo / 3-wire sensor port")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -28262,6 +28760,8 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -28291,6 +28791,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x3 0.1in pin header - servo / 3-wire sensor port")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Order")
@@ -28349,6 +28853,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C54876673")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical")
@@ -28378,6 +28884,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C54876673")
 			)
 			(property
 				(name "Order")
@@ -30080,6 +30590,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -30109,6 +30621,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -30170,6 +30686,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -30199,6 +30717,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -30260,6 +30782,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713270")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
@@ -30289,6 +30813,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713270")
 			)
 			(property
 				(name "Order")
@@ -30350,6 +30878,8 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
+					(name "LCSC") "C32713272")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
@@ -30379,6 +30909,10 @@
 			(property
 				(name "PartDesc")
 				(value "1x40 0.1in breakaway pin header")
+			)
+			(property
+				(name "LCSC")
+				(value "C32713272")
 			)
 			(property
 				(name "Order")
@@ -31796,6 +32330,8 @@
 				(field
 					(name "PartDesc") "38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT")
 				(field
+					(name "LCSC") "C141632")
+				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=751-1227-ND")
 				(field
 					(name "Footprint") "OptoDevice:Vishay_MINICAST-3Pin")
@@ -31825,6 +32361,10 @@
 			(property
 				(name "PartDesc")
 				(value "38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT")
+			)
+			(property
+				(name "LCSC")
+				(value "C141632")
 			)
 			(property
 				(name "Order")

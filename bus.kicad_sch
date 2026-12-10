@@ -1178,6 +1178,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C68234"
+			(at 60.96 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 60.96 93.98 0)
@@ -1764,6 +1777,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 109.22 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 109.22 92.71 0)
@@ -2155,6 +2181,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 186.69 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C68234"
 			(at 186.69 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -2752,6 +2791,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 234.95 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 234.95 92.71 0)
@@ -3143,6 +3195,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 312.42 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C68234"
 			(at 312.42 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3740,6 +3805,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 360.68 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 360.68 92.71 0)
@@ -4131,6 +4209,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 60.96 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C68234"
 			(at 60.96 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -4728,6 +4819,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 109.22 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 109.22 187.96 0)
@@ -5119,6 +5223,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 186.69 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C68234"
 			(at 186.69 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -5705,6 +5822,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 234.95 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 234.95 187.96 0)
 			(hide yes)
 			(show_name no)

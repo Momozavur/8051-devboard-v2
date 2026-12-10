@@ -6141,6 +6141,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C264296"
+			(at 187.96 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=1080-1159-ND"
 			(at 187.96 205.74 0)

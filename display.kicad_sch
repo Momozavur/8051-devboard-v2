@@ -5040,6 +5040,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 71.12 135.89 0)
@@ -5474,6 +5487,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C49257"
+			(at 71.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 71.12 104.14 0)
@@ -5785,6 +5811,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 125.73 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713268"
 			(at 125.73 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6147,6 +6186,19 @@
 		(property
 			"PartDesc"
 			"10k cermet trimmer, 25-turn, 3/8in square vertical, THT"
+			(at 162.56 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C118954"
 			(at 162.56 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6793,6 +6845,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713268"
+			(at 165.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 165.1 162.56 0)
@@ -7154,6 +7219,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713268"
+			(at 91.44 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 91.44 160.02 0)
@@ -7427,6 +7505,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 191.77 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 191.77 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12747,6 +12838,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 312.42 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713270"
 			(at 312.42 237.49 0)
 			(hide yes)
 			(show_name no)

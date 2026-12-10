@@ -6806,6 +6806,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C19270657"
+			(at 133.35 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=1189-2237-ND"
 			(at 133.35 116.84 0)
@@ -9928,6 +9941,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C65114"
+			(at 109.22 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND"
 			(at 109.22 204.47 0)
@@ -11113,6 +11139,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C225519"
+			(at 289.56 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S2011EC-20-ND"
 			(at 289.56 129.54 0)
@@ -11477,6 +11516,19 @@
 		(property
 			"PartDesc"
 			"2x3 0.1in header, AVR-ISP pinout"
+			(at 373.38 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C65114"
 			(at 373.38 127 0)
 			(hide yes)
 			(show_name no)
@@ -12287,6 +12339,19 @@
 		(property
 			"PartDesc"
 			"2x20 0.1in breakaway pin header"
+			(at 297.18 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C66690"
 			(at 297.18 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -13731,6 +13796,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C7117617"
+			(at 347.98 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1263-ND"
 			(at 347.98 210.82 90)
@@ -14161,6 +14239,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 365.76 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 365.76 210.82 90)
@@ -14580,6 +14671,19 @@
 		(property
 			"PartDesc"
 			"5mm red LED, diffused"
+			(at 383.54 210.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C6926004"
 			(at 383.54 210.82 90)
 			(hide yes)
 			(show_name no)

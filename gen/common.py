@@ -52,9 +52,10 @@ def part(key, mpn, mfr, dkpn, desc="", ds="", order=None, lcsc=""):
     term = order or (dkpn if dkpn and " " not in dkpn else mpn)
     P[key] = {"MPN": mpn, "Manufacturer": mfr, "DigiKey": dkpn,
               "PartDesc": desc, "Datasheet": ds, "Order": dk_url(term)}
-    # Every surface-mount line carries the LCSC order code as well, checked
-    # against a live LCSC stock listing - see docs/BOM_NOTES.md.  A part with
-    # no LCSC code is through-hole and is ordered from DigiKey.
+    # An LCSC code means JLCPCB can fit the part, surface-mount or through-
+    # hole; each one is checked against a live stock listing and against their
+    # own land drawing (gen/jlcfit.py) - see docs/BOM_NOTES.md.  A part with
+    # no code is hand-fitted and is ordered from DigiKey.
     if lcsc:
         P[key]["LCSC"] = lcsc
     return P[key]
@@ -65,7 +66,8 @@ part("MCU", "AT89S52-24PU", "Microchip", "AT89S52-24PU-ND",
      "https://ww1.microchip.com/downloads/en/DeviceDoc/doc1919.pdf")
 part("SOCKET40", "110-99-640-41-001000", "Mill-Max", "ED3740-ND",
      "Machined DIP-40 socket, 0.600in rows",
-     "https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/110-99-640-41-001000/102877")
+     "https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/110-99-640-41-001000/102877",
+     lcsc="C2332")
 # LCSC carries no 11.0592 MHz part from ECS, Abracon or CTS in any usable
 # quantity (all under ten pieces), so the baud-rate crystal is the one brand
 # that is actually stocked deep.  ECS-110.5-20-5PX-TR is the DigiKey-side
@@ -125,7 +127,8 @@ part("ADC", "MCP3208-CI/SL", "Microchip", "MCP3208-CI/SL-ND",
 # precise voltage when the point of the exercise is reading a precise count.
 part("TRIM10K", "3296W-1-103LF", "Bourns", "3296W-103LF-ND",
      "10k cermet trimmer, 25-turn, 3/8in square vertical, THT",
-     "https://www.bourns.com/docs/Product-Datasheets/3296.pdf")
+     "https://www.bourns.com/docs/Product-Datasheets/3296.pdf",
+     lcsc="C118954")
 part("TACT", "TL1105F160Q", "E-Switch", "EG1827-ND",
      "6x6mm tactile switch, THT, 160gf",
      "https://configured-product-images.s3.amazonaws.com/Datasheets/TL1105.pdf")
@@ -136,9 +139,31 @@ part("BUZZ", "PS1240P02BT", "TDK", "445-2525-1-ND",
      "Piezo transducer, EXTERNALLY DRIVEN (needs a square wave), 4kHz, THT",
      "https://product.tdk.com/en/search/sw_piezo/sw_piezo/piezo-buzzer/info?part_no=PS1240P02BT")
 part("LEDR", "WP7113ID", "Kingbright", "754-1264-ND", "5mm red LED, diffused",
-     "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf")
+     "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf",
+     lcsc="C6926004")
 part("LEDG", "WP7113GD", "Kingbright", "754-1263-ND", "5mm green LED, diffused",
-     "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113GD.pdf")
+     "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113GD.pdf",
+     lcsc="C7117617")
+
+# JLCPCB sells 0.1 in headers cut to length, so the breakaway strips
+# (HDR1X40 / HDR2X20 / HDR1X3 / ISPHDR) take their order code from the
+# footprint rather than from the part: one part entry covers every size.
+# Each is a plain square-pin header on the same land as ours, checked with
+# gen/jlcfit.py against JLCPCB's own drawing.
+HDR_LCSC = {
+    "PinHeader_1x02_P2.54mm_Vertical": "C32713268",
+    "PinHeader_1x03_P2.54mm_Vertical": "C49257",
+    "PinHeader_1x04_P2.54mm_Vertical": "C32713270",
+    "PinHeader_1x06_P2.54mm_Vertical": "C32713272",
+    "PinHeader_1x08_P2.54mm_Vertical": "C54876673",
+    "PinHeader_2x02_P2.54mm_Vertical": "C66690",
+    "PinHeader_2x03_P2.54mm_Vertical": "C65114",
+    "PinHeader_2x04_P2.54mm_Vertical": "C225519",
+    "PinHeader_2x07_P2.54mm_Vertical": "C71397",
+    "PinHeader_2x08_P2.54mm_Vertical": "C68234",
+    "PinHeader_2x10_P2.54mm_Vertical": "C5383109",
+    "PinHeader_2x16_P2.54mm_Vertical": "C25503139",
+}
 
 FP = {
     # Rev B is SMD by default.  res() and cap() with no explicit footprint
@@ -436,7 +461,8 @@ part("ISPHDR", "PRPC003DAAN-RC", "Sullins", "S2011EC-03-ND",
      "https://www.digikey.com/en/products/result?keywords=S2011EC-03-ND")
 part("C100U", "25YXJ100M5X11", "Rubycon", "1189-2237-ND",
      "100uF 25V radial electrolytic, 5x11mm",
-     "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf")
+     "https://www.rubycon.co.jp/en/catalog/e_pdfs/aluminum/e_yxj.pdf",
+     lcsc="C19270657")
 part("C100N", "C320C104K5R5TA", "KEMET", "399-4264-ND",
      "100nF 50V X7R radial, 2.54mm lead spacing",
      "https://search.kemet.com/component-edge/download/datasheet/C315C104K5R5TA.pdf")
@@ -612,7 +638,8 @@ part("NTC10K", "NTCS0805E3103FHT", "Vishay", "BC3395CT-ND",
      lcsc="C3195213")
 part("PHOTO", "PT334-6C", "Everlight", "1080-1159-ND",
      "NPN phototransistor, 3mm clear THT, peak 940nm but broad visible response",
-     "https://everlighteurope.com/custom/files/datasheets/DMO-0000079.pdf")
+     "https://everlighteurope.com/custom/files/datasheets/DMO-0000079.pdf",
+     lcsc="C264296")
 part("RTC", "DS3231MZ+TRL", "Analog Devices", "175-DS3231MZ+TRLCT-ND",
      "I2C RTC with integrated MEMS resonator, +/-5ppm, SOIC-8, battery backup",
      "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231M.pdf",
@@ -647,15 +674,18 @@ part("HBRIDGE", "DRV8833PWPR", "Texas Instruments", "296-29434-1-ND",
      lcsc="C50506")
 part("TERM2", "OSTTC022162", "On Shore Technology", "ED2609-ND",
      "2-position screw terminal, 5.08mm pitch, 300V 16A",
-     "https://www.on-shore.com/wp-content/uploads/2019/01/osttc.pdf")
+     "https://www.on-shore.com/wp-content/uploads/2019/01/osttc.pdf",
+     lcsc="C8465")
 part("TERM3", "OSTTC032162", "On Shore Technology", "ED2610-ND",
      "3-position screw terminal, 5.08mm pitch, 300V 16A",
-     "https://www.on-shore.com/wp-content/uploads/2019/01/osttc.pdf")
+     "https://www.on-shore.com/wp-content/uploads/2019/01/osttc.pdf",
+     lcsc="C557666")
 
 # --- external I/O --------------------------------------------------------
 part("IRRX", "TSOP38238", "Vishay", "751-1227-ND",
      "38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT",
-     "https://www.vishay.com/docs/82491/tsop382.pdf")
+     "https://www.vishay.com/docs/82491/tsop382.pdf",
+     lcsc="C141632")
 part("HDR1X3", "PRPC003SAAN-RC", "Sullins", "S1011EC-03-ND",
      "1x3 0.1in pin header - servo / 3-wire sensor port",
      "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")

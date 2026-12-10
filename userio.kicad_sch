@@ -3759,6 +3759,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 40.64 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 40.64 129.54 90)
@@ -4101,6 +4114,19 @@
 		(property
 			"PartDesc"
 			"5mm red LED, diffused"
+			(at 63.5 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C6926004"
 			(at 63.5 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -4465,6 +4491,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 86.36 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 86.36 129.54 90)
@@ -4807,6 +4846,19 @@
 		(property
 			"PartDesc"
 			"5mm red LED, diffused"
+			(at 109.22 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C6926004"
 			(at 109.22 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -5171,6 +5223,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 132.08 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 132.08 129.54 90)
@@ -5513,6 +5578,19 @@
 		(property
 			"PartDesc"
 			"5mm red LED, diffused"
+			(at 154.94 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C6926004"
 			(at 154.94 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -5877,6 +5955,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 177.8 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 177.8 129.54 90)
@@ -6230,6 +6321,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C6926004"
+			(at 200.66 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=754-1264-ND"
 			(at 200.66 129.54 90)
@@ -6476,6 +6580,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713268"
+			(at 45.72 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 45.72 99.06 0)
@@ -6699,6 +6816,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 25.4 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C54876673"
 			(at 25.4 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8404,6 +8534,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C54876673"
+			(at 365.76 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 365.76 128.27 0)
@@ -9394,6 +9537,19 @@
 			)
 		)
 		(property
+			"LCSC"
+			"C32713268"
+			(at 66.04 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
 			"Order"
 			"https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND"
 			(at 66.04 198.12 0)
@@ -9617,6 +9773,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 106.68 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713268"
 			(at 106.68 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -11808,6 +11977,19 @@
 		(property
 			"PartDesc"
 			"1x40 0.1in breakaway pin header"
+			(at 274.32 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property
+			"LCSC"
+			"C32713268"
 			(at 274.32 193.04 0)
 			(hide yes)
 			(show_name no)
