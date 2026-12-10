@@ -94,15 +94,27 @@ fuses, TVS, Schottky, inductor, LDO, NTC, crystals and every IC.
 
 Two parts are not about the fee:
 
-* J4, J7: JLCPCB rejected the GCT USB4105-GF-A listing (C3020560, oversold -
-  its pre-sale count is negative) and then the HCTL HC-TYPE-C-16P-01A listing
-  (C2894897) as unavailable for assembly. They now use XKB U262-161N-4BVC11
-  (C319148, 30 k in stock). KiCad's XKB and GCT footprints put all 16 pads
-  within 0.01 mm of each other and the shell slots within 0.03 mm, so the
-  board is unchanged and GCT stays the DigiKey-side part. Fallback with the
-  same land: C22383468 (SHOU HAN SH-U262-161N-4BVC11). The schematic Value of
-  J4/J7 is "USB-C 16P" rather than the GCT part number so the BOM line cannot
-  be matched back to the out-of-stock listing.
+* J4, J7: JLCPCB has rejected three listings for these two connectors as
+  unavailable for assembly - C3020560 (GCT USB4105-GF-A, oversold: its
+  pre-sale count is negative), C2894897 (HCTL) and C319148 (XKB). Nothing in
+  their parts API predicts it: library type, stock, pre-sale count, minimum
+  patch quantity and the preferred flag are all the same on listings they
+  place and listings they reject, and in the upload that rejected a connector
+  showing 30,616 in stock they placed Extended parts showing 2,689. Their
+  search stock is not assembly stock.
+
+  So the choice is made on the two things that can be checked from here, the
+  recommended land and the depth of the listing. J4/J7 now use SHOU HAN
+  TYPE-C 16PIN 2MD(073) (C2765186, ~1,090,000 in stock). Its datasheet land
+  is pad-for-pad the GCT footprint already on the board: 12 pads spanning
+  4.17 to 5.32 mm from the rear shell slot, eight 0.30 mm wide and four
+  0.60 mm, 2.10 x 1.70 mm front shell slots, 1.80 x 1.40 mm rear slots and
+  0.65 mm posts at 3.68 mm. SHOU HAN TYPE-C16PIN (C393939, ~411,000) publishes
+  the identical drawing and is the first fallback; Kinghelm KH-TYPE-C-16P
+  (C709357, ~232,000) is next but its land was not checked. The board is
+  unchanged either way and GCT stays the DigiKey-side part. The schematic
+  Value of J4/J7 is "USB-C 16P" rather than a part number so the BOM line
+  cannot be matched back to a rejected listing.
 * U22 is a JLCPCB "Standard only" part in every LGA IMU they stock - LSM6DSL,
   DSO, DSM, DSR, DSOX, DS3TR-C, ISM330DLC, BMI160, BMI270, ICM-42670,
   ICM-20600, QMI8658, MPU-6500 and LSM6DSV16X were all checked. One

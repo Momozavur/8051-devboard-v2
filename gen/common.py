@@ -83,9 +83,9 @@ part("BRIDGE", "ATMEGA32U4-AU", "Microchip", "ATMEGA32U4-AU-ND",
      "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
      lcsc="C44854")
 part("USBC", "USB4105-GF-A", "GCT", "2073-USB4105-GF-ACT-ND",
-     "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern",
+     "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits SHOU HAN TYPE-C 16PIN 2MD(073), same recommended land",
      "https://gct.co/files/specs/usb4105-spec.pdf",
-     lcsc="C319148")
+     lcsc="C2765186")
 part("JACK", "PJ-002AH", "Same Sky", "CP-002AH-ND",
      "Barrel jack 2.1x5.5mm, 5A, THT right angle",
      "https://www.cuidevices.com/product/resource/pj-002ah.pdf")
@@ -660,9 +660,9 @@ part("HDR1X3", "PRPC003SAAN-RC", "Sullins", "S1011EC-03-ND",
      "1x3 0.1in pin header - servo / 3-wire sensor port",
      "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 part("USBC2", "USB4105-GF-A", "GCT", "2073-USB4105-GF-ACT-ND",
-     "USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern",
+     "USB Type-C receptacle, second position: PD power inlet - LCSC fits SHOU HAN TYPE-C 16PIN 2MD(073), same recommended land",
      "https://gct.co/files/specs/usb4105-spec.pdf",
-     lcsc="C319148")
+     lcsc="C2765186")
 
 
 # ---------------------------------------------------------------- Rev B FP

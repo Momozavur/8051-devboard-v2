@@ -14853,7 +14853,7 @@
 		)
 		(property
 			"PartDesc"
-			"USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern"
+			"USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits SHOU HAN TYPE-C 16PIN 2MD(073), same recommended land"
 			(at 287.02 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -14879,7 +14879,7 @@
 		)
 		(property
 			"LCSC"
-			"C319148"
+			"C2765186"
 			(at 287.02 59.69 0)
 			(hide yes)
 			(show_name no)

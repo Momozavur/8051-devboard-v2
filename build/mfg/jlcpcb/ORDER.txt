@@ -27,10 +27,20 @@ ASSEMBLY (top side only, SMD only)
   Standard assembly.  It is in the DigiKey hand-fit list instead.  To have
   JLCPCB fit it, switch the order to Standard and add one BOM line:
   U22, C2655100.
-  J4/J7 are XKB U262-161N-4BVC11 (C319148).  If that listing runs out,
-  C22383468 (SHOU HAN SH-U262-161N-4BVC11) has the same land pattern.  Do
-  not go back to C3020560 (GCT USB4105-GF-A) or C2894897 (HCTL): JLCPCB
-  rejected both as unavailable.
+  J4/J7 are SHOU HAN TYPE-C 16PIN 2MD(073) (C2765186).  JLCPCB has rejected
+  three earlier listings for these two as unavailable, and nothing in their
+  parts API predicts it, so if it happens again just put the next code into
+  the BOM's LCSC column.  Each of these publishes the same recommended land
+  as the footprint on the board - 12 pads from 4.17 to 5.32 mm, 2.10x1.70
+  front slots, 1.80x1.40 rear slots, 0.65 mm posts - checked datasheet by
+  datasheet:
+      C2765186  SHOU HAN  TYPE-C 16PIN 2MD(073)  ~1,090,000 in stock
+      C393939   SHOU HAN  TYPE-C16PIN            ~411,000
+      C709357   Kinghelm  KH-TYPE-C-16P          ~232,000  (land not checked)
+  Already rejected: C3020560 (GCT USB4105-GF-A, oversold), C2894897 (HCTL),
+  C319148 (XKB).  If none of them can be placed, delete the J4/J7 line from
+  the BOM and the CPL and hand-solder the two connectors - DigiKey stocks the
+  GCT part, which is what the footprint was drawn for.
   Every through-hole part is left for hand assembly and is in the DigiKey list.
   Check the rotation of polarised parts (diodes, ICs, the USB-C and crystal
   footprints) in the placement preview before confirming - KiCad's zero

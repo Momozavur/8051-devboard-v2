@@ -25,7 +25,7 @@
 "PORT1","J1","Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",""
 "PORT0","J2","Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",""
 "PORT3","J3","Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",""
-"USB-C 16P","J4,J7","Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal","C319148"
+"USB-C 16P","J4,J7","Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal","C2765186"
 "PORT2","J5","Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",""
 "ALE/PSEN","J6","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",""
 "PJ-002AH","J8","Connector_BarrelJack:BarrelJack_Horizontal",""

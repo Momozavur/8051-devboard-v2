@@ -62455,7 +62455,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C319148"
+		(property "LCSC" "C2765186"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62467,7 +62467,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern"
+		(property "PartDesc" "USB Type-C receptacle, second position: PD power inlet - LCSC fits SHOU HAN TYPE-C 16PIN 2MD(073), same recommended land"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88302,7 +88302,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C319148"
+		(property "LCSC" "C2765186"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88314,7 +88314,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern"
+		(property "PartDesc" "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits SHOU HAN TYPE-C 16PIN 2MD(073), same recommended land"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
