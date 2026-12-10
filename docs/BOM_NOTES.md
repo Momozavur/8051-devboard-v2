@@ -260,6 +260,37 @@ export. They have to agree. The first Economic quote was uploaded with
 absolute gerbers and an aux-origin placement file, and JLCPCB's preview drew
 every part 30 mm right and 295 mm above the board outline.
 
+## JLCPCB placement rotation
+
+JLCPCB reads the rotation in the placement file against its own library
+drawing of each part, and that zero point is set part by part (their rule is
+"zero orientation matches the orientation in the tape"), so it is not the
+same as KiCad's and cannot be fixed per package. The community correction
+tables do not even agree with each other (SOT-23 is -90 in one, 180 in the
+other; QFN-24 is 270 or 90 in both, but the CYPD3177's own drawing matches
+KiCad as is).
+
+`gen/jlcrot.py` therefore pulls JLCPCB's library drawing (the EasyEDA
+footprint) for every LCSC number on the board, matches its pads by number
+against the KiCad footprint, finds the quarter turn that maps one onto the
+other, and writes `gen/jlc_rotations.csv` with the rotation offset and
+JLCPCB's centre point for each part. `gen/mfgpack.py` applies both when it
+writes the placement file and prints a `!!` line for any LCSC number without
+an entry. What it found:
+
+| Parts | Correction |
+|---|---|
+| SOIC-8/14/16/18W, SOIC-8 with pad, HTSSOP-16, TQFP-44, SOT-23-5, 4x0603 resistor arrays | rotation + 270 |
+| SOT-23 (Q1-Q7, Q20, Q21) | rotation + 180 |
+| USB-C J4/J7 (SHOU HAN C2765186) | rotation as is; centre moved 1.30 mm toward the pin row |
+| QFN-24, diodes D102/D103, crystals, inductor, fuses, 0805/1206/1210 passives | as is |
+
+The diodes were checked for polarity too: JLCPCB's pad 1 is the cathode on
+the left, the same as KiCad's `D_SMA`/`D_SMC`. Re-run `gen/jlcrot.py` after
+any part swap. JLCPCB's placement preview, which uses their live library, is
+still the last check before confirming an order; their FAQ also says that
+where the preview and the silkscreen disagree they follow the silkscreen.
+
 ## Checks that must pass before a release
 
 | Command | Expected |
@@ -280,7 +311,8 @@ every part 30 mm right and 295 mm above the board outline.
 | `<kicad-python> gen/fixup.py` | `0 left for the router`, and `kicad-cli pcb drc` then reports only the five intentional bus-pair courtyard overlaps |
 | `<kicad-python> gen/silkpatch.py` | idempotent: a second run reports `0 servo pin names raised` and leaves DRC unchanged |
 | `<kicad-python> gen/paritypatch.py` | idempotent: a second run reports `footprint ids completed: 0   fields added: 0` |
-| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 54 BOM lines, 204 placements`, `digikey hand-fit list 24 lines (123 through-hole parts + 1 socket)`, no `!!` lines |
+| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
+| `<kicad-python> -I gen/jlcrot.py check` | `--- rotation problems: 0`: every LCSC number in the assembly has an entry in `gen/jlc_rotations.csv` that still matches JLCPCB's library drawing |
 | `<kicad-python> gen/fidpatch.py` | idempotent: a second run reports `0 added, 0 moved, 3 already in place`; FID1-3 are board-only, so the BOM stays at 143 lines / 327 parts and the position file at 327 rows |
 | `kicad-cli pcb drc --refill-zones --schematic-parity` | 5 x `courtyards_overlap` (the bus pairs); 12 x `lib_footprint_mismatch` (JP40-JP49, whose own silk the generator replaces with one box per pair, and U11/U31, whose thermal-via drills it opens to 0.3 mm); 4 x `net_conflict` on LCD1 (pins A1/A2/K1/K2 are no-connects on the symbol and have no pad - the backlight is pins 15/16); `0 unconnected items` |
 | `<kicad-python> gen/pcbreport.py` | `unrouted  0 connection(s)` |

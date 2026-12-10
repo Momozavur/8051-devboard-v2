@@ -9,16 +9,24 @@ export, and every coordinate from the position export.
 
 JLCPCB builds the surface-mount side: every line with an LCSC number.  Their
 BOM and placement files list only those parts, so nothing unmatched shows up
-in the order.  DigiKey gets the rest - the through-hole parts, which are
+in the order.  Their placement file wants each part's rotation and centre as
+their own library draws it, which differs from KiCad's per part (an SOIC is a
+quarter turn off, a SOT-23 a half turn, the USB-C's centre sits toward its
+pins): gen/jlc_rotations.csv, made by gen/jlcrot.py from JLCPCB's library
+data, carries the correction for every LCSC number, and a part without one
+is reported as a "!!" line rather than guessed.  DigiKey gets the rest - the through-hole parts, which are
 hand-fitted by design, plus U1's socket - and, as a second list, the whole
 board for anyone building one without JLCPCB.  Mounting holes, test points
 and fiducials are board-only and in neither.
 """
 import csv
+import math
 import os
 import re
 import sys
 from urllib.parse import unquote
+
+ROTATIONS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "jlc_rotations.csv")
 
 
 def read(path):
@@ -66,10 +74,23 @@ def header_rows(footprint):
     return int(m.group(2)) if m else 0
 
 
+def jlc_place(r, corr):
+    """(Mid X, Mid Y, Rotation) for JLCPCB from a KiCad position row and the
+    part's correction: KiCad's rotation plus the offset, and KiCad's centre
+    moved to JLCPCB's centre point (dx, dy in the footprint frame, y down),
+    turned with the part.  The position file is y-up."""
+    x, y, rot = float(r["PosX"]), float(r["PosY"]), float(r["Rot"])
+    dx, dy = float(corr["DX"]), float(corr["DY"])
+    a = math.radians(rot)
+    bx, by = dx * math.cos(a) + dy * math.sin(a), -dx * math.sin(a) + dy * math.cos(a)
+    return x + bx, y - by, (rot + float(corr["Offset"])) % 360
+
+
 def main(bom_csv, pos_csv, out):
     parts = [p for p in read(bom_csv)
              if p.get("DNP", "") == "" and p.get("ExcludeFromBOM", "") == ""]
     pos = dict((r["Ref"], r) for r in read(pos_csv))
+    corr = dict((r["LCSC"], r) for r in read(ROTATIONS))
     jl = os.path.join(out, "jlcpcb")
     dk = os.path.join(out, "digikey")
     os.makedirs(jl, exist_ok=True)
@@ -85,10 +106,18 @@ def main(bom_csv, pos_csv, out):
                   ["Comment", "Designator", "Footprint", "LCSC Part #"], rows)
 
     rows = []
+    missing = []
     for p in sorted(smd, key=lambda p: refkey(p["Reference"])):
         r = pos[p["Reference"]]
         side = "T" if r["Side"].strip().lower() in ("top", "front") else "B"
-        rows.append([r["Ref"], "%.4f" % float(r["PosX"]), "%.4f" % float(r["PosY"]), side, "%.1f" % float(r["Rot"])])
+        c = corr.get(p["LCSC"].strip())
+        if c is None or c["Footprint"] != p["Footprint"].split(":", 1)[-1]:
+            missing.append("%s %s" % (p["Reference"], p["LCSC"]))
+            c = {"DX": 0, "DY": 0, "Offset": 0}
+        x, y, rot = jlc_place(r, c)
+        rows.append([r["Ref"], "%.4f" % x, "%.4f" % y, side, "%.1f" % rot])
+    if missing:
+        print("!! no JLCPCB rotation entry (run gen/jlcrot.py): " + ", ".join(missing))
     n_cpl = write(os.path.join(jl, "8051_DevBoard_V2-cpl-jlcpcb.csv"),
                   ["Designator", "Mid X", "Mid Y", "Layer", "Rotation"], rows)
 

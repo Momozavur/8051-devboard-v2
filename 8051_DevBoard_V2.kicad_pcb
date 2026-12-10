@@ -106081,7 +106081,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "4c02f512-e6c1-4529-bcaa-a549f92e56ba")
+		(uuid "c4b25e86-888a-4fa5-b54d-957708fec6f7")
 	)
 	(gr_poly
 		(pts
@@ -106094,7 +106094,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "df1e26e0-4b05-4f3c-a436-6f50b7777cb2")
+		(uuid "e945ac44-b114-4e61-a44c-72db1f736a07")
 	)
 	(gr_poly
 		(pts
@@ -106114,7 +106114,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "010f16d3-b514-4e3c-b9bf-1e64add6d905")
+		(uuid "b1b739cc-69ba-44bc-92a8-3bc5c5515da0")
 	)
 	(gr_line
 		(start 32 32)
@@ -107104,7 +107104,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "c632939a-34a7-43fa-92d3-0fb700a65bf6")
+		(uuid "94aee92e-13cb-4ee9-89bc-662398e710ef")
 	)
 	(gr_line
 		(start 328 248.5)
@@ -107114,7 +107114,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "c9a43612-d458-4e25-a571-f5739cd1daa6")
+		(uuid "fab11e7f-e4a1-4406-b938-496463cdef0d")
 	)
 	(gr_line
 		(start 328 272.5)
@@ -107124,7 +107124,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "e786c031-3f33-4a40-bf19-984ca3599afd")
+		(uuid "3401d57a-3e33-45ac-819f-b99224aaa4ef")
 	)
 	(gr_arc
 		(start 30 33)

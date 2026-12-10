@@ -84,9 +84,12 @@ ASSEMBLY (top side only, SMD only)
   the BOM and the CPL and hand-solder the two connectors - DigiKey stocks the
   GCT part, which is what the footprint was drawn for.
   Every through-hole part is left for hand assembly and is in the DigiKey list.
-  Check the rotation of polarised parts (diodes, ICs, the USB-C and crystal
-  footprints) in the placement preview before confirming - KiCad's zero
-  rotation and LCSC's do not always agree.
+  Rotations and centres in the CPL are already converted to JLCPCB's own
+  library convention, part by part (gen/jlc_rotations.csv, derived from
+  JLCPCB's library drawings): the SOIC, HTSSOP, TQFP, SOT-23-5 and resistor
+  array parts turn a quarter, the SOT-23s a half, and the USB-C centre moves
+  toward its pins.  Still look at the placement preview before confirming -
+  it is the only check that uses JLCPCB's live library.
 TXT
 cat > "$MFG/digikey/ORDER.txt" <<'TXT'
 8051_DevBoard_V2 - DigiKey order
