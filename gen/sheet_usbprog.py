@@ -263,7 +263,7 @@ def build(lib):
     box(sh, (246.38, 30.48), (398.0, 93.98), "usb",
         "USB-C PROGRAM / CONSOLE INLET")
     j7 = sh.symbol("Connector:USB_C_Receptacle_USB2.0_16P", "J7",
-                   P["USBC"]["MPN"], at=(287.02, 59.69),
+                   "USB-C 16P", at=(287.02, 59.69),
                    footprint="Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
                    ref_at=(274.32, 43.18), val_at=(274.32, 45.72),
                    ref_justify="right", val_justify="right",

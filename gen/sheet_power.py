@@ -43,7 +43,7 @@ def build(lib):
 
     # ------------------------------------------------- USB-C PD receptacle
     j2 = sh.symbol("Connector:USB_C_Receptacle_USB2.0_16P", "J4",
-                   P["USBC2"]["MPN"], at=(53.34, 106.68),
+                   "USB-C 16P", at=(53.34, 106.68),
                    footprint="Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
                    ref_at=(33.02, 67.31), val_at=(33.02, 69.85),
                    ref_justify="left", val_justify="left",

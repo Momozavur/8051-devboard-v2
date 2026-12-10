@@ -13,9 +13,9 @@ echo "== kicad-cli $("$K" version)"
 echo "== gerbers"
 q "$K" pcb export gerbers -o "$OUT/gerbers/" \
    --layers F.Cu,In1.Cu,In2.Cu,B.Cu,F.Paste,B.Paste,F.SilkS,B.SilkS,F.Mask,B.Mask,Edge.Cuts,F.Fab,B.Fab \
-   --subtract-soldermask --precision 6 "$P.kicad_pcb"
+   --subtract-soldermask --precision 6 --use-drill-file-origin "$P.kicad_pcb"
 echo "== drill"
-q "$K" pcb export drill -o "$OUT/gerbers/" --format excellon --drill-origin absolute \
+q "$K" pcb export drill -o "$OUT/gerbers/" --format excellon --drill-origin plot \
    --excellon-units mm --excellon-zeros-format decimal --excellon-separate-th \
    --generate-map --map-format gerberx2 "$P.kicad_pcb"
 echo "== position"
@@ -55,15 +55,25 @@ PCB
 ASSEMBLY (top side only, SMD only)
   8051_DevBoard_V2-bom-jlcpcb.csv   Comment / Designator / Footprint / LCSC Part #
   8051_DevBoard_V2-cpl-jlcpcb.csv   Designator / Mid X / Mid Y / Layer / Rotation
-  Coordinates are in mm from the board's bottom-left corner.
+  Gerbers, drills and the placement file all use one origin: the board's
+  bottom-left corner.  If the placement preview puts the parts off the board,
+  the gerbers and the CPL were made with different origins - regenerate with
+  gen/fab.sh rather than nudging the CPL.
+  Every line is Economic-eligible, so this order can go as Economic.
+  25 of the 53 lines are Basic (no loading fee); the rest are Extended
+  because JLCPCB has no Basic part in that value/package (crystals, fuses,
+  33 pF, 8.2 nF, 10 uF/50 V 1210, the buck divider resistors) or because it
+  is an IC.
+  U22 (LSM6DSOTR) is deliberately NOT in this BOM.  Every LGA IMU at JLCPCB
+  is a "Standard only" part, so leaving it in would force the whole order to
+  Standard assembly.  It is in the DigiKey hand-fit list instead.  To have
+  JLCPCB fit it, switch the order to Standard and add one BOM line:
+  U22, C2655100.
+  J4/J7 are XKB U262-161N-4BVC11 (C319148).  If that listing runs out,
+  C22383468 (SHOU HAN SH-U262-161N-4BVC11) has the same land pattern.  Do
+  not go back to C3020560 (GCT USB4105-GF-A) or C2894897 (HCTL): JLCPCB
+  rejected both as unavailable.
   Every through-hole part is left for hand assembly and is in the DigiKey list.
-  Library type: 25 of the 54 lines are Basic (no loading fee); the rest are
-  Extended because JLCPCB has no Basic part in that value/package (crystals,
-  fuses, 33 pF, 8.2 nF, 10 uF/50 V 1210, the buck divider resistors) or
-  because it is an IC.
-  U22 (LSM6DSOTR) is a "Standard only" part - every LGA IMU at JLCPCB is.
-  For Economic assembly untick U22 and leave it unfitted (or fit it later
-  with hot air); for Standard assembly it can stay in.
   Check the rotation of polarised parts (diodes, ICs, the USB-C and crystal
   footprints) in the placement preview before confirming - KiCad's zero
   rotation and LCSC's do not always agree.

@@ -88,10 +88,10 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "J1","PORT1","PinHeader_1x08_P2.54mm_Vertical",40.000000,-136.000000,90.000000,top
 "J2","PORT0","PinHeader_1x08_P2.54mm_Vertical",86.000000,-136.000000,90.000000,top
 "J3","PORT3","PinHeader_1x08_P2.54mm_Vertical",40.000000,-152.000000,90.000000,top
-"J4","USB4105-GF-A","USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",34.225000,-50.000000,-90.000000,top
+"J4","USB-C 16P","USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",34.225000,-50.000000,-90.000000,top
 "J5","PORT2","PinHeader_1x08_P2.54mm_Vertical",86.000000,-152.000000,90.000000,top
 "J6","ALE/PSEN","PinHeader_1x02_P2.54mm_Vertical",118.725000,-138.000000,90.000000,top
-"J7","USB4105-GF-A","USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",190.000000,-34.225000,180.000000,top
+"J7","USB-C 16P","USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",190.000000,-34.225000,180.000000,top
 "J8","PJ-002AH","BarrelJack_Horizontal",44.045000,-75.000000,0.000000,top
 "J9","+5V","PinHeader_1x04_P2.54mm_Vertical",90.000000,-84.000000,90.000000,top
 "J10","GND","PinHeader_1x04_P2.54mm_Vertical",106.000000,-84.000000,90.000000,top

@@ -83,9 +83,9 @@ part("BRIDGE", "ATMEGA32U4-AU", "Microchip", "ATMEGA32U4-AU-ND",
      "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf",
      lcsc="C44854")
 part("USBC", "USB4105-GF-A", "GCT", "2073-USB4105-GF-ACT-ND",
-     "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern",
+     "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern",
      "https://gct.co/files/specs/usb4105-spec.pdf",
-     lcsc="C2894897")
+     lcsc="C319148")
 part("JACK", "PJ-002AH", "Same Sky", "CP-002AH-ND",
      "Barrel jack 2.1x5.5mm, 5A, THT right angle",
      "https://www.cuidevices.com/product/resource/pj-002ah.pdf")
@@ -625,9 +625,8 @@ part("CR2032", "CR2032", "Panasonic", "P189-ND", "CR2032 3V lithium coin cell",
 # LSM6DSO is pin-for-pin compatible with the LSM6DSL/LSM6DSM it replaces
 # (ST AN5192), so the stock LSM6DSL symbol is the right one to draw it with.
 part("IMU", "LSM6DSOTR", "STMicroelectronics", "497-18181-1-ND",
-     "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly",
-     "https://www.st.com/resource/en/datasheet/lsm6dso.pdf",
-     lcsc="C2655100")
+     "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)",
+     "https://www.st.com/resource/en/datasheet/lsm6dso.pdf")
 part("NFET", "BSS138", "onsemi", "BSS138CT-ND",
      "N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic)",
      "https://www.onsemi.com/pdf/datasheet/bss138-d.pdf",
@@ -660,9 +659,9 @@ part("HDR1X3", "PRPC003SAAN-RC", "Sullins", "S1011EC-03-ND",
      "1x3 0.1in pin header - servo / 3-wire sensor port",
      "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 part("USBC2", "USB4105-GF-A", "GCT", "2073-USB4105-GF-ACT-ND",
-     "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern",
+     "USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern",
      "https://gct.co/files/specs/usb4105-spec.pdf",
-     lcsc="C2894897")
+     lcsc="C319148")
 
 
 # ---------------------------------------------------------------- Rev B FP

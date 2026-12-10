@@ -7879,7 +7879,7 @@
 		)
 		(property
 			"PartDesc"
-			"6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly"
+			"6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)"
 			(at 205.74 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7905,7 +7905,7 @@
 		)
 		(property
 			"LCSC"
-			"C2655100"
+			""
 			(at 205.74 190.5 0)
 			(hide yes)
 			(show_name no)

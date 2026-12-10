@@ -21,5 +21,6 @@ Quantity,DigiKey Part Number,Manufacturer Part Number,Manufacturer,Customer Refe
 20,EG1827-ND,TL1105F160Q,E-Switch,"SW1,SW2,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21","6x6mm tactile switch, THT, 160gf"
 1,CT2088-ND,208-8,CTS,SW3,"8-position DIP switch, THT, 0.1in"
 1,AT89S52-24PU-ND,AT89S52-24PU,Microchip,U1,"8051 MCU, 8K ISP Flash, 24MHz, PDIP-40"
+1,497-18181-1-ND,LSM6DSOTR,STMicroelectronics,U22,"6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)"
 1,751-1227-ND,TSOP38238,Vishay,U32,"38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT"
 1,ED3740-ND,110-99-640-41-001000,,U1 socket,IC socket for U1 (AT89S52-24PU)

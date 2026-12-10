@@ -62380,7 +62380,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "USB-C 16P"
 			(at 0 5 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62455,7 +62455,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2894897"
+		(property "LCSC" "C319148"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62467,7 +62467,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern"
+		(property "PartDesc" "USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71459,7 +71459,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2655100"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71471,7 +71471,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly"
+		(property "PartDesc" "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88227,7 +88227,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "USB-C 16P"
 			(at 0 5 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -88302,7 +88302,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2894897"
+		(property "LCSC" "C319148"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88314,7 +88314,7 @@
 				)
 			)
 		)
-		(property "PartDesc" "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern"
+		(property "PartDesc" "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

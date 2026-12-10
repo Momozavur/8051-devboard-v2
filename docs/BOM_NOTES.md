@@ -51,9 +51,9 @@ rewrote the schematics. The things to know:
 
 `gen/fab.sh` writes the two BOMs a build actually uses into `build/fab/assembly/`:
 the full one above, and a JLCPCB one (Comment, Designator, Footprint, LCSC
-Part #). On the JLCPCB one, 89 of the 143 lines have no LCSC code - all of
-them through-hole parts, which this board hand-fits by design - and only the
-54 surface-mount lines are for the pick-and-place. The DIP-40 socket for U1
+Part #). On the JLCPCB one, 90 of the 143 lines have no LCSC code - the
+through-hole parts, which this board hand-fits by design, plus the IMU U22 -
+and the 53 remaining surface-mount lines are for the pick-and-place. The DIP-40 socket for U1
 is named in U1's `Socket` field, not as a BOM line of its own, so add it to
 the order by hand.
 
@@ -88,24 +88,34 @@ C121 8.2 nF (Basic only in 0603); C101/C111-C113 10 uF 50 V 1210 (the Basic
 Basic AO3401A is rated +/-12 V gate-source, the input can be 24 V); the
 fuses, TVS, Schottky, inductor, LDO, NTC, crystals and every IC.
 
-Two parts changed for stock rather than fee:
+Two parts are not about the fee:
 
-* J4, J7: the GCT USB4105-GF-A listing (C3020560) showed no JLCPCB stock.
-  HCTL HC-TYPE-C-16P-01A (C2894897) is the same 16-pin hybrid land pattern -
-  KiCad ships both footprints, pads within 0.07 mm, identical shell slots -
-  so the board is unchanged and the GCT part stays the DigiKey-side part.
-  XKB U262-161N-4BVC11 (C319148) fits the same pattern if HCTL runs out.
-* U22 LSM6DSOTR is a JLCPCB "Standard only" part. So is every other LGA IMU
-  in their catalogue (LSM6DSL/DSM/DSR/DS3TR-C, BMI160/270, ICM-42670, QMI8658,
-  MPU-6500), so there is no Economic-eligible substitute. Untick U22 for an
-  Economic order and fit it later, or take Standard assembly.
+* J4, J7: JLCPCB rejected the GCT USB4105-GF-A listing (C3020560, oversold -
+  its pre-sale count is negative) and then the HCTL HC-TYPE-C-16P-01A listing
+  (C2894897) as unavailable for assembly. They now use XKB U262-161N-4BVC11
+  (C319148, 30 k in stock). KiCad's XKB and GCT footprints put all 16 pads
+  within 0.01 mm of each other and the shell slots within 0.03 mm, so the
+  board is unchanged and GCT stays the DigiKey-side part. Fallback with the
+  same land: C22383468 (SHOU HAN SH-U262-161N-4BVC11). The schematic Value of
+  J4/J7 is "USB-C 16P" rather than the GCT part number so the BOM line cannot
+  be matched back to the out-of-stock listing.
+* U22 LSM6DSOTR is a JLCPCB "Standard only" part, and so is every other LGA
+  IMU in their catalogue - LSM6DSL, DSM, DSR, DSOX, DS3TR-C, ISM330DLC,
+  BMI160, BMI270, ICM-42670, ICM-20600, QMI8658, MPU-6500 and LSM6DSV16X were
+  all checked. One Standard-only line forces the whole order to Standard
+  assembly, so U22 carries no LCSC field: it is off the JLCPCB BOM and
+  placement file and sits in the DigiKey hand-fit list. Fit it by hand with
+  hot air, or order Standard assembly and add the line `U22, C2655100`.
+  A future revision could use an IMU in a leaded package instead; there is no
+  drop-in for the LGA-14 land.
 
 ## LCSC
 
-Every surface-mount line also carries an `LCSC` field, so the board can be
-ordered as a JLCPCB assembly job without a hand-matching pass. All 54 of them
-were checked against a live LCSC stock listing on 2026-12-08 and against
-JLCPCB's own parts search on 2026-12-09: the order code resolves to the part
+Every assembled line carries an `LCSC` field, so the board can be ordered as
+a JLCPCB assembly job without a hand-matching pass. All 53 of them were
+checked against a live LCSC stock listing on 2026-12-08 and against JLCPCB's
+own parts search on 2026-12-09, which is also where the Basic/Extended and
+Standard-only flags come from: the order code resolves to the part
 named in `PartDesc`, from that manufacturer, with stock on hand.
 
 Where the part that was already in the design had no LCSC stock, it was
@@ -224,6 +234,16 @@ PWR_FLAG (`Power output`). All three are correct design:
 
 They are left visible rather than hidden behind ERC exclusions: a reader
 should see that those pins are grounded on purpose.
+
+## Fabrication file origin
+
+The gerbers, the drill files and the JLCPCB placement file are all exported
+against the board's bottom-left corner (the aux/drill origin, set at page
+30, 295 mm): `--use-drill-file-origin` on the gerber export, `--drill-origin
+plot` on the drill export, and `--use-drill-file-origin` on the position
+export. They have to agree. The first Economic quote was uploaded with
+absolute gerbers and an aux-origin placement file, and JLCPCB's preview drew
+every part 30 mm right and 295 mm above the board outline.
 
 ## Checks that must pass before a release
 

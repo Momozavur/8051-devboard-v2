@@ -4322,7 +4322,7 @@
 		)
 		(property
 			"Value"
-			"USB4105-GF-A"
+			"USB-C 16P"
 			(at 33.02 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4400,7 +4400,7 @@
 		)
 		(property
 			"PartDesc"
-			"USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern"
+			"USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern"
 			(at 53.34 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4426,7 +4426,7 @@
 		)
 		(property
 			"LCSC"
-			"C2894897"
+			"C319148"
 			(at 53.34 106.68 0)
 			(hide yes)
 			(show_name no)

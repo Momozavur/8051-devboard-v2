@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "8051_DevBoard_V2/8051_DevBoard_V2.kicad_sch")
-		(date "2026-12-09T18:30:27")
+		(date "2026-12-09T21:06:07")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -1526,7 +1526,7 @@
 		)
 		(comp
 			(ref "J4")
-			(value "USB4105-GF-A")
+			(value "USB-C 16P")
 			(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
 			(datasheet "https://gct.co/files/specs/usb4105-spec.pdf")
 			(fields
@@ -1537,11 +1537,11 @@
 				(field
 					(name "DigiKey") "2073-USB4105-GF-ACT-ND")
 				(field
-					(name "PartDesc") "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
+					(name "PartDesc") "USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=2073-USB4105-GF-ACT-ND")
 				(field
-					(name "LCSC") "C2894897")
+					(name "LCSC") "C319148")
 				(field
 					(name "Role") "PD POWER IN - no data")
 				(field
@@ -1571,7 +1571,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "USB Type-C receptacle, second position: PD power inlet - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
+				(value "USB Type-C receptacle, second position: PD power inlet - LCSC fits XKB U262-161N-4BVC11, identical land pattern")
 			)
 			(property
 				(name "Order")
@@ -1579,7 +1579,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C2894897")
+				(value "C319148")
 			)
 			(property
 				(name "Role")
@@ -8335,7 +8335,7 @@
 		)
 		(comp
 			(ref "J7")
-			(value "USB4105-GF-A")
+			(value "USB-C 16P")
 			(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
 			(datasheet "https://gct.co/files/specs/usb4105-spec.pdf")
 			(fields
@@ -8346,11 +8346,11 @@
 				(field
 					(name "DigiKey") "2073-USB4105-GF-ACT-ND")
 				(field
-					(name "PartDesc") "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
+					(name "PartDesc") "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=2073-USB4105-GF-ACT-ND")
 				(field
-					(name "LCSC") "C2894897")
+					(name "LCSC") "C319148")
 				(field
 					(name "Role") "DATA + 5V LOGIC")
 				(field
@@ -8380,7 +8380,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits HCTL HC-TYPE-C-16P-01A, same land pattern")
+				(value "USB Type-C receptacle, USB2.0, SMT + THT shield legs - LCSC fits XKB U262-161N-4BVC11, identical land pattern")
 			)
 			(property
 				(name "Order")
@@ -8388,7 +8388,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C2894897")
+				(value "C319148")
 			)
 			(property
 				(name "Role")
@@ -26562,11 +26562,12 @@
 				(field
 					(name "DigiKey") "497-18181-1-ND")
 				(field
-					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly")
+					(name "PartDesc") "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=497-18181-1-ND")
 				(field
-					(name "LCSC") "C2655100")
+					(name "LCSC")
+				)
 				(field
 					(name "Footprint") "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y")
 				(field
@@ -26594,7 +26595,7 @@
 			)
 			(property
 				(name "PartDesc")
-				(value "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - JLCPCB Standard-only part (all LGA IMUs are); untick for Economic assembly")
+				(value "6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C2655100 if you order Standard)")
 			)
 			(property
 				(name "Order")
@@ -26602,7 +26603,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C2655100")
+				(value "")
 			)
 			(property
 				(name "Sheetname")
