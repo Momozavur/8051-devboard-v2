@@ -320,6 +320,27 @@ is the other special case: it has no symbol, so its code rides on U1's
 `Socket` field, and the U1 line in the through-hole BOM is the socket, with
 the MCU pushed in by hand afterwards.
 
+There are three ways to order, and the files for each are generated
+together so they never disagree:
+
+| Order | Upload | Then buy from DigiKey |
+|---|---|---|
+| surface-mount only (Economic) | `jlcpcb/` BOM + CPL | `digikey/…-handfit.csv`, 25 lines: every through-hole part, the socket, U22 |
+| both sides | `jlcpcb/full/` BOM + CPL, 74 lines / 294 parts | `digikey/…-remainder.csv`, 12 lines / 34 parts |
+| no assembly | nothing | `digikey/…-full.csv`, the whole board |
+
+The merged package decides nothing on its own: a part is in it exactly when
+it is in the surface-mount or the through-hole package.
+
+JLCPCB's order page showed zero stock for the first header picks for 1x02,
+1x03 and 1x08 while the parts API reported tens of thousands for each. That
+API figure is LCSC's shelf, not JLCPCB's assembly stock, and no field in the
+API tracks the order page (every field was compared between the rejected
+headers and parts the same page accepted). Those three are now other
+makers' parts, and `ORDER.txt` carries a ranked fallback list for every
+header size so the next rejection is a one-cell edit in the BOM, not a
+regeneration.
+
 | In the through-hole package | Not in it |
 |---|---|
 | every 0.1 in pin header (12 sizes), both screw terminal sizes, the 10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR receiver, the three 100 uF 25 V cans, U1's socket | the 20 tactile switches and the DIP switch (JLCPCB stocks no through-hole tactile or DIP switch), the CR2032 holder, the 7-segment display, the LCD module, the two relays, the 100 uF 50 V and 470 uF 25 V cans, the barrel jack, the buzzer |
@@ -361,9 +382,9 @@ next one. This is the reason BZ1 is absent from the through-hole package.
 | `<kicad-python> gen/fixup.py` | `0 left for the router`, and `kicad-cli pcb drc` then reports only the five intentional bus-pair courtyard overlaps |
 | `<kicad-python> gen/silkpatch.py` | idempotent: a second run reports `0 servo pin names raised` and leaves DRC unchanged |
 | `<kicad-python> gen/paritypatch.py` | idempotent: a second run reports `footprint ids completed: 0   fields added: 0` |
-| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `jlcpcb tht 21 BOM lines, 91 placements (90 through-hole parts + 1 socket)`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
+| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `jlcpcb tht 21 BOM lines, 91 placements (90 through-hole parts + 1 socket)`, `jlcpcb full 74 BOM lines, 294 placements; digikey remainder 12 lines (34 parts)`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
 | `<kicad-python> -I gen/jlcrot.py check` | `--- rotation problems: 0`: every LCSC number in the assembly has an entry in `gen/jlc_rotations.csv` that still matches JLCPCB's library drawing |
-| `<kicad-python> -I gen/jlcfit.py` | `--- land-pattern mismatches: 0` over `gen/jlc_tht.csv`, except the four rows kept there as a record of what was rejected |
+| `<kicad-python> -I gen/jlcfit.py` | `--- rows disagreeing with the Expect column: 0` over `gen/jlc_tht.csv`, which also keeps the rejected candidates on record |
 | `python3 -I gen/thtfix.py` | idempotent: a second run reports `LCSC fields added: 0   changed: 0` |
 | `<kicad-python> gen/fidpatch.py` | idempotent: a second run reports `0 added, 0 moved, 3 already in place`; FID1-3 are board-only, so the BOM stays at 143 lines / 327 parts and the position file at 327 rows |
 | `kicad-cli pcb drc --refill-zones --schematic-parity` | 5 x `courtyards_overlap` (the bus pairs); 12 x `lib_footprint_mismatch` (JP40-JP49, whose own silk the generator replaces with one box per pair, and U11/U31, whose thermal-via drills it opens to 0.3 mm); 4 x `net_conflict` on LCD1 (pins A1/A2/K1/K2 are no-connects on the symbol and have no pad - the backlight is pins 15/16); `0 unconnected items` |

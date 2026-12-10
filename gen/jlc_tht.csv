@@ -1,9 +1,12 @@
 Footprint,LCSC,MPN,Expect,Note
-PinHeader_1x02_P2.54mm_Vertical,C32713268,HX PZ2.54-1x2P ZZ,fits,in the through-hole package
-PinHeader_1x03_P2.54mm_Vertical,C49257,2.54-1*3PPin,fits,in the through-hole package
+PinHeader_1x02_P2.54mm_Vertical,C27985187,HC-PZ254-11.5L-1x2PZ,fits,in the through-hole package
+PinHeader_1x02_P2.54mm_Vertical,C32713268,HX PZ2.54-1x2P ZZ,fits,REJECTED by the order page - stock 0 (land fits)
+PinHeader_1x03_P2.54mm_Vertical,C27985188,HC-PZ254-11.5L-1x3PZ,fits,in the through-hole package
+PinHeader_1x03_P2.54mm_Vertical,C49257,2.54-1*3PPin,fits,REJECTED by the order page - stock 0 (land fits)
 PinHeader_1x04_P2.54mm_Vertical,C32713270,HX PZ2.54-1x4P ZZ,fits,in the through-hole package
 PinHeader_1x06_P2.54mm_Vertical,C32713272,HX PZ2.54-1x6P ZZ,fits,in the through-hole package
-PinHeader_1x08_P2.54mm_Vertical,C54876673,PZ2.54-1x8PZZ-L11.5,fits,in the through-hole package
+PinHeader_1x08_P2.54mm_Vertical,C32713274,HX PZ2.54-1x8P ZZ,fits,in the through-hole package
+PinHeader_1x08_P2.54mm_Vertical,C54876673,PZ2.54-1x8PZZ-L11.5,fits,REJECTED by the order page - stock 0 (land fits)
 PinHeader_2x02_P2.54mm_Vertical,C66690,2.54-2*2PPin,fits,in the through-hole package
 PinHeader_2x03_P2.54mm_Vertical,C65114,2.54-2*3PPin,fits,in the through-hole package
 PinHeader_2x04_P2.54mm_Vertical,C225519,A2541WV-2x4P,fits,in the through-hole package

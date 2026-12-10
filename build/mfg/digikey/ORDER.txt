@@ -5,6 +5,11 @@
       U1's DIP-40 socket and U22.  If you also buy JLCPCB's optional
       through-hole assembly (jlcpcb/tht/), drop the parts listed there.
       Quantities are for ONE board - multiply by the number of boards.
+  8051_DevBoard_V2-digikey-remainder.csv
+      what is left when JLCPCB fits both sides (jlcpcb/full/): the 20
+      tactile switches, the DIP switch, the CR2032 holder, the 7-segment
+      display, the LCD, the two relays, four electrolytics, the barrel jack,
+      the buzzer, the AT89S52 for its socket, and U22.  12 lines, 34 parts.
   8051_DevBoard_V2-digikey-full.csv
       the whole board, for building one without JLCPCB assembly.  Four lines
       (Y1, Y2, F12, F13) are LCSC-only parts; their DigiKey equivalents are

@@ -129,6 +129,7 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
         rows.append([val, ",".join(p["Reference"] for p in ps), fp.split(":", 1)[-1], lcsc])
     n_bom = write(os.path.join(jl, "8051_DevBoard_V2-bom-jlcpcb.csv"),
                   ["Comment", "Designator", "Footprint", "LCSC Part #"], rows)
+    smd_bom_rows = rows
 
     rows = []
     missing = []
@@ -145,6 +146,7 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
         print("!! no JLCPCB rotation entry (run gen/jlcrot.py): " + ", ".join(missing))
     n_cpl = write(os.path.join(jl, "8051_DevBoard_V2-cpl-jlcpcb.csv"),
                   ["Designator", "Mid X", "Mid Y", "Layer", "Rotation"], rows)
+    smd_cpl_rows = rows
 
     # ------------------------------------------------ JLCPCB, through-hole
     th = os.path.join(jl, "tht")
@@ -168,6 +170,7 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
         rows.append([mpn, p["Reference"], p["Footprint"].split(":", 1)[-1], lcsc])
     n_tbom = write(os.path.join(th, "8051_DevBoard_V2-bom-jlcpcb-tht.csv"),
                    ["Comment", "Designator", "Footprint", "LCSC Part #"], rows)
+    tht_bom_rows = rows
 
     rows, missing = [], []
     for p in sorted(tht_jlc + sockets, key=lambda p: refkey(p["Reference"])):
@@ -184,6 +187,20 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
               "(run gen/jlcrot.py): " + ", ".join(missing))
     n_tcpl = write(os.path.join(th, "8051_DevBoard_V2-cpl-jlcpcb-tht.csv"),
                    ["Designator", "Mid X", "Mid Y", "Layer", "Rotation"], rows)
+    tht_cpl_rows = rows
+
+    # ------------------------------------------ JLCPCB, both sides in one
+    # The same lines as the two packages above, in one BOM and one CPL, for
+    # an order where JLCPCB fits everything it can.  Nothing new is decided
+    # here: a part is in this file exactly when it is in one of the two.
+    fu = os.path.join(jl, "full")
+    os.makedirs(fu, exist_ok=True)
+    n_fbom = write(os.path.join(fu, "8051_DevBoard_V2-bom-jlcpcb-full.csv"),
+                   ["Comment", "Designator", "Footprint", "LCSC Part #"], smd_bom_rows + tht_bom_rows)
+    n_fcpl = write(os.path.join(fu, "8051_DevBoard_V2-cpl-jlcpcb-full.csv"),
+                   ["Designator", "Mid X", "Mid Y", "Layer", "Rotation"],
+                   sorted(smd_cpl_rows + tht_cpl_rows, key=lambda r: refkey(r[0])))
+    jlc_all = set(p["Reference"] for p in smd + tht_jlc + sockets)
 
     # --------------------------------------------------------------- DigiKey
     header = ["Quantity", "DigiKey Part Number", "Manufacturer Part Number",
@@ -224,6 +241,10 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
         rows.append([1, dkpn, mpn, "", p["Reference"] + " socket",
                      "IC socket for %s (%s)" % (p["Reference"], p["Value"])])
     n_hand = write(os.path.join(dk, "8051_DevBoard_V2-digikey-handfit.csv"), header, rows)
+    # What is left when JLCPCB fits both sides: the parts no package covers.
+    # U1 is in it as the MCU (its socket is JLCPCB's), U22 as the IMU.
+    rest = [p for p in parts if p["Reference"] not in jlc_all or socket_of(p)[2]]
+    n_rest = write(os.path.join(dk, "8051_DevBoard_V2-digikey-remainder.csv"), header, dk_rows(rest))
     n_full = write(os.path.join(dk, "8051_DevBoard_V2-digikey-full.csv"), header,
                    dk_rows(parts) + rows[len(rows) - len(dk_sockets):])
 
@@ -231,6 +252,8 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
           % (n_bom, n_cpl, len(smd)))
     print("jlcpcb tht %d BOM lines, %d placements (%d through-hole parts + %d socket)"
           % (n_tbom, n_tcpl, len(tht_jlc), len(sockets)))
+    print("jlcpcb full %d BOM lines, %d placements; digikey remainder %d lines (%d parts)"
+          % (n_fbom, n_fcpl, n_rest, len(rest)))
     print("digikey    hand-fit list %d lines (%d through-hole parts + %d socket), "
           "full-board list %d lines" % (n_hand, len(tht), len(dk_sockets), n_full))
     missing = [p["Reference"] for p in tht if not p["DigiKey"].strip()]

@@ -149,13 +149,18 @@ part("LEDG", "WP7113GD", "Kingbright", "754-1263-ND", "5mm green LED, diffused",
 # (HDR1X40 / HDR2X20 / HDR1X3 / ISPHDR) take their order code from the
 # footprint rather than from the part: one part entry covers every size.
 # Each is a plain square-pin header on the same land as ours, checked with
-# gen/jlcfit.py against JLCPCB's own drawing.
+# gen/jlcfit.py against JLCPCB's own drawing.  JLCPCB's order page showed
+# zero assembly stock for the first picks of 1x02, 1x03 and 1x08 (hanxia
+# C32713268, BOOMELE C49257, SHOU HAN C54876673) although their parts API
+# reported tens of thousands - that figure is LCSC's shelf, not JLCPCB's -
+# so those three are now other makers' parts, and ORDER.txt carries a ranked
+# fallback for every size.
 HDR_LCSC = {
-    "PinHeader_1x02_P2.54mm_Vertical": "C32713268",
-    "PinHeader_1x03_P2.54mm_Vertical": "C49257",
+    "PinHeader_1x02_P2.54mm_Vertical": "C27985187",
+    "PinHeader_1x03_P2.54mm_Vertical": "C27985188",
     "PinHeader_1x04_P2.54mm_Vertical": "C32713270",
     "PinHeader_1x06_P2.54mm_Vertical": "C32713272",
-    "PinHeader_1x08_P2.54mm_Vertical": "C54876673",
+    "PinHeader_1x08_P2.54mm_Vertical": "C32713274",
     "PinHeader_2x02_P2.54mm_Vertical": "C66690",
     "PinHeader_2x03_P2.54mm_Vertical": "C65114",
     "PinHeader_2x04_P2.54mm_Vertical": "C225519",

@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "8051_DevBoard_V2.kicad_sch")
-		(date "2026-12-10T13:03:18")
+		(date "2026-12-10T13:18:29")
 		(tool "Eeschema 10.0.4")
 		(sheet
 			(number "1")
@@ -1773,7 +1773,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -1807,7 +1807,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -1863,7 +1863,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -1897,7 +1897,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -1953,7 +1953,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -1987,7 +1987,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -5757,7 +5757,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -5791,7 +5791,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -11449,7 +11449,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -11483,7 +11483,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -11557,7 +11557,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -11591,7 +11591,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -11665,7 +11665,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -11699,7 +11699,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -11773,7 +11773,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -11807,7 +11807,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -11881,7 +11881,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -11915,7 +11915,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -11971,7 +11971,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -12005,7 +12005,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -12964,7 +12964,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -12998,7 +12998,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -13204,7 +13204,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -13238,7 +13238,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -13444,7 +13444,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -13478,7 +13478,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -13684,7 +13684,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -13718,7 +13718,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -13924,7 +13924,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -13958,7 +13958,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -15214,7 +15214,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -15248,7 +15248,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -15322,7 +15322,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -15356,7 +15356,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -15415,7 +15415,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -15449,7 +15449,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -15619,7 +15619,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -15653,7 +15653,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -15709,7 +15709,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -15743,7 +15743,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -15799,7 +15799,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -15833,7 +15833,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -18784,7 +18784,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -18818,7 +18818,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -18892,7 +18892,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -18926,7 +18926,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -19000,7 +19000,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -19034,7 +19034,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -19090,7 +19090,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -19124,7 +19124,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -19180,7 +19180,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -19214,7 +19214,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -19270,7 +19270,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -19304,7 +19304,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -21125,7 +21125,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -21159,7 +21159,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -23599,7 +23599,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -23633,7 +23633,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")
@@ -23707,7 +23707,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -23741,7 +23741,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -23797,7 +23797,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C32713268")
+					(name "LCSC") "C27985187")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -23831,7 +23831,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C32713268")
+				(value "C27985187")
 			)
 			(property
 				(name "Order")
@@ -28481,7 +28481,7 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
@@ -28515,7 +28515,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -28574,7 +28574,7 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
@@ -28608,7 +28608,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -28667,7 +28667,7 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
@@ -28701,7 +28701,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -28760,7 +28760,7 @@
 				(field
 					(name "PartDesc") "1x3 0.1in pin header - servo / 3-wire sensor port")
 				(field
-					(name "LCSC") "C49257")
+					(name "LCSC") "C27985188")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-03-ND")
 				(field
@@ -28794,7 +28794,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C49257")
+				(value "C27985188")
 			)
 			(property
 				(name "Order")
@@ -28853,7 +28853,7 @@
 				(field
 					(name "PartDesc") "1x40 0.1in breakaway pin header")
 				(field
-					(name "LCSC") "C54876673")
+					(name "LCSC") "C32713274")
 				(field
 					(name "Order") "https://www.digikey.com/en/products/result?keywords=S1011EC-40-ND")
 				(field
@@ -28887,7 +28887,7 @@
 			)
 			(property
 				(name "LCSC")
-				(value "C54876673")
+				(value "C32713274")
 			)
 			(property
 				(name "Order")

@@ -95,6 +95,16 @@ ASSEMBLY (top side only, SMD only)
   toward its pins.  Still look at the placement preview before confirming -
   it is the only check that uses JLCPCB's live library.
 
+BOTH SIDES IN ONE ORDER (full/ folder)
+  full/8051_DevBoard_V2-bom-jlcpcb-full.csv   74 lines, 294 parts
+  full/8051_DevBoard_V2-cpl-jlcpcb-full.csv
+  The surface-mount files and the through-hole files merged, for an order
+  where JLCPCB fits everything it can: upload this pair instead of the two
+  above.  Expect the quote to add the hand-soldering fee and the per-joint
+  fee for the 91 through-hole placements.  What it leaves - 34 parts on 12
+  lines - is in digikey/8051_DevBoard_V2-digikey-remainder.csv; that list
+  and the reasons are under THROUGH-HOLE ASSEMBLY below.
+
 THROUGH-HOLE ASSEMBLY (optional, tht/ folder)
   tht/8051_DevBoard_V2-bom-jlcpcb-tht.csv   21 lines, 91 parts
   tht/8051_DevBoard_V2-cpl-jlcpcb-tht.csv
@@ -104,6 +114,28 @@ THROUGH-HOLE ASSEMBLY (optional, tht/ folder)
   the surface-mount pair - do not merge them into the SMD BOM, or the whole
   order gets re-quoted.  Leaving this folder out changes nothing about the
   rest of the order; the same parts are in the DigiKey hand-fit list.
+  The headers.  JLCPCB's order page showed zero stock for the first picks
+  for 1x02, 1x03 and 1x08 while their parts API reported tens of thousands:
+  that API figure is LCSC's shelf, not JLCPCB's assembly stock, and nothing
+  in the API predicts the order page.  Those three are now other makers'
+  parts.  If any header shows 0 again, put the next code from this list
+  into the LCSC column of the BOM - they are all plain square-pin 2.54 mm
+  headers on the same land, checked drawing by drawing with gen/jlcfit.py.
+      size  in the BOM  maker          part                        fallbacks, in order
+      1x02  C27985187   Hong Cheng     HC-PZ254-11.5L-1x2PZ        then C2905434, C42431798, C56434579
+      1x03  C27985188   Hong Cheng     HC-PZ254-11.5L-1x3PZ        then C32713269, C2932698, C42431836
+      1x04  C32713270   hanxia         HX PZ2.54-1x4P ZZ           then C53055674, C27985189, C42431808
+      1x06  C32713272   hanxia         HX PZ2.54-1x6P ZZ           then C37208, C27985191, C56434583
+      1x08  C32713274   hanxia         HX PZ2.54-1x8P ZZ           then C27985192, C2905487, C55629815
+      2x02  C66690      BOOMELE(Boom P 2.54-2*2PPin                then C56434768, C32713275, C225517
+      2x03  C65114      BOOMELE(Boom P 2.54-2*3PPin                then C42431837, C32713276, C41375945
+      2x04  C225519     CJT(Changjiang A2541WV-2x4P                then C32713277, C27985200, C53055679
+      2x07  C71397      BOOMELE(Boom P 2.54-2*7PPin                then C32713280, C42431823, C5298387
+      2x08  C68234      BOOMELE(Boom P 2.54-2*8PPin                then C42431811, C32713281, C779499
+      2x10  C5383109    HanElectricity 2541WV-2x10P                then C42372518, C41375951, C53055677
+      2x16  C25503139   HanElectricity 2541WV-2x16P                then C56131778, C5157639, C20615532
+  Already rejected by the order page: C32713268 (1x02), C49257 (1x03),
+  C54876673 (1x08).
   What is in it: every 0.1 in pin header, the two screw terminal pairs, the
   10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR
   receiver, the three 100 uF 25 V electrolytics, and U1's DIP-40 socket.
@@ -138,6 +170,11 @@ cat > "$MFG/digikey/ORDER.txt" <<'TXT'
       U1's DIP-40 socket and U22.  If you also buy JLCPCB's optional
       through-hole assembly (jlcpcb/tht/), drop the parts listed there.
       Quantities are for ONE board - multiply by the number of boards.
+  8051_DevBoard_V2-digikey-remainder.csv
+      what is left when JLCPCB fits both sides (jlcpcb/full/): the 20
+      tactile switches, the DIP switch, the CR2032 holder, the 7-segment
+      display, the LCD, the two relays, four electrolytics, the barrel jack,
+      the buzzer, the AT89S52 for its socket, and U22.  12 lines, 34 parts.
   8051_DevBoard_V2-digikey-full.csv
       the whole board, for building one without JLCPCB assembly.  Four lines
       (Y1, Y2, F12, F13) are LCSC-only parts; their DigiKey equivalents are
