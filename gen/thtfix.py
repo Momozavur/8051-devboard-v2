@@ -11,8 +11,14 @@ checked against JLCPCB's own drawing with gen/jlcfit.py.
 
 Codes come from two places.  Most are on the part itself in common.py.  The
 0.1 in headers share one part entry across every size, so theirs are keyed by
-footprint in common.HDR_LCSC.  U1's socket code rides on its Socket field,
-since the socket has no symbol of its own.  Idempotent.
+footprint in common.HDR_LCSC - and that table is only applied when
+common.HDR_ON_JLC is on, which it is not: JLCPCB has no assembly stock of
+0.1 in headers.  U1's socket code rides on its Socket field, since the
+socket has no symbol of its own.
+
+A part that should no longer go to JLCPCB has its LCSC field blanked rather
+than deleted, because the schematic-parity check wants the field to exist on
+both the symbol and the footprint.  Idempotent.
 """
 import glob
 import os
@@ -60,7 +66,7 @@ def main(argv):
     by_mpn = {m: c.pop() for m, c in by_mpn.items()}
     socket = common.P["SOCKET40"]
 
-    added = changed = kept = 0
+    added = changed = kept = cleared = 0
     for path in sorted(glob.glob(os.path.join(PROJ, "*.kicad_sch"))):
         s = open(path, encoding="utf-8").read()
         out, last = [], 0
@@ -68,10 +74,12 @@ def main(argv):
             b = m.group(0)
             mpn = prop(b, "MPN") or ""
             fp = (prop(b, "Footprint") or "").split(":", 1)[-1]
-            want = by_mpn.get(mpn) or common.HDR_LCSC.get(fp)
+            want = by_mpn.get(mpn)
+            if not want and common.HDR_ON_JLC:
+                want = common.HDR_LCSC.get(fp)
             nb = b
+            have = prop(b, "LCSC")
             if want:
-                have = prop(b, "LCSC")
                 if have is None:
                     r = add_prop(nb, "LCSC", want)
                     if r is None:
@@ -84,6 +92,14 @@ def main(argv):
                     changed += 1
                 else:
                     kept += 1
+            elif have and fp in common.HDR_LCSC:
+                # A header, and headers are off JLCPCB: blank the code, do
+                # not delete the field.  Only headers are cleared - every
+                # other code is set elsewhere (resistor and capacitor values
+                # build their fields outside the part table) and clearing on
+                # "not found here" would wipe those.
+                nb = set_prop(nb, "LCSC", "")
+                cleared += 1
             if prop(b, "Socket") and socket.get("LCSC") and "LCSC" not in (prop(b, "Socket") or ""):
                 nb = set_prop(nb, "Socket", "%s  (DigiKey %s) (LCSC %s)"
                               % (socket["MPN"], socket["DigiKey"], socket["LCSC"]))
@@ -97,8 +113,8 @@ def main(argv):
             parts.append(s[last:])
             open(path, "w", encoding="utf-8").write("".join(parts))
         print("%-26s %d symbol(s) updated" % (os.path.basename(path), len(out)))
-    print("--- LCSC fields added: %d   changed: %d   already right: %d%s"
-          % (added, changed, kept, "  (dry run)" if dry else ""))
+    print("--- LCSC fields added: %d   changed: %d   cleared: %d   already right: %d%s"
+          % (added, changed, cleared, kept, "  (dry run)" if dry else ""))
 
 
 if __name__ == "__main__":

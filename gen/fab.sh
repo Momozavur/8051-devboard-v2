@@ -41,8 +41,12 @@ q "$K" pcb export pos -o "$OUT/assembly/${P}-pos-origin.csv" --format csv --unit
 # fields: this list is what splits the two JLCPCB assembly packages.
 q "$K" pcb export pos -o "$OUT/assembly/${P}-pos-smd.csv" --format csv --units mm \
    --side both --exclude-dnp --use-drill-file-origin --smd-only "$P.kicad_pcb"
+# A second set of DigiKey lists is written for this many boards, under
+# digikey/<n>-boards/.  Change the number and re-run to order a different
+# batch size; 1 turns the extra set off.
+BOARDS=${BOARDS:-3}
 python3 -I gen/mfgpack.py "$OUT/assembly/${P}-bom-perref.csv" \
-   "$OUT/assembly/${P}-pos-origin.csv" "$OUT/assembly/${P}-pos-smd.csv" "$MFG"
+   "$OUT/assembly/${P}-pos-origin.csv" "$OUT/assembly/${P}-pos-smd.csv" "$MFG" "$BOARDS"
 (cd "$OUT/gerbers" && ls | sort | zip -X -q "../../mfg/jlcpcb/${P}-gerbers.zip" -@)
 cat > "$MFG/jlcpcb/ORDER.txt" <<'TXT'
 8051_DevBoard_V2 - JLCPCB order
@@ -96,12 +100,12 @@ ASSEMBLY (top side only, SMD only)
   it is the only check that uses JLCPCB's live library.
 
 BOTH SIDES IN ONE ORDER (full/ folder)
-  full/8051_DevBoard_V2-bom-jlcpcb-full.csv   74 lines, 294 parts
+  full/8051_DevBoard_V2-bom-jlcpcb-full.csv   62 lines, 231 parts
   full/8051_DevBoard_V2-cpl-jlcpcb-full.csv
   The surface-mount files and the through-hole files merged, for an order
   where JLCPCB fits everything it can: upload this pair instead of the two
   above.  Expect the quote to add the hand-soldering fee and the per-joint
-  fee for the 91 through-hole placements.  What it leaves - 34 parts on 12
+  fee for the 28 through-hole placements.  What it leaves - 97 parts on 16
   lines - is in digikey/8051_DevBoard_V2-digikey-remainder.csv; that list
   and the reasons are under THROUGH-HOLE ASSEMBLY below.
 
@@ -114,31 +118,18 @@ THROUGH-HOLE ASSEMBLY (optional, tht/ folder)
   the surface-mount pair - do not merge them into the SMD BOM, or the whole
   order gets re-quoted.  Leaving this folder out changes nothing about the
   rest of the order; the same parts are in the DigiKey hand-fit list.
-  The headers.  JLCPCB's order page showed zero stock for the first picks
-  for 1x02, 1x03 and 1x08 while their parts API reported tens of thousands:
-  that API figure is LCSC's shelf, not JLCPCB's assembly stock, and nothing
-  in the API predicts the order page.  Those three are now other makers'
-  parts.  If any header shows 0 again, put the next code from this list
-  into the LCSC column of the BOM - they are all plain square-pin 2.54 mm
-  headers on the same land, checked drawing by drawing with gen/jlcfit.py.
-      size  in the BOM  maker          part                        fallbacks, in order
-      1x02  C27985187   Hong Cheng     HC-PZ254-11.5L-1x2PZ        then C2905434, C42431798, C56434579
-      1x03  C27985188   Hong Cheng     HC-PZ254-11.5L-1x3PZ        then C32713269, C2932698, C42431836
-      1x04  C32713270   hanxia         HX PZ2.54-1x4P ZZ           then C53055674, C27985189, C42431808
-      1x06  C32713272   hanxia         HX PZ2.54-1x6P ZZ           then C37208, C27985191, C56434583
-      1x08  C32713274   hanxia         HX PZ2.54-1x8P ZZ           then C27985192, C2905487, C55629815
-      2x02  C66690      BOOMELE(Boom P 2.54-2*2PPin                then C56434768, C32713275, C225517
-      2x03  C65114      BOOMELE(Boom P 2.54-2*3PPin                then C42431837, C32713276, C41375945
-      2x04  C225519     CJT(Changjiang A2541WV-2x4P                then C32713277, C27985200, C53055679
-      2x07  C71397      BOOMELE(Boom P 2.54-2*7PPin                then C32713280, C42431823, C5298387
-      2x08  C68234      BOOMELE(Boom P 2.54-2*8PPin                then C42431811, C32713281, C779499
-      2x10  C5383109    HanElectricity 2541WV-2x10P                then C42372518, C41375951, C53055677
-      2x16  C25503139   HanElectricity 2541WV-2x16P                then C56131778, C5157639, C20615532
-  Already rejected by the order page: C32713268 (1x02), C49257 (1x03),
-  C54876673 (1x08).
-  What is in it: every 0.1 in pin header, the two screw terminal pairs, the
-  10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR
-  receiver, the three 100 uF 25 V electrolytics, and U1's DIP-40 socket.
+  NO 0.1 in HEADERS.  JLCPCB's order page reported zero stock for three
+  different makers' header codes in a row, across three sizes, while their
+  parts API showed tens of thousands of each - that API figure is LCSC's
+  shelf, not JLCPCB assembly stock, and no field in it predicts the order
+  page.  Three rejections across three manufacturers is the part category
+  rather than the part, so every pin header is now bought from DigiKey as
+  breakaway strip and fitted by hand.  gen/jlc_tht.csv keeps the codes and
+  the land checks on record; common.HDR_ON_JLC puts them back if JLCPCB
+  ever stocks them.
+  What is in it: the two screw terminal pairs, the 10 k trimmers, all
+  sixteen 5 mm LEDs, the phototransistor, the IR receiver, the three
+  100 uF 25 V electrolytics, and U1's DIP-40 socket.  28 placements.
   The U1 line IS the socket, not the MCU - the AT89S52 pushes into it by
   hand afterwards.  Every one of these was checked against JLCPCB's own
   land drawing with gen/jlcfit.py before it went in.
@@ -156,6 +147,7 @@ THROUGH-HOLE ASSEMBLY (optional, tht/ folder)
       J8 (barrel jack)                their DC-005 has 5 pads, ours has 3
       BZ1 (buzzer)                    see the note below
       U1 (AT89S52), U22 (IMU)         socketed / Standard-only
+      every 0.1 in pin header          no JLCPCB assembly stock, see above
   BZ1 does not fit its own footprint.  The board's land is a 7.60 mm lead
   pitch, but the specified TDK PS1240P02BT is a 5 mm pitch part (PS series
   datasheet, "Terminal pitch 5").  This is a board error, not a sourcing
@@ -171,14 +163,20 @@ cat > "$MFG/digikey/ORDER.txt" <<'TXT'
       through-hole assembly (jlcpcb/tht/), drop the parts listed there.
       Quantities are for ONE board - multiply by the number of boards.
   8051_DevBoard_V2-digikey-remainder.csv
-      what is left when JLCPCB fits both sides (jlcpcb/full/): the 20
-      tactile switches, the DIP switch, the CR2032 holder, the 7-segment
-      display, the LCD, the two relays, four electrolytics, the barrel jack,
-      the buzzer, the AT89S52 for its socket, and U22.  12 lines, 34 parts.
+      what is left when JLCPCB fits both sides (jlcpcb/full/): every 0.1 in
+      pin header, the 20 tactile switches, the DIP switch, the CR2032
+      holder, the 7-segment display, the LCD, the two relays, four
+      electrolytics, the barrel jack, the buzzer, the AT89S52 for its
+      socket, and U22.  16 lines, 97 parts.
   8051_DevBoard_V2-digikey-full.csv
       the whole board, for building one without JLCPCB assembly.  Four lines
       (Y1, Y2, F12, F13) are LCSC-only parts; their DigiKey equivalents are
       given as manufacturer part numbers with an empty DigiKey column.
+  3-boards/ holds the same three lists multiplied up for three boards.  Most
+  quantities simply treble; the breakaway header strips do not, because a
+  strip is cut across boards - three boards need 17 of the 40-position strip
+  and 18 of the 20-position one, against 7 of each for a single board.
+  Change BOARDS at the top of gen/fab.sh for a different batch size.
   Shorting jumpers for the patch and selector headers are not schematic
   parts: order a bag of 2.54 mm shunts, Sullins QPC02SXGN-RC (DigiKey
   S9337-ND), about 100 per board.

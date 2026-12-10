@@ -9942,7 +9942,7 @@
 		)
 		(property
 			"LCSC"
-			"C65114"
+			""
 			(at 109.22 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -11140,7 +11140,7 @@
 		)
 		(property
 			"LCSC"
-			"C225519"
+			""
 			(at 289.56 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -11528,7 +11528,7 @@
 		)
 		(property
 			"LCSC"
-			"C65114"
+			""
 			(at 373.38 127 0)
 			(hide yes)
 			(show_name no)
@@ -12351,7 +12351,7 @@
 		)
 		(property
 			"LCSC"
-			"C66690"
+			""
 			(at 297.18 193.04 0)
 			(hide yes)
 			(show_name no)

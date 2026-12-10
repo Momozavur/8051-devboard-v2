@@ -4639,7 +4639,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5637,7 +5637,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5938,7 +5938,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6568,7 +6568,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10414,7 +10414,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10953,7 +10953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14658,7 +14658,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5383109"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15469,7 +15469,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17208,7 +17208,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18274,7 +18274,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19652,7 +19652,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19953,7 +19953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20474,7 +20474,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21660,7 +21660,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22809,7 +22809,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23348,7 +23348,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27153,7 +27153,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28982,7 +28982,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31081,7 +31081,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31382,7 +31382,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32397,7 +32397,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -32716,7 +32716,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25503139"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34847,7 +34847,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -37593,7 +37593,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -39642,7 +39642,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713272"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40199,7 +40199,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41418,7 +41418,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47603,7 +47603,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -48931,7 +48931,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -51956,7 +51956,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52275,7 +52275,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55378,7 +55378,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -58559,7 +58559,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -59089,7 +59089,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -60505,7 +60505,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -61735,7 +61735,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C66690"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62074,7 +62074,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62604,7 +62604,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C71397"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -65574,7 +65574,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -66113,7 +66113,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C65114"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -67402,7 +67402,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -68817,7 +68817,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -71424,7 +71424,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C225519"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -74227,7 +74227,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -78563,7 +78563,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -79078,7 +79078,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -80533,7 +80533,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -82172,7 +82172,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -86798,7 +86798,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -87320,7 +87320,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88349,7 +88349,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -88645,7 +88645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -89647,7 +89647,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -90576,7 +90576,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985188"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -95865,7 +95865,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -97007,7 +97007,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27985187"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -97580,7 +97580,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713270"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -98612,7 +98612,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -100297,7 +100297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103346,7 +103346,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C65114"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -103703,7 +103703,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -105211,7 +105211,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C32713274"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -106166,7 +106166,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C68234"
+		(property "LCSC" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

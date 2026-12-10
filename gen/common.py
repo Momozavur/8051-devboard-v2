@@ -145,6 +145,19 @@ part("LEDG", "WP7113GD", "Kingbright", "754-1263-ND", "5mm green LED, diffused",
      "https://www.kingbrightusa.com/images/catalog/SPEC/WP7113GD.pdf",
      lcsc="C7117617")
 
+# JLCPCB does not supply 0.1 in headers for assembly.  Their order page
+# reported zero stock for three different makers' codes in a row - hanxia
+# C32713268 (1x02), BOOMELE C49257 (1x03), SHOU HAN C54876673 (1x08), then
+# the replacements picked for those same sizes - while the parts API showed
+# tens of thousands of each, because that figure is LCSC's shelf and not
+# JLCPCB's assembly stock.  Three rejections across three manufacturers is
+# the part category, not the part, so the headers are bought from DigiKey as
+# breakaway strips and fitted by hand.  The table below is kept as the
+# record of what was checked and as a fallback: set HDR_ON_JLC to True to
+# put them back into the JLCPCB through-hole package, and re-run
+# gen/thtfix.py, gen/paritypatch.py and gen/fab.sh.
+HDR_ON_JLC = False
+
 # JLCPCB sells 0.1 in headers cut to length, so the breakaway strips
 # (HDR1X40 / HDR2X20 / HDR1X3 / ISPHDR) take their order code from the
 # footprint rather than from the part: one part entry covers every size.

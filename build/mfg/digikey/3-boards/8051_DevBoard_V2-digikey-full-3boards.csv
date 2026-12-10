@@ -1,0 +1,79 @@
+Quantity,DigiKey Part Number,Manufacturer Part Number,Manufacturer,Customer Reference,Description
+3,P189-ND,CR2032,Panasonic,BT1,CR2032 3V lithium coin cell - 1 per board
+3,445-2525-1-ND,PS1240P02BT,TDK,BZ1,"Piezo transducer, EXTERNALLY DRIVEN (needs a square wave), 4kHz, THT - 1 per board"
+72,1276-1003-1-ND,CL21B104KBCNNNC,Samsung,"C1,C15,C16,C17,C18,C23,C24,C25,C26,C27,C29,C102,C104,C105,C114,C115,C130,C131,C132,C133,C142,C160,C161,C162",100nF 50V X7R 0805 - LCSC fits Yageo CC0805KRX7R9BB104 (JLCPCB Basic) - 24 per board
+9,1189-2237-ND,25YXJ100M5X11,Rubycon,"C2,C19,C140","100uF 25V radial electrolytic, 5x11mm - 3 per board"
+21,1276-1029-1-ND,CL21B105KBFNNNE,Samsung,"C3,C22,C28,C103,C106,C123,C124",1uF 50V X7R 0805 - 7 per board
+12,311-4175-1-ND,CC0805FRNPO9BN330,,"C4,C5,C20,C21","(LCSC-only part; DigiKey equivalent CC0805FRNPO9BN330) 33pF 50V C0G 0805 - crystal load, matched to a CL=20pF crystal - DigiKey alt CC0805FRNPO9BN330 311-4175-1-ND - 4 per board"
+12,1276-3387-1-ND,CL32B106KBJNNNE,Samsung,"C101,C111,C112,C113","10uF 50V X7R 1210 - buck input, rated above the 24V jack - 4 per board"
+6,4498PHBK-ND,MAL214651101E3,Vishay,"C107,C110","100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk - 2 per board"
+15,1276-3047-1-ND,CL31A226KAHNNNE,Samsung,"C116,C117,C118,C119,C141",22uF 25V X5R 1206 - buck input/output bulk - 5 per board
+6,1189-25PX470MEFC8X11.5-ND,25PX470MEFC8X11.5,Rubycon,"C120,C145","470uF 25V radial electrolytic, 8x11.5mm - servo/motor rail bulk - 2 per board"
+3,311-4284-1-ND,CC0805JRX7R9BB822,Yageo,C121,8.2nF 50V X7R 0805 - buck compensation zero - 1 per board
+3,1276-1261-1-ND,CL21C101JCANNNC,,C122,(LCSC-only part; DigiKey equivalent CL21C101JCANNNC) 100pF 50V C0G 0805 - buck compensation pole - DigiKey alt CL21C101JCANNNC 1276-1261-1-ND - 1 per board
+3,1276-1763-1-ND,CL21A225KAFNNNE,Samsung,C143,"2.2uF 25V X5R 0805 - DRV8833 VINT bypass, datasheet-specified - LCSC fits Samsung CL21A225KBQNNNE 50V (JLCPCB Basic) - 1 per board"
+15,1276-1078-1-ND,CL21B103KBCNNNC,Samsung,"C144,C151,C152,C153,C154",10nF 50V X7R 0805 - DRV8833 charge-pump capacitor - LCSC fits Samsung CL21B103KBANNNC (JLCPCB Basic) - 5 per board
+3,1276-2891-1-ND,CL21A106KAYNNNE,Samsung,C150,10uF 25V X5R 0805 - 1 per board
+6,754-1263-ND,WP7113GD,Kingbright,"D2,D104","5mm green LED, diffused - 2 per board"
+42,754-1264-ND,WP7113ID,Kingbright,"D3,D4,D5,D6,D7,D8,D9,D10,D11,D12,D101,D105,D110,D111","5mm red LED, diffused - 14 per board"
+3,SMAJ5.0ALFCT-ND,SMAJ5.0A,Littelfuse,D102,"TVS diode 5V standoff, 400W, SMA - input clamp - 1 per board"
+3,B560C-FDICT-ND,B560C-13-F,Diodes Inc,D103,"Schottky 60V 5A, SMC - buck catch diode - 1 per board"
+3,754-CA56-12GWA-ND,CA56-12GWA,Kingbright,DS1,"4-digit 0.56in COMMON-ANODE 7-segment, 12-pin THT - 1 per board"
+9,F3486CT-ND,1812L110/33MR,Littelfuse,"F1,F10,F11","PPTC resettable fuse, Ihold 1.1A, 33V, 1812 SMD - 3 per board"
+6,F3486CT-ND,1812L110/33MR,,"F12,F13","(LCSC-only part; DigiKey equivalent 1812L110/33MR) PPTC resettable fuse, Ihold 2.0A, 33V, 1812 SMD - DigiKey alt 1812L110/33MR F3486CT-ND (1.1A hold; no 2A 33V 1812 PPTC is stocked at DigiKey) - 2 per board"
+17,S1011EC-40-ND,PRPC040SAAN-RC,Sullins,"J1,J2,J3,J5,J6,J9,J10,J11,J12,J15,J16,J17,J18,J19,J20,J21,J22,J23,J25,J26,J30,J39,J40,J41,J42,J43,JP1,JP5,JP6,JP7,JP8,JP10,JP11,JP12,JP20,JP21,JP22,JP23,JP41,JP43,JP45,JP47,JP49","1x40 0.1in breakaway pin header - 627 positions needed across 129 headers on 3 boards, cut from 40-position strips"
+6,2073-USB4105-GF-ACT-ND,USB4105-GF-A,GCT,"J4,J7","USB Type-C receptacle, second position: PD power inlet - LCSC fits SHOU HAN TYPE-C 16PIN 2MD(073), same recommended land - 2 per board"
+3,CP-002AH-ND,PJ-002AH,Same Sky,J8,"Barrel jack 2.1x5.5mm, 5A, THT right angle - 1 per board"
+6,S2011EC-03-ND,PRPC003DAAN-RC,Sullins,"J13,J14","2x3 0.1in header, AVR-ISP pinout - 2 per board"
+6,ED2610-ND,OSTTC032162,On Shore Technology,"J31,J32","3-position screw terminal, 5.08mm pitch, 300V 16A - 2 per board"
+6,ED2609-ND,OSTTC022162,On Shore Technology,"J33,J34","2-position screw terminal, 5.08mm pitch, 300V 16A - 2 per board"
+12,S1011EC-03-ND,PRPC003SAAN-RC,Sullins,"J35,J36,J37,J38",1x3 0.1in pin header - servo / 3-wire sensor port - 4 per board
+18,S2011EC-20-ND,PRPC020DAAN-RC,Sullins,"JP3,JP4,JP40,JP42,JP44,JP46,JP48,JP50,JP51,JP52,JP53,JP54,JP55,JP56","2x20 0.1in breakaway pin header - 333 positions needed across 42 headers on 3 boards, cut from 20-position strips"
+6,Z1011-ND,G5LE-14 DC5,Omron,"K1,K2","SPDT power relay, 5VDC 80mA coil, contacts rated 10A 250VAC / 10A 30VDC - 2 per board"
+3,2457-XAL6060-103MEC-ND,XAL6060-103MEC,Coilcraft,L1,"10uH shielded power inductor, Isat 7.6A, Irms 5A, 27mohm, 6.6x6.4x6.1mm - 1 per board"
+3,NHD-0216K1Z-FSW-FBW-L-ND,NHD-0216K1Z-FSW-FBW-L,Newhaven,LCD1,"16x2 character LCD, HD44780-compatible, 5V, FSTN white backlight - 1 per board"
+3,DMP3098LDICT-ND,DMP3098L-7,Diodes Inc,Q1,"P-MOSFET -30V -3.8A, SOT-23, reverse-polarity protection - 1 per board"
+15,1727-2917-1-ND,"BC807-40,215",Nexperia,"Q2,Q3,Q4,Q5,Q6","PNP 45V 500mA, SOT-23 - digit driver / reset inverter - LCSC fits Changjiang SS8550 25V 1.5A (JLCPCB Basic) - 5 per board"
+3,1727-2919-1-ND,"BC817-40,215",Nexperia,Q7,"NPN 45V 500mA, SOT-23 - buzzer driver - LCSC fits Changjiang SS8050 25V 1.5A (JLCPCB Basic) - 1 per board"
+6,BSS138CT-ND,BSS138,onsemi,"Q20,Q21","N-MOSFET 50V 220mA logic-level, SOT-23 - I2C level shift / low-side switch - LCSC fits Changjiang 2N7002 (JLCPCB Basic) - 2 per board"
+3,1080-1159-ND,PT334-6C,Everlight,Q30,"NPN phototransistor, 3mm clear THT, peak 940nm but broad visible response - 1 per board"
+84,311-10.0KCRCT-ND,RC0805FR-0710KL,Yageo,"R1,R2,R9,R10,R18,R19,R20,R46,R48,R50,R51,R52,R53,R109,R124,R129,R134,R135,R136,R142,R143,R151,R152,R154,R156,R158,R172,R174",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1002T5E (JLCPCB Basic) - 28 per board
+18,311-5.10KCRCT-ND,RC0805FR-075K1L,Yageo,"R3,R4,R101,R103,R104,R105",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5101T5E (JLCPCB Basic) - 6 per board
+93,311-1.00KCRCT-ND,RC0805FR-071KL,Yageo,"R11,R12,R13,R14,R15,R16,R17,R21,R22,R23,R37,R38,R39,R40,R41,R42,R43,R44,R45,R54,R55,R56,R57,R58,R102,R153,R155,R157,R159,R173,R175",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1001T5E (JLCPCB Basic) - 31 per board
+27,311-150CRCT-ND,RC0805FR-07150RL,Yageo,"R24,R25,R26,R27,R28,R29,R30,R31,R32",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1500T5E (JLCPCB Basic) - 9 per board
+15,311-680CRCT-ND,RC0805FR-07680RL,Yageo,"R33,R34,R35,R36,R111",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F6800T5E (JLCPCB Basic) - 5 per board
+15,311-100CRCT-ND,RC0805FR-07100RL,Yageo,"R47,R49,R150,R170,R171",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1000T5E (JLCPCB Basic) - 5 per board
+3,311-2.40KCRCT-ND,RC0805FR-072K4L,Yageo,R106,1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2401T5E (JLCPCB Basic) - 1 per board
+6,311-0.0CRCT-ND,RC0805FR-070RL,Yageo,"R108,R113",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F0000T5E (JLCPCB Basic) - 2 per board
+3,311-51.0KCRCT-ND,RC0805FR-0751KL,Yageo,R110,1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F5102T5E (JLCPCB Basic) - 1 per board
+6,311-100KCRCT-ND,RC0805FR-07100KL,Yageo,"R112,R128",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F1003T5E (JLCPCB Basic) - 2 per board
+3,311-294KCRCT-ND,RC0805FR-07294KL,Yageo,R120,1/8W 1% thick film 0805 resistor series - 1 per board
+3,311-57.6KCRCT-ND,RC0805FR-0757K6L,Yageo,R121,1/8W 1% thick film 0805 resistor series - 1 per board
+3,311-240KCRCT-ND,RC0805FR-07240KL,Yageo,R122,1/8W 1% thick film 0805 resistor series - 1 per board
+3,311-52.3KCRCT-ND,RC0805FR-0752K3L,Yageo,R123,1/8W 1% thick film 0805 resistor series - 1 per board
+3,311-8.20KCRCT-ND,RC0805FR-078K2L,Yageo,R125,1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F8201T5E (JLCPCB Basic) - 1 per board
+12,311-2.20KCRCT-ND,RC0805FR-072K2L,Yageo,"R126,R127,R140,R141",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F2201T5E (JLCPCB Basic) - 4 per board
+12,311-4.70KCRCT-ND,RC0805FR-074K7L,Yageo,"R130,R131,R132,R133",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F4701T5E (JLCPCB Basic) - 4 per board
+27,311-330CRCT-ND,RC0805FR-07330RL,Yageo,"R144,R145,R146,R147,R160,R161,R162,R163,R164",1/8W 1% thick film 0805 resistor series - LCSC fits UNI-ROYAL 0805W8F3300T5E (JLCPCB Basic) - 9 per board
+12,CAY16-103J4LFCT-ND,CAY16-103J4LF,Bourns,"RN1,RN2,RN3,RN4","10k x4 ISOLATED resistor array, 1206 (3216) convex SMD - two per byte - LCSC fits UNI-ROYAL 4D03WGJ0103T5E 5% (JLCPCB Basic) - 4 per board"
+6,3296W-103LF-ND,3296W-1-103LF,Bourns,"RV1,RV2","10k cermet trimmer, 25-turn, 3/8in square vertical, THT - 2 per board"
+60,EG1827-ND,TL1105F160Q,E-Switch,"SW1,SW2,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21","6x6mm tactile switch, THT, 160gf - 20 per board"
+3,CT2088-ND,208-8,CTS,SW3,"8-position DIP switch, THT, 0.1in - 1 per board"
+3,BC3395CT-ND,NTCS0805E3103FHT,Vishay,TH1,"10k NTC thermistor, B25/85 = 3984K, 1%, 0805 - 1 per board"
+3,AT89S52-24PU-ND,AT89S52-24PU,Microchip,U1,"8051 MCU, 8K ISP Flash, 24MHz, PDIP-40 - 1 per board"
+3,ATMEGA32U4-AU-ND,ATMEGA32U4-AU,Microchip,U4,"USB AVR, 32K Flash, TQFP-44 - onboard ISP programmer + USB CDC console - 1 per board"
+6,TBD62083AFWGELCT-ND,"TBD62083AFWG,EL",Toshiba,"U5,U30","8-ch DMOS sink driver, SOIC-18 300mil (ULN2803A pinout, lower Vdrop) - 2 per board"
+3,MCP3208-CI/SL-ND,MCP3208-CI/SL,Microchip,U6,"12-bit 8-ch SPI ADC, SOIC-16, 2.7-5.5V - 1 per board"
+3,448-CYPD3177-24LQXQ-ND,CYPD3177-24LQXQ,Infineon,U10,"EZ-PD BCR standalone USB-C PD sink, resistor-configured, QFN-24 4x4 - 1 per board"
+3,296-35072-1-ND,TPS54340DDAR,Texas Instruments,U11,"4.5-42V 3.5A step-down converter, 200kHz-2.5MHz, SO PowerPAD-8 - 1 per board"
+3,AP2112K-3.3TRG1DICT-ND,AP2112K-3.3TRG1,Diodes Inc,U12,"3.3V 600mA LDO, 2.5-6V in, SOT-23-5 - 1 per board"
+3,568-4688-1-ND,"LM75BD,118",NXP,U20,"Digital temperature sensor + thermal watchdog, I2C, SO-8, 2.8-5.5V - 1 per board"
+3,175-DS3231MZ+TRLCT-ND,DS3231MZ+TRL,Analog Devices,U21,"I2C RTC with integrated MEMS resonator, +/-5ppm, SOIC-8, battery backup - 1 per board"
+3,497-16705-1-ND,LSM6DSLTR,STMicroelectronics,U22,"6-axis IMU, 3-axis accel + 3-axis gyro, I2C/SPI, LGA-14 2.5x3mm, 1.71-3.6V - hand-fit: every LGA IMU at JLCPCB is a Standard-only part, so it is left off the Economic assembly (fit LCSC C126672 if you order Standard). Same land and pinout, swap for whichever is stocked: LSM6DSM 497-16696-1-ND, LSM6DSOTR 497-18181-1-ND, LSM6DS3TR-C - only WHO_AM_I changes - 1 per board"
+3,MCP4922-E/SL-ND,MCP4922-E/SL,Microchip,U23,"Dual 12-bit SPI DAC, external Vref, SOIC-14, 2.7-5.5V - 1 per board"
+3,MCP6002T-I/SNCT-ND,MCP6002T-I/SN,Microchip,U24,"Dual rail-to-rail op-amp, 1MHz, SOIC-8 - DAC output buffer - 1 per board"
+3,296-29434-1-ND,DRV8833PWPR,Texas Instruments,U31,"Dual H-bridge motor driver, 2.7-10.8V, 1.5A rms/ch, HTSSOP-16 PowerPAD - 1 per board"
+3,751-1227-ND,TSOP38238,Vishay,U32,"38kHz IR receiver module, 2.5-5.5V, AGC4, 45m range, 3-pin THT - 1 per board"
+3,XC1248CT-ND,ECS-110.5-20-5PX-TR,,Y1,"(LCSC-only part; DigiKey equivalent ECS-110.5-20-5PX-TR) 11.0592 MHz, HC-49S-SMD, CL=20pF, +/-20ppm - DigiKey alt ECS-110.5-20-5PX-TR XC1248CT-ND - 1 per board"
+3,XC1282CT-ND,ECS-160-20-5PX-TR,,Y2,"(LCSC-only part; DigiKey equivalent ECS-160-20-5PX-TR) 16.000 MHz, HC-49S-SMD, CL=20pF, +/-20ppm (ATmega32U4 clock) - DigiKey alt ECS-160-20-5PX-TR XC1282CT-ND - 1 per board"
+3,ED3740-ND,110-99-640-41-001000,,U1 socket,IC socket for U1 (AT89S52-24PU)

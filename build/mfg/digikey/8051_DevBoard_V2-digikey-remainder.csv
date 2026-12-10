@@ -4,7 +4,11 @@ Quantity,DigiKey Part Number,Manufacturer Part Number,Manufacturer,Customer Refe
 2,4498PHBK-ND,MAL214651101E3,Vishay,"C107,C110","100uF 50V radial electrolytic, 10x12.5mm 5mm pitch, 125C - buck input bulk"
 2,1189-25PX470MEFC8X11.5-ND,25PX470MEFC8X11.5,Rubycon,"C120,C145","470uF 25V radial electrolytic, 8x11.5mm - servo/motor rail bulk"
 1,754-CA56-12GWA-ND,CA56-12GWA,Kingbright,DS1,"4-digit 0.56in COMMON-ANODE 7-segment, 12-pin THT"
+7,S1011EC-40-ND,PRPC040SAAN-RC,Sullins,"J1,J2,J3,J5,J6,J9,J10,J11,J12,J15,J16,J17,J18,J19,J20,J21,J22,J23,J25,J26,J30,J39,J40,J41,J42,J43,JP1,JP5,JP6,JP7,JP8,JP10,JP11,JP12,JP20,JP21,JP22,JP23,JP41,JP43,JP45,JP47,JP49","1x40 0.1in breakaway pin header - 209 positions needed across 43 headers, cut from 40-position strips"
 1,CP-002AH-ND,PJ-002AH,Same Sky,J8,"Barrel jack 2.1x5.5mm, 5A, THT right angle"
+2,S2011EC-03-ND,PRPC003DAAN-RC,Sullins,"J13,J14","2x3 0.1in header, AVR-ISP pinout"
+4,S1011EC-03-ND,PRPC003SAAN-RC,Sullins,"J35,J36,J37,J38",1x3 0.1in pin header - servo / 3-wire sensor port
+7,S2011EC-20-ND,PRPC020DAAN-RC,Sullins,"JP3,JP4,JP40,JP42,JP44,JP46,JP48,JP50,JP51,JP52,JP53,JP54,JP55,JP56","2x20 0.1in breakaway pin header - 111 positions needed across 14 headers, cut from 20-position strips"
 2,Z1011-ND,G5LE-14 DC5,Omron,"K1,K2","SPDT power relay, 5VDC 80mA coil, contacts rated 10A 250VAC / 10A 30VDC"
 1,NHD-0216K1Z-FSW-FBW-L-ND,NHD-0216K1Z-FSW-FBW-L,Newhaven,LCD1,"16x2 character LCD, HD44780-compatible, 5V, FSTN white backlight"
 20,EG1827-ND,TL1105F160Q,E-Switch,"SW1,SW2,SW4,SW5,SW6,SW7,SW8,SW9,SW10,SW11,SW12,SW13,SW14,SW15,SW16,SW17,SW18,SW19,SW20,SW21","6x6mm tactile switch, THT, 160gf"

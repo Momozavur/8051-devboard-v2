@@ -326,24 +326,54 @@ together so they never disagree:
 | Order | Upload | Then buy from DigiKey |
 |---|---|---|
 | surface-mount only (Economic) | `jlcpcb/` BOM + CPL | `digikey/…-handfit.csv`, 25 lines: every through-hole part, the socket, U22 |
-| both sides | `jlcpcb/full/` BOM + CPL, 74 lines / 294 parts | `digikey/…-remainder.csv`, 12 lines / 34 parts |
+| both sides | `jlcpcb/full/` BOM + CPL, 62 lines / 231 parts | `digikey/…-remainder.csv`, 16 lines / 97 parts |
 | no assembly | nothing | `digikey/…-full.csv`, the whole board |
 
 The merged package decides nothing on its own: a part is in it exactly when
 it is in the surface-mount or the through-hole package.
 
-JLCPCB's order page showed zero stock for the first header picks for 1x02,
-1x03 and 1x08 while the parts API reported tens of thousands for each. That
-API figure is LCSC's shelf, not JLCPCB's assembly stock, and no field in the
-API tracks the order page (every field was compared between the rejected
-headers and parts the same page accepted). Those three are now other
-makers' parts, and `ORDER.txt` carries a ranked fallback list for every
-header size so the next rejection is a one-cell edit in the BOM, not a
-regeneration.
+### Ordering more than one board
+
+`BOARDS` at the top of `gen/fab.sh` writes a second set of all three DigiKey
+lists, multiplied up, into `digikey/<n>-boards/`. It is set to 3. Most
+quantities simply scale, but the breakaway header strips do not, because a
+strip is cut across boards and not per board:
+
+| Strip | 1 board | 3 boards |
+|---|---|---|
+| PRPC040SAAN-RC, 40 positions | 7 | 17 |
+| PRPC020DAAN-RC, 20 positions | 7 | 18 |
+
+Each is the total pin rows over all boards divided by the strip length, plus
+one spare for cuts that go wrong: 627 rows over 40 is 16 strips plus a
+spare. Scaling the per-board figure instead would have ordered 21 and
+over-charged. The 3-position headers are not cut at all, so those do treble.
+
+### JLCPCB has no assembly stock of 0.1 inch headers
+
+Their order page reported zero stock for three different manufacturers'
+header codes in a row, across three sizes, while the parts API reported tens
+of thousands of each. That API figure is LCSC's shelf, not JLCPCB's assembly
+stock, and no field in the API tracks the order page: every field returned
+was compared between the rejected headers and parts the same page accepted,
+and nothing separates them.
+
+Three rejections across three manufacturers is the part category rather than
+the part, so every pin header is bought from DigiKey as breakaway strip and
+fitted by hand. `common.HDR_LCSC` keeps the codes and `gen/jlc_tht.csv` the
+land checks, as a record and as a fallback; `common.HDR_ON_JLC` puts them
+back into the JLCPCB package if that ever changes. Setting it does not touch
+the design: re-run `gen/thtfix.py`, `gen/paritypatch.py` and `gen/fab.sh`.
+
+Clearing a code has to blank the LCSC field rather than delete it, because
+the schematic-parity check wants the field on both the symbol and the
+footprint. `gen/thtfix.py` only ever clears headers: resistor and capacitor
+values build their fields outside the part table, so a blanket "not in the
+part table, so clear it" rule would wipe 175 good codes.
 
 | In the through-hole package | Not in it |
 |---|---|
-| every 0.1 in pin header (12 sizes), both screw terminal sizes, the 10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR receiver, the three 100 uF 25 V cans, U1's socket | the 20 tactile switches and the DIP switch (JLCPCB stocks no through-hole tactile or DIP switch), the CR2032 holder, the 7-segment display, the LCD module, the two relays, the 100 uF 50 V and 470 uF 25 V cans, the barrel jack, the buzzer |
+| both screw terminal sizes, the 10 k trimmers, all sixteen 5 mm LEDs, the phototransistor, the IR receiver, the three 100 uF 25 V cans, U1's socket. 28 placements | every 0.1 in pin header (no assembly stock, above), the 20 tactile switches and the DIP switch (JLCPCB stocks no through-hole tactile or DIP switch), the CR2032 holder, the 7-segment display, the LCD module, the two relays, the 100 uF 50 V and 470 uF 25 V cans, the barrel jack, the buzzer |
 
 Through-hole parts need the same rotation and centre correction as the
 surface-mount ones, and it matters more here: KiCad puts a pin header's
@@ -382,10 +412,10 @@ next one. This is the reason BZ1 is absent from the through-hole package.
 | `<kicad-python> gen/fixup.py` | `0 left for the router`, and `kicad-cli pcb drc` then reports only the five intentional bus-pair courtyard overlaps |
 | `<kicad-python> gen/silkpatch.py` | idempotent: a second run reports `0 servo pin names raised` and leaves DRC unchanged |
 | `<kicad-python> gen/paritypatch.py` | idempotent: a second run reports `footprint ids completed: 0   fields added: 0` |
-| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `jlcpcb tht 21 BOM lines, 91 placements (90 through-hole parts + 1 socket)`, `jlcpcb full 74 BOM lines, 294 placements; digikey remainder 12 lines (34 parts)`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
+| `gen/fab.sh` (manufacturing packages stage) | `jlcpcb 53 BOM lines, 203 placements`, `jlcpcb tht 9 BOM lines, 28 placements (27 through-hole parts + 1 socket)`, `jlcpcb full 62 BOM lines, 231 placements; digikey remainder 16 lines (97 parts)`, `digikey hand-fit list 25 lines (124 through-hole parts + 1 socket)` (the 124 includes U22, surface-mount but hand-fitted), no `!!` lines |
 | `<kicad-python> -I gen/jlcrot.py check` | `--- rotation problems: 0`: every LCSC number in the assembly has an entry in `gen/jlc_rotations.csv` that still matches JLCPCB's library drawing |
 | `<kicad-python> -I gen/jlcfit.py` | `--- rows disagreeing with the Expect column: 0` over `gen/jlc_tht.csv`, which also keeps the rejected candidates on record |
-| `python3 -I gen/thtfix.py` | idempotent: a second run reports `LCSC fields added: 0   changed: 0` |
+| `python3 -I gen/thtfix.py` | idempotent: a second run reports `LCSC fields added: 0   changed: 0   cleared: 0` |
 | `<kicad-python> gen/fidpatch.py` | idempotent: a second run reports `0 added, 0 moved, 3 already in place`; FID1-3 are board-only, so the BOM stays at 143 lines / 327 parts and the position file at 327 rows |
 | `kicad-cli pcb drc --refill-zones --schematic-parity` | 5 x `courtyards_overlap` (the bus pairs); 12 x `lib_footprint_mismatch` (JP40-JP49, whose own silk the generator replaces with one box per pair, and U11/U31, whose thermal-via drills it opens to 0.3 mm); 4 x `net_conflict` on LCD1 (pins A1/A2/K1/K2 are no-connects on the symbol and have no pad - the backlight is pins 15/16); `0 unconnected items` |
 | `<kicad-python> gen/pcbreport.py` | `unrouted  0 connection(s)` |

@@ -3165,7 +3165,7 @@
 		)
 		(property
 			"LCSC"
-			"C27985187"
+			""
 			(at 140.97 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4299,7 +4299,7 @@
 		)
 		(property
 			"LCSC"
-			"C32713270"
+			""
 			(at 165.1 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -5359,7 +5359,7 @@
 		)
 		(property
 			"LCSC"
-			"C27985187"
+			""
 			(at 261.62 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -5542,7 +5542,7 @@
 		)
 		(property
 			"LCSC"
-			"C32713274"
+			""
 			(at 314.96 121.92 0)
 			(hide yes)
 			(show_name no)

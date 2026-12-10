@@ -6,14 +6,20 @@
       through-hole assembly (jlcpcb/tht/), drop the parts listed there.
       Quantities are for ONE board - multiply by the number of boards.
   8051_DevBoard_V2-digikey-remainder.csv
-      what is left when JLCPCB fits both sides (jlcpcb/full/): the 20
-      tactile switches, the DIP switch, the CR2032 holder, the 7-segment
-      display, the LCD, the two relays, four electrolytics, the barrel jack,
-      the buzzer, the AT89S52 for its socket, and U22.  12 lines, 34 parts.
+      what is left when JLCPCB fits both sides (jlcpcb/full/): every 0.1 in
+      pin header, the 20 tactile switches, the DIP switch, the CR2032
+      holder, the 7-segment display, the LCD, the two relays, four
+      electrolytics, the barrel jack, the buzzer, the AT89S52 for its
+      socket, and U22.  16 lines, 97 parts.
   8051_DevBoard_V2-digikey-full.csv
       the whole board, for building one without JLCPCB assembly.  Four lines
       (Y1, Y2, F12, F13) are LCSC-only parts; their DigiKey equivalents are
       given as manufacturer part numbers with an empty DigiKey column.
+  3-boards/ holds the same three lists multiplied up for three boards.  Most
+  quantities simply treble; the breakaway header strips do not, because a
+  strip is cut across boards - three boards need 17 of the 40-position strip
+  and 18 of the 20-position one, against 7 of each for a single board.
+  Change BOARDS at the top of gen/fab.sh for a different batch size.
   Shorting jumpers for the patch and selector headers are not schematic
   parts: order a bag of 2.54 mm shunts, Sullins QPC02SXGN-RC (DigiKey
   S9337-ND), about 100 per board.

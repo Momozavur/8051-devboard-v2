@@ -8202,7 +8202,7 @@
 		)
 		(property
 			"LCSC"
-			"C27985187"
+			""
 			(at 248.92 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -8398,7 +8398,7 @@
 		)
 		(property
 			"LCSC"
-			"C27985187"
+			""
 			(at 248.92 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -12009,7 +12009,7 @@
 		)
 		(property
 			"LCSC"
-			"C27985188"
+			""
 			(at 342.9 86.36 0)
 			(hide yes)
 			(show_name no)

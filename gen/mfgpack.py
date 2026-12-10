@@ -3,6 +3,13 @@
 
     python3 -I gen/mfgpack.py <per-reference BOM csv> <position csv>
                               <surface-mount-only position csv> <out dir>
+                              [boards]
+
+`boards` writes a second set of DigiKey lists multiplied up for that many
+boards, under digikey/<n>-boards/.  Ordinary parts just scale; the breakaway
+header strips do not, because a strip is cut across boards - those are
+recounted from the total number of pin positions, so three boards need far
+fewer than three times the strips.
 
 Nothing here is typed in by hand: every number comes from the schematic's
 fields (MPN, Manufacturer, DigiKey, LCSC, Socket) through kicad-cli's BOM
@@ -110,7 +117,7 @@ def socket_of(p):
     return (mpn.group(1) if mpn else f, dk.group(1) if dk else "", lc.group(1) if lc else "")
 
 
-def main(bom_csv, pos_csv, smd_pos_csv, out):
+def main(bom_csv, pos_csv, smd_pos_csv, out, boards="1"):
     parts = [p for p in read(bom_csv)
              if p.get("DNP", "") == "" and p.get("ExcludeFromBOM", "") == ""]
     pos = dict((r["Ref"], r) for r in read(pos_csv))
@@ -206,13 +213,13 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
     header = ["Quantity", "DigiKey Part Number", "Manufacturer Part Number",
               "Manufacturer", "Customer Reference", "Description"]
 
-    def dk_rows(ps, note=""):
+    def dk_rows(ps, n=1):
         rows = []
         for (mpn, dkpn), g in sorted(group(ps, lambda p: (p["MPN"], p["DigiKey"])).items(),
                                      key=lambda kv: refkey(kv[1][0]["Reference"])):
             p = g[0]
             desc = p["Description"]
-            qty = len(g)
+            qty = len(g) * n
             alt_used = not dkpn.strip()
             if alt_used:
                 alt, dkpn = alt_mpn(p)
@@ -222,31 +229,43 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
             if strip and strip > max(header_rows(q["Footprint"]) for q in g):
                 # Breakaway header strips: the schematic has one symbol per
                 # header, but the order is in strips that get snapped to
-                # length.  Count rows of pins, divide by the strip, add one
-                # spare for the cuts that go wrong.
-                need = sum(header_rows(q["Footprint"]) for q in g)
+                # length.  Count rows of pins across every board, divide by
+                # the strip, add one spare for the cuts that go wrong.  A
+                # strip spans boards, so this is not len(g) * n.
+                need = sum(header_rows(q["Footprint"]) for q in g) * n
                 qty = -(-need // strip) + 1
-                desc = "%s - %d positions needed across %d headers, cut from %d-position strips" % (
-                    desc, need, len(g), strip)
+                desc = "%s - %d positions needed across %d headers%s, cut from %d-position strips" % (
+                    desc, need, len(g) * n, " on %d boards" % n if n != 1 else "", strip)
+            elif n != 1:
+                desc = "%s - %d per board" % (desc, len(g))
             rows.append([qty, dkpn, mpn, "" if alt_used else p["Manufacturer"],
                          ",".join(q["Reference"] for q in g), desc])
         return rows
 
     smd_done = set(p["Reference"] for p in smd)
     tht = [p for p in parts if p["Reference"] not in smd_done]
-    rows = dk_rows(tht)
     dk_sockets = [p for p in parts if p.get("Socket", "").strip()]
-    for p in dk_sockets:
-        mpn, dkpn, _ = socket_of(p)
-        rows.append([1, dkpn, mpn, "", p["Reference"] + " socket",
-                     "IC socket for %s (%s)" % (p["Reference"], p["Value"])])
-    n_hand = write(os.path.join(dk, "8051_DevBoard_V2-digikey-handfit.csv"), header, rows)
     # What is left when JLCPCB fits both sides: the parts no package covers.
     # U1 is in it as the MCU (its socket is JLCPCB's), U22 as the IMU.
     rest = [p for p in parts if p["Reference"] not in jlc_all or socket_of(p)[2]]
-    n_rest = write(os.path.join(dk, "8051_DevBoard_V2-digikey-remainder.csv"), header, dk_rows(rest))
-    n_full = write(os.path.join(dk, "8051_DevBoard_V2-digikey-full.csv"), header,
-                   dk_rows(parts) + rows[len(rows) - len(dk_sockets):])
+
+    def write_digikey(where, n):
+        os.makedirs(where, exist_ok=True)
+        suffix = "" if n == 1 else "-%dboards" % n
+        sock = [[n, socket_of(p)[1], socket_of(p)[0], "", p["Reference"] + " socket",
+                 "IC socket for %s (%s)" % (p["Reference"], p["Value"])] for p in dk_sockets]
+        a = write(os.path.join(where, "8051_DevBoard_V2-digikey-handfit%s.csv" % suffix),
+                  header, dk_rows(tht, n) + sock)
+        b = write(os.path.join(where, "8051_DevBoard_V2-digikey-remainder%s.csv" % suffix),
+                  header, dk_rows(rest, n))
+        c = write(os.path.join(where, "8051_DevBoard_V2-digikey-full%s.csv" % suffix),
+                  header, dk_rows(parts, n) + sock)
+        return a, b, c
+
+    n_hand, n_rest, n_full = write_digikey(dk, 1)
+    boards_n = int(boards)
+    if boards_n != 1:
+        write_digikey(os.path.join(dk, "%d-boards" % boards_n), boards_n)
 
     print("jlcpcb     %d BOM lines, %d placements (%d parts with LCSC numbers)"
           % (n_bom, n_cpl, len(smd)))
@@ -256,6 +275,9 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
           % (n_fbom, n_fcpl, n_rest, len(rest)))
     print("digikey    hand-fit list %d lines (%d through-hole parts + %d socket), "
           "full-board list %d lines" % (n_hand, len(tht), len(dk_sockets), n_full))
+    if boards_n != 1:
+        print("digikey    same three lists multiplied up for %d boards in digikey/%d-boards/"
+              % (boards_n, boards_n))
     missing = [p["Reference"] for p in tht if not p["DigiKey"].strip()]
     if missing:
         print("  !! hand-fit parts without a DigiKey number:", " ".join(missing))
@@ -266,4 +288,4 @@ def main(bom_csv, pos_csv, smd_pos_csv, out):
 
 
 if __name__ == "__main__":
-    sys.exit(main(*sys.argv[1:5]))
+    sys.exit(main(*sys.argv[1:6]))
